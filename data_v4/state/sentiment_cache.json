@@ -1,7 +1,7 @@
 {
   "ABBV": {
     "error": "Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too lo",
-    "fetched_at": "2026-12-01T09:43:00.427954+00:00",
+    "fetched_at": "2026-12-02T16:34:29.351529+00:00",
     "key_factors": [],
     "raw_score": 0.0,
     "score": 0.5,
@@ -59,7 +59,7 @@
   },
   "APA": {
     "error": "Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too lo",
-    "fetched_at": "2026-12-01T09:43:01.533950+00:00",
+    "fetched_at": "2026-12-02T16:34:30.580148+00:00",
     "key_factors": [],
     "raw_score": 0.0,
     "score": 0.5,
@@ -112,7 +112,7 @@
   },
   "CBOE": {
     "error": "Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too lo",
-    "fetched_at": "2026-12-01T09:43:01.989953+00:00",
+    "fetched_at": "2026-12-02T16:34:31.037789+00:00",
     "key_factors": [],
     "raw_score": 0.0,
     "score": 0.5,
@@ -132,7 +132,7 @@
   },
   "CF": {
     "error": "Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too lo",
-    "fetched_at": "2026-12-01T09:43:04.862226+00:00",
+    "fetched_at": "2026-12-02T16:34:34.366694+00:00",
     "key_factors": [],
     "raw_score": 0.0,
     "score": 0.5,
@@ -141,7 +141,7 @@
   },
   "COP": {
     "error": "Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too lo",
-    "fetched_at": "2026-12-01T09:43:03.190448+00:00",
+    "fetched_at": "2026-12-02T16:34:32.268433+00:00",
     "key_factors": [],
     "raw_score": 0.0,
     "score": 0.5,
@@ -172,7 +172,7 @@
   },
   "CVX": {
     "error": "Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too lo",
-    "fetched_at": "2026-12-01T09:43:02.592017+00:00",
+    "fetched_at": "2026-12-02T16:34:31.652059+00:00",
     "key_factors": [],
     "raw_score": 0.0,
     "score": 0.5,
@@ -230,7 +230,7 @@
   },
   "EOG": {
     "error": "Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too lo",
-    "fetched_at": "2026-12-01T09:43:01.015828+00:00",
+    "fetched_at": "2026-12-02T16:34:29.955497+00:00",
     "key_factors": [],
     "raw_score": 0.0,
     "score": 0.5,
@@ -272,7 +272,7 @@
   },
   "GRMN": {
     "error": "Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too lo",
-    "fetched_at": "2026-12-01T09:43:04.372554+00:00",
+    "fetched_at": "2026-12-02T16:34:33.721652+00:00",
     "key_factors": [],
     "raw_score": 0.0,
     "score": 0.5,
@@ -433,7 +433,7 @@
   },
   "OKTA": {
     "error": "Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too lo",
-    "fetched_at": "2026-12-01T09:43:03.989729+00:00",
+    "fetched_at": "2026-12-02T16:34:33.249900+00:00",
     "key_factors": [],
     "raw_score": 0.0,
     "score": 0.5,
@@ -679,7 +679,7 @@
   },
   "XOM": {
     "error": "Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too lo",
-    "fetched_at": "2026-12-01T09:43:03.568630+00:00",
+    "fetched_at": "2026-12-02T16:34:32.820508+00:00",
     "key_factors": [],
     "raw_score": 0.0,
     "score": 0.5,
