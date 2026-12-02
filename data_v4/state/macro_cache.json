@@ -1,8 +1,8 @@
 {
-  "date": "11/30/2026",
+  "date": null,
   "exposure_mult": 1.0,
-  "fetched_at": "2026-12-01T04:58:27.800835+00:00",
+  "fetched_at": "2026-12-02T12:37:21.738382+00:00",
   "inverted": false,
-  "spread": 0.1899999999999995,
-  "status": "Normal (0.19%)"
+  "spread": null,
+  "status": "Ingen data"
 }
