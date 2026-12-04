@@ -4993,9 +4993,9 @@
   "intended_execution_session": "2026-12-04",
   "missing_ticker_count": 0,
   "model_version": "quant_baseline_v1",
-  "publication_status": "draft",
-  "published_at": null,
-  "published_commit_sha": null,
+  "publication_status": "published",
+  "published_at": "2026-12-04T10:31:11.092194+00:00",
+  "published_commit_sha": "e89e13a909bb60d5b66b22c3aa783cc9052ab128",
   "qqq": {
     "above_sma200": false,
     "above_sma50": false,
@@ -5236,7 +5236,7 @@
     }
   },
   "signal_ai_cost_usd": 0.0,
-  "signal_content_hash": "",
+  "signal_content_hash": "fb722e49e27f64066f05d3ed23c978e03233f8993012567184457affa09f3a60",
   "signal_run_id": "run-2026-12-03-a1a4775dff01",
   "spy": {
     "above_sma200": true,
