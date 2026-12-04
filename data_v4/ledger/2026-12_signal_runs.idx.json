@@ -1,1 +1,1 @@
-{"schema_version": 1, "record_type": "signal_run", "year_month": "2026-12", "ids": {"run-2026-12-01-d2365d28c415": true, "run-2026-12-02-41231ae1bb38": true}, "count": 2, "last_updated": "2026-12-03T20:53:29.202Z"}
+{"schema_version": 1, "record_type": "signal_run", "year_month": "2026-12", "ids": {"run-2026-12-01-d2365d28c415": true, "run-2026-12-02-41231ae1bb38": true, "run-2026-12-03-a1a4775dff01": true}, "count": 3, "last_updated": "2026-12-04T10:31:07.032Z"}
