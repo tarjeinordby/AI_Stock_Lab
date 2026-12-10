@@ -3,7 +3,7 @@
   "cooldowns": {},
   "created_at": "2026-10-13T11:32:36.497470+00:00",
   "highest_portfolio_value": 10080.198108674087,
-  "last_execution_date": "2026-12-08",
+  "last_execution_date": "2026-12-10",
   "portfolio_id": "1590fe1a-3af8-458b-ac0d-875e10218243",
   "portfolio_version": "risk_parity_pyramid_v1",
   "positions": {
@@ -13,8 +13,8 @@
       "buy_score": 81.9,
       "highest_price": 302.1400146484375,
       "is_partial": false,
-      "last_price": 287.8800048828125,
-      "market_value": 525.7720801995553,
+      "last_price": 289.25,
+      "market_value": 528.2741823616007,
       "pyramid_min_price": 282.54,
       "pyramid_remaining_value": 0.0,
       "shares": 1.8263584524169425
