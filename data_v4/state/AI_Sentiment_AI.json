@@ -3,7 +3,7 @@
   "cooldowns": {},
   "created_at": "2026-10-13T11:32:36.497470+00:00",
   "highest_portfolio_value": 10081.380403730229,
-  "last_execution_date": "2026-12-11",
+  "last_execution_date": "2026-12-15",
   "portfolio_id": "35d41e09-8201-4d6e-a1a6-d6c099770057",
   "portfolio_version": "risk_parity_pyramid_v1",
   "positions": {
@@ -13,8 +13,8 @@
       "buy_score": 82.3,
       "highest_price": 302.1400146484375,
       "is_partial": false,
-      "last_price": 290.29998779296875,
-      "market_value": 538.7037995052058,
+      "last_price": 290.8800048828125,
+      "market_value": 539.7801254549664,
       "pyramid_min_price": 282.54,
       "pyramid_remaining_value": 0.0,
       "shares": 1.855679718076287
@@ -35,6 +35,6 @@
   "strategy": "AI_Sentiment_AI",
   "weekly_meta": {
     "buys_this_week": 0,
-    "iso_week": "2026-W50"
+    "iso_week": "2026-W51"
   }
 }
