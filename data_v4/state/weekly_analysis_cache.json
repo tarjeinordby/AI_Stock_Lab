@@ -1,18 +1,13 @@
 {
   "ABBV": {
     "action": "hold",
-    "catalysts": [
-      "Skyrizi/Rinvoq uptake driving EPS growth",
-      "Stock ~$15 below analyst avg target offers upside"
-    ],
-    "conviction": "medium",
-    "fetched_at": "2026-11-02T22:52:26.479678+00:00",
-    "reasoning": "EPS accelerating despite lumpy revenue; trading below avg target $305. Gross margin compression warrants monitoring.",
-    "risks": [
-      "Gross margin declining trend (74.7%\u219266.4%) suggests pricing/mix pressure",
-      "Revenue volatility may signal Humira biosimilar headwinds persisting"
-    ],
-    "source": "claude",
+    "catalysts": [],
+    "conviction": "low",
+    "error": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "fetched_at": "2026-12-21T22:12:33.429153+00:00",
+    "reasoning": "Ingen data tilgjengelig",
+    "risks": [],
+    "source": "fallback",
     "thesis_intact": true
   },
   "ABNB": {
@@ -97,18 +92,13 @@
   },
   "ROKU": {
     "action": "hold",
-    "catalysts": [
-      "Accelerating EPS growth trend may drive multiple expansion",
-      "Streaming consolidation could benefit Roku as neutral OS platform"
-    ],
-    "conviction": "medium",
-    "fetched_at": "2026-11-02T22:52:30.250186+00:00",
-    "reasoning": "EPS trajectory strong but revenue volatile and margins compressed. Stock near avg target limits upside near-term.",
-    "risks": [
-      "Gross margin deterioration from 49.7% to 43.4% signals pricing pressure",
-      "Inconsistent revenue growth raises platform monetization concerns"
-    ],
-    "source": "claude",
+    "catalysts": [],
+    "conviction": "low",
+    "error": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
+    "fetched_at": "2026-12-21T22:12:34.089747+00:00",
+    "reasoning": "Ingen data tilgjengelig",
+    "risks": [],
+    "source": "fallback",
     "thesis_intact": true
   },
   "TSM": {
