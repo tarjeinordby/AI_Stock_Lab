@@ -1,7 +1,7 @@
 {
   "ABBV": {
     "error": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
-    "fetched_at": "2026-12-24T01:08:25.042894+00:00",
+    "fetched_at": "2026-12-25T01:02:20.717242+00:00",
     "key_factors": [],
     "raw_score": 0.0,
     "score": 0.5,
@@ -112,7 +112,7 @@
   },
   "CBOE": {
     "error": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
-    "fetched_at": "2026-12-24T01:08:25.814425+00:00",
+    "fetched_at": "2026-12-25T01:02:21.386266+00:00",
     "key_factors": [],
     "raw_score": 0.0,
     "score": 0.5,
@@ -141,7 +141,7 @@
   },
   "COP": {
     "error": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
-    "fetched_at": "2026-12-24T01:08:28.893904+00:00",
+    "fetched_at": "2026-12-25T01:02:23.057996+00:00",
     "key_factors": [],
     "raw_score": 0.0,
     "score": 0.5,
@@ -172,7 +172,7 @@
   },
   "CVX": {
     "error": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
-    "fetched_at": "2026-12-24T01:08:28.091019+00:00",
+    "fetched_at": "2026-12-25T01:02:23.574054+00:00",
     "key_factors": [],
     "raw_score": 0.0,
     "score": 0.5,
@@ -201,7 +201,7 @@
   },
   "DOCU": {
     "error": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
-    "fetched_at": "2026-12-24T01:08:29.754481+00:00",
+    "fetched_at": "2026-12-25T01:02:24.116653+00:00",
     "key_factors": [],
     "raw_score": 0.0,
     "score": 0.5,
@@ -230,7 +230,7 @@
   },
   "EOG": {
     "error": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
-    "fetched_at": "2026-12-24T01:08:26.514967+00:00",
+    "fetched_at": "2026-12-25T01:02:21.988349+00:00",
     "key_factors": [],
     "raw_score": 0.0,
     "score": 0.5,
@@ -429,7 +429,7 @@
   },
   "OKTA": {
     "error": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
-    "fetched_at": "2026-12-22T02:32:46.442719+00:00",
+    "fetched_at": "2026-12-25T01:02:25.604363+00:00",
     "key_factors": [],
     "raw_score": 0.0,
     "score": 0.5,
@@ -449,7 +449,7 @@
   },
   "P": {
     "error": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
-    "fetched_at": "2026-12-24T01:08:30.522392+00:00",
+    "fetched_at": "2026-12-25T01:02:25.169676+00:00",
     "key_factors": [],
     "raw_score": 0.0,
     "score": 0.5,
@@ -489,7 +489,7 @@
   },
   "PSX": {
     "error": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
-    "fetched_at": "2026-12-24T01:08:27.326753+00:00",
+    "fetched_at": "2026-12-25T01:02:22.416703+00:00",
     "key_factors": [],
     "raw_score": 0.0,
     "score": 0.5,
@@ -684,7 +684,7 @@
   },
   "XOM": {
     "error": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase cred",
-    "fetched_at": "2026-12-24T01:08:31.192975+00:00",
+    "fetched_at": "2026-12-25T01:02:24.652705+00:00",
     "key_factors": [],
     "raw_score": 0.0,
     "score": 0.5,
