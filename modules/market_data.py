@@ -7,9 +7,7 @@ MIN_PRICE = 10
 MIN_AVG_DOLLAR_VOLUME = 25_000_000
 
 SUSPICIOUS_DAILY_MOVE = 0.15    # flag if >15% single-day change
-SPLIT_DAILY_DROP = 0.40         # >40% drop = possible split
 MAX_ZERO_VOLUME_DAYS = 3        # exclude if 0 volume for 3+ consecutive days
-_SPLIT_RATIOS = [2, 3, 4, 5, 10]
 
 
 FINAL_PRICE_DELAY_MINUTES = 20  # Yahoo quotes lag; the bar is not final right at the close
@@ -20,32 +18,24 @@ class StalePriceDataError(RuntimeError):
     """Raised when the price source does not have the session the signal is about."""
 
 
-def _detect_split_ratio(pct_drop):
-    """Guess split ratio from price drop. pct_drop is negative (e.g. -0.50 for 2:1)."""
-    for ratio in _SPLIT_RATIOS:
-        expected = 1 - (1.0 / ratio)   # 2:1 → 0.50, 3:1 → 0.667, etc.
-        if abs(abs(pct_drop) - expected) < 0.06:
-            return ratio
-    return None
-
-
 def run_data_quality_checks(market_data):
     """
-    Scan market_data for suspicious prices, zero-volume streaks, and possible splits.
+    Scan market_data for large price moves and zero-volume streaks.
 
-    Fixes applied in-place:
-      - Suspicious price (>15%, not split): last Close replaced with previous day's Close
+      - Large move (>15%): flagged only. The Close is never changed, because a real jump
+        or fall is exactly what the analysis and the stop-loss need to see.
       - Zero-volume streak (>=3 days): ticker removed from market_data
 
     Returns (market_data, quality_report) where quality_report = {
         "price_flags":      [{ticker, pct_change, last_price, prev_price}],
         "volume_excluded":  [{ticker, zero_days}],
-        "split_detected":   [{ticker, pct_drop, ratio, last_price, prev_price}],
+        "split_detected":   [] (kept for schema compatibility; splits come from the
+                            recorded split dates in modules/corporate_actions.py, never
+                            from a guess based on the size of a fall)
     }
     """
     price_flags = []
     volume_excluded = []
-    split_detected = []
     to_remove = set()
 
     for ticker, df in list(market_data.items()):
@@ -76,23 +66,7 @@ def run_data_quality_checks(market_data):
 
         pct_change = (last_price / prev_price) - 1
 
-        # Split: >40% single-day drop
-        if pct_change <= -SPLIT_DAILY_DROP:
-            ratio = _detect_split_ratio(pct_change)
-            split_detected.append({
-                "ticker": ticker,
-                "pct_drop": round(pct_change, 4),
-                "ratio": ratio,
-                "last_price": last_price,
-                "prev_price": prev_price,
-            })
-            continue
-
-        # Suspicious move: >15% in one day — replace last Close with prev to protect technicals
         if abs(pct_change) > SUSPICIOUS_DAILY_MOVE:
-            fixed_df = df.copy()
-            fixed_df.iloc[-1, fixed_df.columns.get_loc("Close")] = prev_price
-            market_data[ticker] = fixed_df
             price_flags.append({
                 "ticker": ticker,
                 "pct_change": round(pct_change, 4),
@@ -106,20 +80,17 @@ def run_data_quality_checks(market_data):
     quality_report = {
         "price_flags": price_flags,
         "volume_excluded": volume_excluded,
-        "split_detected": split_detected,
+        "split_detected": [],
     }
 
-    total = len(price_flags) + len(volume_excluded) + len(split_detected)
+    total = len(price_flags) + len(volume_excluded)
     if total:
         print(f"⚠️ Datakvalitet: {total} problem(er) oppdaget")
         for f in price_flags:
             sign = "+" if f["pct_change"] > 0 else ""
-            print(f"  ⚠️ {f['ticker']} {sign}{f['pct_change']:.0%} — mulig feil, bruker forrige kurs")
+            print(f"  ⚠️ {f['ticker']} {sign}{f['pct_change']:.0%} — stor bevegelse, flagget (kursen er beholdt)")
         for v in volume_excluded:
             print(f"  ⚠️ {v['ticker']} — 0 volum {v['zero_days']} dager, ekskludert")
-        for s in split_detected:
-            ratio_str = f" ({s['ratio']}:1 split?)" if s["ratio"] else ""
-            print(f"  ⚠️ {s['ticker']} {s['pct_drop']:.0%}{ratio_str} — mulig split")
 
     return market_data, quality_report
 

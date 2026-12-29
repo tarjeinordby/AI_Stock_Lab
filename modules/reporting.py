@@ -117,7 +117,7 @@ def _build_data_quality_section(quality_report):
     lines = [f"\n⚠️ DATAKVALITET: {total} aksjer flagget i dag"]
     for f in price_flags:
         sign = "+" if f["pct_change"] > 0 else ""
-        lines.append(f"  {f['ticker']}: {sign}{f['pct_change']:.0%} (mistenkelig)")
+        lines.append(f"  {f['ticker']}: {sign}{f['pct_change']:.0%} (stor bevegelse, kursen er beholdt)")
     for v in volume_excluded:
         lines.append(f"  {v['ticker']}: 0 volum {v['zero_days']} dager")
     for s in split_detected:
