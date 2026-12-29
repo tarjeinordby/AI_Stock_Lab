@@ -40,6 +40,8 @@ jobs:
       - name: Check out repository
         uses: actions/checkout@v4
         with:
+          # Nyeste versjon, ikke den som gjaldt da jobben ble satt i kø
+          ref: ${{ github.ref_name }}
           token: ${{ secrets.GITHUB_TOKEN }}
           fetch-depth: 0
 
