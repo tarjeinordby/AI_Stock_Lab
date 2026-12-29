@@ -592,13 +592,14 @@ def run_news(cfg):
         if e["serious"] and e["ticker"] in owned:
             lines.append(f"⚠️ {e['ticker']}: {e['summary']} {source['url']}")
         if e["serious"] and e["ticker"] in cands and e["ticker"] not in blocked:
-            new[e["ticker"]] = (e["summary"], e["id"] in fixed)
+            if not new.get(e["ticker"], ("", False))[1]:        # a notice to the SEC is never replaced
+                new[e["ticker"]] = (e["summary"], e["id"] in fixed)
     # A notice to the SEC always counts. The AI alone can only stop a few candidates.
     by_ai = [t for t, (_, sure) in new.items() if not sure]
     limit = max(3, int(cfg["ai"]["max_blocked_share"] * len(cands)))
     if by_ai and len(blocked) + len(new) > limit:
-        common.alert(f"AI ville stoppe {len(by_ai)} kandidater på én gang, og grensen er {limit} i måneden. Det er trolig "
-                     f"en feil, så ingen av dem er stoppet: {', '.join(by_ai[:15])}")
+        common.alert(f"AI ville stoppe {len(by_ai)} kandidater til, men {len(blocked)} er stoppet fra før og grensen er "
+                     f"{limit} i måneden. Det kan være en feil, så AI har ikke stoppet noen nå: {', '.join(by_ai[:15])}")
         new = {t: v for t, v in new.items() if v[1]}
     if new:
         blocked.update({t: text for t, (text, _) in new.items()})

@@ -275,3 +275,14 @@ def test_scout_source_must_be_opened_and_support_the_idea(claude, supports, copy
     claude.replies = [r]
     pick = {"ticker": "A", "name": "A", "reason": "r", "sources": [url]}
     assert (ai.check_sources(pick, CFG) is None) == ok
+
+
+def test_pdf_sources_are_not_opened(claude):
+    pick = {"ticker": "A", "name": "A", "reason": "r", "sources": ["https://a.com/report.PDF?x=1"]}
+    assert ai.check_sources(pick, CFG) and not claude.sent
+
+
+def test_opening_a_page_needs_room_for_a_large_document(claude):
+    common.add_cost("ai", 20.0, "before")
+    with pytest.raises(common.BudgetError):
+        ai.ask("t", "x", ai.obj(a=ai.INT), CFG, fetches=2)

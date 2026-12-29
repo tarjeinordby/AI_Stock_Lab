@@ -299,7 +299,7 @@ def test_ai_cannot_block_most_candidates_and_tarjei_is_told(world, cfg, monkeypa
     begin(world, cfg)
     run(world, cfg, "2027-01-01", "2027-01-08")
     assert list(news_run(cfg, monkeypatch, TICKERS, codes=["T03"])) == ["T03"]
-    assert any("trolig en feil" in m for m in world.sent)
+    assert any("kan være en feil" in m for m in world.sent)
     assert set(news_run(cfg, monkeypatch, ["T04", "T05"])) == {"T03", "T04", "T05"}
     assert "T04" in world.sent[-1]
 
@@ -332,3 +332,16 @@ def test_stop_can_be_lifted_by_hand(world, cfg):
 
 def test_ai_is_off_by_default():
     assert common.config()["ai_enabled"] is False
+
+
+def test_ai_news_cannot_replace_a_notice_to_the_sec(world, cfg, monkeypatch):
+    begin(world, cfg)
+    run(world, cfg, "2027-01-01", "2027-01-08")
+    extra = [{"id": t + "x", "ticker": t, "url": "u", "title": "t"} for t in TICKERS]
+    sec_item = {"id": "s", "ticker": "T05", "url": "u", "title": "t", "codes": ["1.03"]}
+    common.save("news_seen.json", {})
+    monkeypatch.setattr(bot.news, "collect", lambda *a: ([sec_item] + extra, []))
+    monkeypatch.setattr(ai, "check_news", lambda *a: [
+        {"id": i["id"], "ticker": i["ticker"], "serious": True, "kind": "annet", "summary": "s"} for i in extra])
+    bot.run_news(cfg)
+    assert common.load("blocked.json") == {"T05": "konkurs eller konkursbeskyttelse"}

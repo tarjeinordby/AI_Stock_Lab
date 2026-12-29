@@ -71,8 +71,9 @@ def ask(purpose, prompt, schema, cfg, effort="medium", searches=0, fetches=0, ma
     if model not in PRICES:
         raise AIError(f"Ukjent pris for {model}")
     i, o, _, _ = PRICES[model]
-    # A high estimate: 2.5 characters per token, the longest possible answer, 20,000 tokens per page read
-    estimate = ((len(prompt) / 2.5 + 20_000 * (searches + fetches)) * i + max_tokens * o) / 1e6 + searches * SEARCH_USD
+    # A high estimate: 2.5 characters per token, the longest possible answer, 20,000 tokens per search.
+    # An opened page can be a PDF, where the size limit does not apply: 125,000 tokens each
+    estimate = ((len(prompt) / 2.5 + 20_000 * searches + 125_000 * fetches) * i + max_tokens * o) / 1e6 + searches * SEARCH_USD
 
     request = {
         "model": model, "max_tokens": max_tokens, "system": SYSTEM,
@@ -264,7 +265,9 @@ SOURCE = obj(checks=arr(obj(source=STR, supports=BOOL, copy_of_x=BOOL, explanati
 
 def check_sources(pick, cfg):
     """Open the pages behind a pick. Returns what is wrong, or None when one page supports the idea."""
-    pages = outside_x(pick["sources"])[:3]
+    pages = [u for u in outside_x(pick["sources"]) if not u.lower().split("?")[0].endswith(".pdf")][:2]
+    if not pages:
+        return "ingen nettside å kontrollere"
     prompt = (
         f"Åpne hver av sidene og kontroller om de støtter begrunnelsen for {pick['name']} ({pick['ticker']}). supports er "
         "bare sann når siden selv omtaler selskapet og sier det som begrunnelsen bygger på. copy_of_x er sann når siden "
