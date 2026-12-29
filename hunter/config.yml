@@ -1,0 +1,46 @@
+# Rules for jegerboten. Changing a rule restarts the measurement (see README.md).
+enabled: false          # nothing runs until this is true
+ai_enabled: true        # false = trial with random picks also in the main bot
+start_cash: 10000
+cost_per_trade: 0.0025
+lotteries: 100
+
+universe:
+  indexes: [400, 600]
+  min_market_cap: 300000000
+  max_market_cap: 5000000000
+  min_daily_value: 5000000
+  max_debt_to_ebitda: 3.0
+  min_fcf_yield: 0.05
+  excluded_sectors: [Financials, Real Estate]
+
+hunter:
+  slots: 20
+  max_per_group: 4        # per sector, at purchase
+  trail: 0.35             # sell at 35 % below the highest close
+  max_weight: 0.25
+  startup_days: 28        # 5 purchases a week in the first four weeks, then monthly
+  startup_buys_per_week: 5
+
+scout:
+  enabled: true
+  slots: 10
+  max_per_group: 3        # per theme
+  trail: 0.35
+  max_weight: 0.25
+  buys_per_week: 2
+  max_month_rise: 0.50
+  max_days: 365           # then sold if behind the S&P 500
+
+brake:
+  drawdown: 0.40
+  pause_days: 183
+  halt_drawdown: 0.50     # all purchases stop until Tarjei decides
+
+ai:
+  model: claude-opus-5-6
+  monthly_cap_usd: 21
+  reserve_usd: 7          # reading reports stops here, so scores, news and the scout can still run
+x:
+  monthly_cap_usd: 14
+  accounts: []            # 10 user names, chosen by Tarjei

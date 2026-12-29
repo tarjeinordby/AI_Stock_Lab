@@ -1,0 +1,5990 @@
+{
+"AA": {
+"cik": 1675149,
+"index": 400,
+"name": "Alcoa",
+"sector": "Materials"
+},
+"AAL": {
+"cik": 6201,
+"index": 400,
+"name": "American Airlines Group",
+"sector": "Industrials"
+},
+"AAMI": {
+"cik": 1748824,
+"index": 600,
+"name": "Acadian Asset Management Inc.",
+"sector": "Financials"
+},
+"AAON": {
+"cik": 824142,
+"index": 400,
+"name": "AAON",
+"sector": "Industrials"
+},
+"AAP": {
+"cik": 1158449,
+"index": 600,
+"name": "Advance Auto Parts, Inc.",
+"sector": "Consumer Discretionary"
+},
+"AAT": {
+"cik": 1500217,
+"index": 600,
+"name": "American Assets Trust",
+"sector": "Real Estate"
+},
+"ABCB": {
+"cik": 351569,
+"index": 600,
+"name": "Ameris Bancorp",
+"sector": "Financials"
+},
+"ABG": {
+"cik": 1144980,
+"index": 600,
+"name": "Asbury Automotive Group",
+"sector": "Consumer Discretionary"
+},
+"ABM": {
+"cik": 771497,
+"index": 600,
+"name": "ABM Industries, Inc.",
+"sector": "Industrials"
+},
+"ACAD": {
+"cik": 1070494,
+"index": 600,
+"name": "Acadia Pharmaceuticals",
+"sector": "Health Care"
+},
+"ACHC": {
+"cik": 1520697,
+"index": 600,
+"name": "Acadia Healthcare",
+"sector": "Health Care"
+},
+"ACI": {
+"cik": 1646972,
+"index": 400,
+"name": "Albertsons",
+"sector": "Consumer Staples"
+},
+"ACIW": {
+"cik": 935036,
+"index": 600,
+"name": "ACI Worldwide",
+"sector": "Information Technology"
+},
+"ACLS": {
+"cik": 1113232,
+"index": 600,
+"name": "Axcelis Technologies, Inc.",
+"sector": "Information Technology"
+},
+"ACM": {
+"cik": 868857,
+"index": 400,
+"name": "AECOM",
+"sector": "Industrials"
+},
+"ACMR": {
+"cik": 1680062,
+"index": 600,
+"name": "ACM Research, Inc.",
+"sector": "Information Technology"
+},
+"ACT": {
+"cik": 1823529,
+"index": 600,
+"name": "Enact Holdings, Inc.",
+"sector": "Financials"
+},
+"ADAM": {
+"cik": 1273685,
+"index": 600,
+"name": "Adamas Trust, Inc.",
+"sector": "Real Estate"
+},
+"ADC": {
+"cik": 917251,
+"index": 400,
+"name": "Agree Realty",
+"sector": "Real Estate"
+},
+"ADEA": {
+"cik": 1803696,
+"index": 600,
+"name": "Adeia, Inc.",
+"sector": "Information Technology"
+},
+"ADIG": {
+"cik": 2105139,
+"index": 600,
+"name": "ADI Global Distribution",
+"sector": "Information Technology"
+},
+"ADMA": {
+"cik": 1368514,
+"index": 600,
+"name": "ADMA Biologics, Inc.",
+"sector": "Health Care"
+},
+"ADNT": {
+"cik": 1670541,
+"index": 600,
+"name": "Adient",
+"sector": "Consumer Discretionary"
+},
+"ADT": {
+"cik": 1703056,
+"index": 600,
+"name": "ADT Inc.",
+"sector": "Consumer Discretionary"
+},
+"ADUS": {
+"cik": 1468328,
+"index": 600,
+"name": "Addus HomeCare Corp.",
+"sector": "Health Care"
+},
+"AEIS": {
+"cik": 927003,
+"index": 400,
+"name": "Advanced Energy",
+"sector": "Information Technology"
+},
+"AEO": {
+"cik": 919012,
+"index": 600,
+"name": "American Eagle Outfitters",
+"sector": "Consumer Discretionary"
+},
+"AESI": {
+"cik": 1984060,
+"index": 600,
+"name": "Atlas Energy Solutions, Inc.",
+"sector": "Energy"
+},
+"AFG": {
+"cik": 1042046,
+"index": 400,
+"name": "American Financial Group",
+"sector": "Financials"
+},
+"AGCO": {
+"cik": 880266,
+"index": 400,
+"name": "AGCO",
+"sector": "Industrials"
+},
+"AGNC": {
+"cik": 1423689,
+"index": 400,
+"name": "AGNC Investment",
+"sector": "Financials"
+},
+"AGNT": {
+"cik": 1495932,
+"index": 600,
+"name": "eXp World Holdings, Inc.",
+"sector": "Real Estate"
+},
+"AGO": {
+"cik": 1273813,
+"index": 600,
+"name": "Assured Guaranty Ltd.",
+"sector": "Financials"
+},
+"AGX": {
+"cik": 100591,
+"index": 600,
+"name": "Argan, Inc.",
+"sector": "Industrials"
+},
+"AGYS": {
+"cik": 78749,
+"index": 600,
+"name": "Agilysys, Inc.",
+"sector": "Information Technology"
+},
+"AHCO": {
+"cik": 1725255,
+"index": 600,
+"name": "AdaptHealth Corp.",
+"sector": "Health Care"
+},
+"AHR": {
+"cik": 1632970,
+"index": 400,
+"name": "American Healthcare REIT",
+"sector": "Real Estate"
+},
+"AIN": {
+"cik": 819793,
+"index": 600,
+"name": "Albany International Corp.",
+"sector": "Industrials"
+},
+"AIR": {
+"cik": 1750,
+"index": 600,
+"name": "AAR Corp.",
+"sector": "Industrials"
+},
+"AIT": {
+"cik": 109563,
+"index": 400,
+"name": "Applied Industrial Technologies",
+"sector": "Industrials"
+},
+"AKR": {
+"cik": 899629,
+"index": 600,
+"name": "Acadia Realty Trust",
+"sector": "Real Estate"
+},
+"ALG": {
+"cik": 897077,
+"index": 600,
+"name": "Alamo Group",
+"sector": "Industrials"
+},
+"ALGM": {
+"cik": 866291,
+"index": 400,
+"name": "Allegro MicroSystems",
+"sector": "Information Technology"
+},
+"ALGT": {
+"cik": 1362468,
+"index": 600,
+"name": "Allegiant Travel Company",
+"sector": "Industrials"
+},
+"ALHC": {
+"cik": 1832466,
+"index": 600,
+"name": "Alignment Healthcare, Inc.",
+"sector": "Health Care"
+},
+"ALK": {
+"cik": 766421,
+"index": 400,
+"name": "Alaska Air Group",
+"sector": "Industrials"
+},
+"ALKS": {
+"cik": 1520262,
+"index": 600,
+"name": "Alkermes plc",
+"sector": "Health Care"
+},
+"ALLY": {
+"cik": 40729,
+"index": 400,
+"name": "Ally Financial",
+"sector": "Financials"
+},
+"ALRM": {
+"cik": 1459200,
+"index": 600,
+"name": "Alarm.Com, Inc.",
+"sector": "Financials"
+},
+"ALSN": {
+"cik": 1411207,
+"index": 400,
+"name": "Allison Transmission",
+"sector": "Industrials"
+},
+"ALV": {
+"cik": 1034670,
+"index": 400,
+"name": "Autoliv",
+"sector": "Consumer Discretionary"
+},
+"AM": {
+"cik": 1623925,
+"index": 400,
+"name": "Antero Midstream",
+"sector": "Energy"
+},
+"AMG": {
+"cik": 1004434,
+"index": 400,
+"name": "Affiliated Managers Group",
+"sector": "Financials"
+},
+"AMH": {
+"cik": 1562401,
+"index": 400,
+"name": "American Homes 4 Rent",
+"sector": "Real Estate"
+},
+"AMKR": {
+"cik": 1047127,
+"index": 400,
+"name": "Amkor Technology",
+"sector": "Information Technology"
+},
+"AMN": {
+"cik": 1142750,
+"index": 600,
+"name": "Amn Healthcare Services, Inc.",
+"sector": "Health Care"
+},
+"AMPH": {
+"cik": 1297184,
+"index": 600,
+"name": "Amphstar Pharmaceuticals, Inc.",
+"sector": "Health Care"
+},
+"AMR": {
+"cik": 1704715,
+"index": 600,
+"name": "Alpha Metallurgical Resources, Inc.",
+"sector": "Materials"
+},
+"AMRX": {
+"cik": 1723128,
+"index": 600,
+"name": "Amneal Pharmaceuticals",
+"sector": "Health Care"
+},
+"AMSF": {
+"cik": 1018979,
+"index": 600,
+"name": "Amerisafe, Inc.",
+"sector": "Financials"
+},
+"AMTM": {
+"cik": 2011286,
+"index": 600,
+"name": "Amentum",
+"sector": "Industrials"
+},
+"AN": {
+"cik": 350698,
+"index": 400,
+"name": "AutoNation",
+"sector": "Consumer Discretionary"
+},
+"ANDE": {
+"cik": 821026,
+"index": 600,
+"name": "The Andersons, Inc.",
+"sector": "Consumer Staples"
+},
+"ANF": {
+"cik": 1018840,
+"index": 400,
+"name": "Abercrombie & Fitch",
+"sector": "Consumer Discretionary"
+},
+"ANIP": {
+"cik": 1023024,
+"index": 600,
+"name": "ANI Pharmaceuticals, Inc.",
+"sector": "Health Care"
+},
+"AORT": {
+"cik": 784199,
+"index": 600,
+"name": "Artivion",
+"sector": "Health Care"
+},
+"AOSL": {
+"cik": 1387467,
+"index": 600,
+"name": "Alpha and Omega Semiconductor, Ltd.",
+"sector": "Information Technology"
+},
+"APAM": {
+"cik": 1517302,
+"index": 600,
+"name": "Artisan Partners Asset Management, Inc.",
+"sector": "Financials"
+},
+"APG": {
+"cik": 1796209,
+"index": 400,
+"name": "APi Group",
+"sector": "Industrials"
+},
+"APLE": {
+"cik": 1418121,
+"index": 600,
+"name": "Apple Hospitality REIT, Inc.",
+"sector": "Real Estate"
+},
+"APOG": {
+"cik": 6845,
+"index": 600,
+"name": "Apogee Enterprises, Inc.",
+"sector": "Industrials"
+},
+"APPF": {
+"cik": 1433195,
+"index": 400,
+"name": "AppFolio",
+"sector": "Information Technology"
+},
+"AR": {
+"cik": 1433270,
+"index": 400,
+"name": "Antero Resources",
+"sector": "Energy"
+},
+"ARCB": {
+"cik": 894405,
+"index": 600,
+"name": "ArcBest Corp.",
+"sector": "Industrials"
+},
+"ARLO": {
+"cik": 1736946,
+"index": 600,
+"name": "Arlo Technologies",
+"sector": "Information Technology"
+},
+"ARMK": {
+"cik": 1584509,
+"index": 400,
+"name": "Aramark",
+"sector": "Consumer Discretionary"
+},
+"AROC": {
+"cik": 1389050,
+"index": 600,
+"name": "Archrock, Inc.",
+"sector": "Energy"
+},
+"ARR": {
+"cik": 1428205,
+"index": 600,
+"name": "Armour Residential REIT",
+"sector": "Real Estate"
+},
+"ARW": {
+"cik": 7536,
+"index": 400,
+"name": "Arrow Electronics",
+"sector": "Information Technology"
+},
+"ARWR": {
+"cik": 879407,
+"index": 400,
+"name": "Arrowhead Pharmaceuticals",
+"sector": "Health Care"
+},
+"ASB": {
+"cik": 7789,
+"index": 400,
+"name": "Associated Bank",
+"sector": "Financials"
+},
+"ASH": {
+"cik": 1674862,
+"index": 400,
+"name": "Ashland Inc.[2]",
+"sector": "Materials"
+},
+"ASO": {
+"cik": 1817358,
+"index": 600,
+"name": "Academy Sports + Outdoors",
+"sector": "Consumer Discretionary"
+},
+"ASTE": {
+"cik": 792987,
+"index": 600,
+"name": "Astec Industries, Inc.",
+"sector": "Industrials"
+},
+"ASTH": {
+"cik": 1083446,
+"index": 600,
+"name": "Astrana Health, Inc.",
+"sector": "Health Care"
+},
+"ATEN": {
+"cik": 1580808,
+"index": 600,
+"name": "A10 Networks, Inc.",
+"sector": "Information Technology"
+},
+"ATI": {
+"cik": 1018963,
+"index": 400,
+"name": "ATI Inc.",
+"sector": "Industrials"
+},
+"ATMU": {
+"cik": 1921963,
+"index": 600,
+"name": "Atmus Filtration Technologies Inc.",
+"sector": "Industrials"
+},
+"ATR": {
+"cik": 896622,
+"index": 400,
+"name": "AptarGroup",
+"sector": "Materials"
+},
+"AUB": {
+"cik": 883948,
+"index": 600,
+"name": "Atlantic Union Bankshares, Corp.",
+"sector": "Financials"
+},
+"AVA": {
+"cik": 104918,
+"index": 600,
+"name": "Avista Corporation",
+"sector": "Utilities"
+},
+"AVAV": {
+"cik": 1368622,
+"index": 400,
+"name": "AeroVironment",
+"sector": "Industrials"
+},
+"AVNT": {
+"cik": 1122976,
+"index": 400,
+"name": "Avient",
+"sector": "Materials"
+},
+"AVPT": {
+"cik": 1777921,
+"index": 600,
+"name": "AvePoint",
+"sector": "Information Technology"
+},
+"AVT": {
+"cik": 8858,
+"index": 400,
+"name": "Avnet",
+"sector": "Information Technology"
+},
+"AVTR": {
+"cik": 1722482,
+"index": 400,
+"name": "Avantor",
+"sector": "Health Care"
+},
+"AWI": {
+"cik": 7431,
+"index": 600,
+"name": "Armstrong World Industries, Inc.",
+"sector": "Industrials"
+},
+"AWR": {
+"cik": 1056903,
+"index": 600,
+"name": "American States Water Company",
+"sector": "Utilities"
+},
+"AX": {
+"cik": 1299709,
+"index": 600,
+"name": "Axos Financial, Inc.",
+"sector": "Financials"
+},
+"AXTA": {
+"cik": 1616862,
+"index": 400,
+"name": "Axalta",
+"sector": "Materials"
+},
+"AYI": {
+"cik": 1144215,
+"index": 400,
+"name": "Acuity Inc.[3]",
+"sector": "Industrials"
+},
+"AZTA": {
+"cik": 933974,
+"index": 600,
+"name": "Azenta, Inc.",
+"sector": "Health Care"
+},
+"AZZ": {
+"cik": 8947,
+"index": 600,
+"name": "AZZ, Inc.",
+"sector": "Industrials"
+},
+"BAH": {
+"cik": 1443646,
+"index": 400,
+"name": "Booz Allen Hamilton",
+"sector": "Industrials"
+},
+"BANC": {
+"cik": 1169770,
+"index": 600,
+"name": "Banc Of California, Inc.",
+"sector": "Financials"
+},
+"BANF": {
+"cik": 760498,
+"index": 600,
+"name": "Bancfirst Corp",
+"sector": "Financials"
+},
+"BANR": {
+"cik": 946673,
+"index": 600,
+"name": "Banner Corporation",
+"sector": "Financials"
+},
+"BBT": {
+"cik": 1108134,
+"index": 600,
+"name": "Beacon Financial Corp.",
+"sector": "Financials"
+},
+"BBWI": {
+"cik": 701985,
+"index": 400,
+"name": "Bath & Body Works, Inc.",
+"sector": "Consumer Discretionary"
+},
+"BC": {
+"cik": 14930,
+"index": 400,
+"name": "Brunswick",
+"sector": "Consumer Discretionary"
+},
+"BCC": {
+"cik": 1328581,
+"index": 600,
+"name": "Boise Cascade",
+"sector": "Industrials"
+},
+"BCO": {
+"cik": 78890,
+"index": 400,
+"name": "Brink's",
+"sector": "Industrials"
+},
+"BCPC": {
+"cik": 9326,
+"index": 600,
+"name": "Balchem Corporation",
+"sector": "Materials"
+},
+"BDC": {
+"cik": 913142,
+"index": 400,
+"name": "Belden Inc.",
+"sector": "Information Technology"
+},
+"BFAM": {
+"cik": 1437578,
+"index": 600,
+"name": "Bright Horizons Family Solutions Inc.",
+"sector": "Consumer Discretionary"
+},
+"BFH": {
+"cik": 1101215,
+"index": 600,
+"name": "Bread Financial Holdings, Inc.",
+"sector": "Financials"
+},
+"BFS": {
+"cik": 907254,
+"index": 600,
+"name": "Saul Centers, Inc.",
+"sector": "Real Estate"
+},
+"BGC": {
+"cik": 1094831,
+"index": 600,
+"name": "BGC Group, Inc.",
+"sector": "Financials"
+},
+"BHE": {
+"cik": 863436,
+"index": 600,
+"name": "Benchmark Electronics, Inc.",
+"sector": "Information Technology"
+},
+"BHF": {
+"cik": 1685040,
+"index": 400,
+"name": "Brighthouse Financial",
+"sector": "Financials"
+},
+"BILL": {
+"cik": 1786352,
+"index": 400,
+"name": "Bill Holdings",
+"sector": "Information Technology"
+},
+"BIO": {
+"cik": 12208,
+"index": 400,
+"name": "Bio-Rad Laboratories",
+"sector": "Health Care"
+},
+"BJ": {
+"cik": 1531152,
+"index": 400,
+"name": "BJ's Wholesale Club",
+"sector": "Consumer Staples"
+},
+"BJRI": {
+"cik": 1013488,
+"index": 600,
+"name": "BJ's Restaurants, Inc.",
+"sector": "Consumer Discretionary"
+},
+"BKE": {
+"cik": 885245,
+"index": 600,
+"name": "The Buckle, Inc.",
+"sector": "Consumer Discretionary"
+},
+"BKU": {
+"cik": 1504008,
+"index": 600,
+"name": "BankUnited, Inc.",
+"sector": "Financials"
+},
+"BL": {
+"cik": 1666134,
+"index": 600,
+"name": "BlackLine Systems, Inc.",
+"sector": "Information Technology"
+},
+"BLKB": {
+"cik": 1280058,
+"index": 600,
+"name": "Blackbaud",
+"sector": "Information Technology"
+},
+"BMI": {
+"cik": 9092,
+"index": 600,
+"name": "Badger Meter, Inc.",
+"sector": "Information Technology"
+},
+"BMRN": {
+"cik": 1048477,
+"index": 400,
+"name": "BioMarin Pharmaceutical",
+"sector": "Health Care"
+},
+"BNL": {
+"cik": 1424182,
+"index": 600,
+"name": "Broadstone Net Lease, Inc.",
+"sector": "Real Estate"
+},
+"BOH": {
+"cik": 46195,
+"index": 600,
+"name": "Bank of Hawaii",
+"sector": "Financials"
+},
+"BOOT": {
+"cik": 1610250,
+"index": 600,
+"name": "Boot Barn Holdings, Inc.",
+"sector": "Consumer Discretionary"
+},
+"BOX": {
+"cik": 1372612,
+"index": 600,
+"name": "Box, Inc.",
+"sector": "Information Technology"
+},
+"BRC": {
+"cik": 746598,
+"index": 600,
+"name": "Brady Corporation",
+"sector": "Industrials"
+},
+"BRKR": {
+"cik": 1109354,
+"index": 400,
+"name": "Bruker",
+"sector": "Health Care"
+},
+"BROS": {
+"cik": 1866581,
+"index": 400,
+"name": "Dutch Bros Inc.",
+"sector": "Consumer Discretionary"
+},
+"BRX": {
+"cik": 1581068,
+"index": 400,
+"name": "Brixmor Property Group",
+"sector": "Real Estate"
+},
+"BSY": {
+"cik": 1031308,
+"index": 400,
+"name": "Bentley Systems",
+"sector": "Information Technology"
+},
+"BTSG": {
+"cik": 1865782,
+"index": 400,
+"name": "BrightSpring Health Services",
+"sector": "Health Care"
+},
+"BTU": {
+"cik": 1064728,
+"index": 600,
+"name": "Peabody Energy, Inc.",
+"sector": "Energy"
+},
+"BURL": {
+"cik": 1579298,
+"index": 400,
+"name": "Burlington Stores",
+"sector": "Consumer Discretionary"
+},
+"BWA": {
+"cik": 908255,
+"index": 400,
+"name": "BorgWarner",
+"sector": "Consumer Discretionary"
+},
+"BWXT": {
+"cik": 1486957,
+"index": 400,
+"name": "BWX Technologies",
+"sector": "Industrials"
+},
+"BXMT": {
+"cik": 1061630,
+"index": 600,
+"name": "Blackstone Mortgage Trust, Inc.",
+"sector": "Financials"
+},
+"BYD": {
+"cik": 906553,
+"index": 400,
+"name": "Boyd Gaming",
+"sector": "Consumer Discretionary"
+},
+"CACC": {
+"cik": 885550,
+"index": 600,
+"name": "Credit Acceptance",
+"sector": "Financials"
+},
+"CACI": {
+"cik": 16058,
+"index": 400,
+"name": "CACI International",
+"sector": "Industrials"
+},
+"CAG": {
+"cik": 23217,
+"index": 600,
+"name": "Conagra Brands",
+"sector": "Consumer Staples"
+},
+"CAKE": {
+"cik": 887596,
+"index": 600,
+"name": "The Cheesecake Factory, Inc.",
+"sector": "Consumer Discretionary"
+},
+"CALM": {
+"cik": 16160,
+"index": 600,
+"name": "Cal-Maine Foods, Inc.",
+"sector": "Consumer Staples"
+},
+"CALX": {
+"cik": 1406666,
+"index": 600,
+"name": "Calix",
+"sector": "Information Technology"
+},
+"CALY": {
+"cik": 837465,
+"index": 600,
+"name": "Callaway Golf Company",
+"sector": "Consumer Discretionary"
+},
+"CAR": {
+"cik": 723612,
+"index": 400,
+"name": "Avis Budget Group",
+"sector": "Industrials"
+},
+"CARG": {
+"cik": 1494259,
+"index": 600,
+"name": "CarGurus",
+"sector": "Communication Services"
+},
+"CART": {
+"cik": 1579091,
+"index": 400,
+"name": "Maplebear Inc.",
+"sector": "Consumer Staples"
+},
+"CASH": {
+"cik": 907471,
+"index": 600,
+"name": "Pathward Financial, Inc.",
+"sector": "Financials"
+},
+"CATY": {
+"cik": 861842,
+"index": 600,
+"name": "Cathay General Bancorp",
+"sector": "Financials"
+},
+"CAVA": {
+"cik": 1639438,
+"index": 400,
+"name": "Cava Group",
+"sector": "Consumer Discretionary"
+},
+"CBRL": {
+"cik": 1067294,
+"index": 600,
+"name": "Cracker Barrel",
+"sector": "Consumer Discretionary"
+},
+"CBSH": {
+"cik": 22356,
+"index": 400,
+"name": "Commerce Bancshares",
+"sector": "Financials"
+},
+"CBT": {
+"cik": 16040,
+"index": 400,
+"name": "Cabot Corp",
+"sector": "Materials"
+},
+"CBU": {
+"cik": 723188,
+"index": 600,
+"name": "Community Bank System, Inc.",
+"sector": "Financials"
+},
+"CC": {
+"cik": 1627223,
+"index": 600,
+"name": "Chemours",
+"sector": "Materials"
+},
+"CCK": {
+"cik": 1219601,
+"index": 400,
+"name": "Crown Holdings",
+"sector": "Materials"
+},
+"CCOI": {
+"cik": 1158324,
+"index": 600,
+"name": "Cogent Communications Holdings, Inc.",
+"sector": "Communication Services"
+},
+"CCS": {
+"cik": 1576940,
+"index": 600,
+"name": "Century Communities, Inc.",
+"sector": "Consumer Discretionary"
+},
+"CDE": {
+"cik": 215466,
+"index": 400,
+"name": "Coeur Mining",
+"sector": "Materials"
+},
+"CDP": {
+"cik": 860546,
+"index": 400,
+"name": "COPT Defense Properties",
+"sector": "Real Estate"
+},
+"CE": {
+"cik": 1306830,
+"index": 600,
+"name": "Celanese",
+"sector": "Materials"
+},
+"CELH": {
+"cik": 1341766,
+"index": 400,
+"name": "Celsius Holdings",
+"sector": "Consumer Staples"
+},
+"CENT": {
+"cik": 887733,
+"index": 600,
+"name": "Central Garden & Pet Company",
+"sector": "Consumer Staples"
+},
+"CENTA": {
+"cik": 887733,
+"index": 600,
+"name": "Central Garden & Pet Company (Class A)",
+"sector": "Consumer Staples"
+},
+"CENX": {
+"cik": 949157,
+"index": 600,
+"name": "Century Aluminum Company",
+"sector": "Materials"
+},
+"CERT": {
+"cik": 1827090,
+"index": 600,
+"name": "Certara, Inc.",
+"sector": "Health Care"
+},
+"CFFN": {
+"cik": 1490906,
+"index": 600,
+"name": "Capitol Federal Savings Bank",
+"sector": "Financials"
+},
+"CFR": {
+"cik": 39263,
+"index": 400,
+"name": "Frost Bank",
+"sector": "Financials"
+},
+"CG": {
+"cik": 1527166,
+"index": 400,
+"name": "Carlyle Group (The)",
+"sector": "Financials"
+},
+"CGNX": {
+"cik": 851205,
+"index": 400,
+"name": "Cognex",
+"sector": "Information Technology"
+},
+"CHCO": {
+"cik": 726854,
+"index": 600,
+"name": "City Holding Company",
+"sector": "Financials"
+},
+"CHDN": {
+"cik": 20212,
+"index": 400,
+"name": "Churchill Downs Inc.",
+"sector": "Consumer Discretionary"
+},
+"CHE": {
+"cik": 19584,
+"index": 400,
+"name": "Chemed Corp.",
+"sector": "Health Care"
+},
+"CHEF": {
+"cik": 1517175,
+"index": 600,
+"name": "Chefs' Warehouse, Inc.",
+"sector": "Consumer Staples"
+},
+"CHH": {
+"cik": 1046311,
+"index": 400,
+"name": "Choice Hotels",
+"sector": "Consumer Discretionary"
+},
+"CHRD": {
+"cik": 1486159,
+"index": 400,
+"name": "Chord Energy",
+"sector": "Energy"
+},
+"CHWY": {
+"cik": 1766502,
+"index": 400,
+"name": "Chewy",
+"sector": "Consumer Discretionary"
+},
+"CHYM": {
+"cik": null,
+"index": 400,
+"name": "Chime Financial",
+"sector": "Financials"
+},
+"CLF": {
+"cik": 764065,
+"index": 400,
+"name": "Cleveland-Cliffs",
+"sector": "Materials"
+},
+"CLH": {
+"cik": 822818,
+"index": 400,
+"name": "Clean Harbors",
+"sector": "Industrials"
+},
+"CLSK": {
+"cik": 827876,
+"index": 600,
+"name": "CleanSpark, Inc.",
+"sector": "Information Technology"
+},
+"CMC": {
+"cik": 22444,
+"index": 400,
+"name": "Commercial Metals",
+"sector": "Materials"
+},
+"CNH": {
+"cik": 1567094,
+"index": 400,
+"name": "CNH Industrial",
+"sector": "Industrials"
+},
+"CNK": {
+"cik": 1385280,
+"index": 600,
+"name": "Cinemark Holdings, Inc.",
+"sector": "Communication Services"
+},
+"CNM": {
+"cik": 1856525,
+"index": 400,
+"name": "Core & Main",
+"sector": "Industrials"
+},
+"CNMD": {
+"cik": 816956,
+"index": 600,
+"name": "CONMED Corporation",
+"sector": "Health Care"
+},
+"CNO": {
+"cik": 1224608,
+"index": 400,
+"name": "CNO Financial Group",
+"sector": "Financials"
+},
+"CNR": {
+"cik": 1710366,
+"index": 600,
+"name": "Core Natural Resources, Inc.",
+"sector": "Energy"
+},
+"CNS": {
+"cik": 1284812,
+"index": 600,
+"name": "Cohen & Steers, Inc.",
+"sector": "Financials"
+},
+"CNX": {
+"cik": 1070412,
+"index": 400,
+"name": "CNX Resources",
+"sector": "Energy"
+},
+"CNXC": {
+"cik": 1803599,
+"index": 600,
+"name": "Concentrix",
+"sector": "Industrials"
+},
+"CNXN": {
+"cik": 1050377,
+"index": 600,
+"name": "PC Connection, Inc.",
+"sector": "Information Technology"
+},
+"COCO": {
+"cik": 1482981,
+"index": 600,
+"name": "The Vita Coco Company",
+"sector": "Consumer Staples"
+},
+"COHU": {
+"cik": 21535,
+"index": 600,
+"name": "Cohu, Inc.",
+"sector": "Information Technology"
+},
+"COKE": {
+"cik": 317540,
+"index": 400,
+"name": "Coca-Cola Consolidated",
+"sector": "Consumer Staples"
+},
+"COLB": {
+"cik": 887343,
+"index": 400,
+"name": "Columbia Banking System",
+"sector": "Financials"
+},
+"COLL": {
+"cik": 1267565,
+"index": 600,
+"name": "Collegium Pharmaceutical, Inc.",
+"sector": "Health Care"
+},
+"COLM": {
+"cik": 1050797,
+"index": 400,
+"name": "Columbia Sportswear",
+"sector": "Consumer Discretionary"
+},
+"CON": {
+"cik": 2014596,
+"index": 600,
+"name": "Concentra Group Holdings Parent, Inc.",
+"sector": "Health Care"
+},
+"CORT": {
+"cik": 1088856,
+"index": 600,
+"name": "Corcept Therapeutics Incorporated",
+"sector": "Health Care"
+},
+"COTY": {
+"cik": 1024305,
+"index": 600,
+"name": "Coty",
+"sector": "Consumer Staples"
+},
+"CPB": {
+"cik": 16732,
+"index": 600,
+"name": "The Campbell's Company",
+"sector": "Consumer Staples"
+},
+"CPF": {
+"cik": 701347,
+"index": 600,
+"name": "Central Pacific Financial Corp.",
+"sector": "Financials"
+},
+"CPK": {
+"cik": 19745,
+"index": 600,
+"name": "Chesapeake Utilities Corp.",
+"sector": "Utilities"
+},
+"CR": {
+"cik": 1944013,
+"index": 400,
+"name": "Crane",
+"sector": "Industrials"
+},
+"CRBG": {
+"cik": 1889539,
+"index": 400,
+"name": "Corebridge Financial",
+"sector": "Financials"
+},
+"CRC": {
+"cik": 1609253,
+"index": 600,
+"name": "California Resources Corporation",
+"sector": "Energy"
+},
+"CRGY": {
+"cik": 1866175,
+"index": 600,
+"name": "Crescent Energy Company",
+"sector": "Energy"
+},
+"CRI": {
+"cik": 1060822,
+"index": 600,
+"name": "Carter's, Inc.",
+"sector": "Consumer Discretionary"
+},
+"CRK": {
+"cik": 23194,
+"index": 600,
+"name": "Comstock Resources, Inc.",
+"sector": "Energy"
+},
+"CROX": {
+"cik": 1334036,
+"index": 400,
+"name": "Crocs",
+"sector": "Consumer Discretionary"
+},
+"CRS": {
+"cik": 17843,
+"index": 400,
+"name": "Carpenter Technology",
+"sector": "Industrials"
+},
+"CRSR": {
+"cik": 1743759,
+"index": 600,
+"name": "Corsair Gaming",
+"sector": "Information Technology"
+},
+"CRUS": {
+"cik": 772406,
+"index": 400,
+"name": "Cirrus Logic",
+"sector": "Information Technology"
+},
+"CRVL": {
+"cik": 874866,
+"index": 600,
+"name": "CorVel Corporation",
+"sector": "Health Care"
+},
+"CSL": {
+"cik": 790051,
+"index": 400,
+"name": "Carlisle Companies",
+"sector": "Industrials"
+},
+"CSR": {
+"cik": 798359,
+"index": 600,
+"name": "Centerspace Trust",
+"sector": "Real Estate"
+},
+"CSW": {
+"cik": 1624794,
+"index": 600,
+"name": "CSW Industrials, Inc.",
+"sector": "Industrials"
+},
+"CTRE": {
+"cik": 1590717,
+"index": 400,
+"name": "CareTrust REIT",
+"sector": "Real Estate"
+},
+"CTS": {
+"cik": 26058,
+"index": 600,
+"name": "CTS Corporation",
+"sector": "Information Technology"
+},
+"CTVA": {
+"cik": 1755672,
+"index": 400,
+"name": "Corteva",
+"sector": "Materials"
+},
+"CUBE": {
+"cik": 1298675,
+"index": 400,
+"name": "CubeSmart",
+"sector": "Real Estate"
+},
+"CUBI": {
+"cik": 1488813,
+"index": 600,
+"name": "Customers Bancorp, Inc.",
+"sector": "Financials"
+},
+"CURB": {
+"cik": 2027317,
+"index": 600,
+"name": "Curbline Properties Corp.",
+"sector": "Real Estate"
+},
+"CUZ": {
+"cik": 25232,
+"index": 400,
+"name": "Cousins Properties",
+"sector": "Real Estate"
+},
+"CVBF": {
+"cik": 354647,
+"index": 600,
+"name": "CVB Financial Corp.",
+"sector": "Financials"
+},
+"CVCO": {
+"cik": 278166,
+"index": 600,
+"name": "Cavco Industries, Inc.",
+"sector": "Consumer Discretionary"
+},
+"CVI": {
+"cik": 1376139,
+"index": 600,
+"name": "CVR Energy, Inc.",
+"sector": "Energy"
+},
+"CVLT": {
+"cik": 1169561,
+"index": 400,
+"name": "CommVault Systems",
+"sector": "Information Technology"
+},
+"CVSA": {
+"cik": 730464,
+"index": 600,
+"name": "Covista Inc.",
+"sector": "Consumer Discretionary"
+},
+"CW": {
+"cik": 26324,
+"index": 400,
+"name": "Curtiss-Wright",
+"sector": "Industrials"
+},
+"CWEN": {
+"cik": 1567683,
+"index": 600,
+"name": "Clearway Energy, Inc.",
+"sector": "Utilities"
+},
+"CWK": {
+"cik": 1628369,
+"index": 600,
+"name": "Cushman & Wakefield plc",
+"sector": "Real Estate"
+},
+"CWST": {
+"cik": 911177,
+"index": 600,
+"name": "Casella Waste Systems, Inc.",
+"sector": "Industrials"
+},
+"CWT": {
+"cik": 1035201,
+"index": 600,
+"name": "California Water Service Group",
+"sector": "Utilities"
+},
+"CXM": {
+"cik": 1569345,
+"index": 600,
+"name": "Sprinklr, Inc.",
+"sector": "Information Technology"
+},
+"CXT": {
+"cik": 25445,
+"index": 400,
+"name": "Crane NXT",
+"sector": "Information Technology"
+},
+"CXW": {
+"cik": 1070985,
+"index": 600,
+"name": "CoreCivic",
+"sector": "Industrials"
+},
+"CYTK": {
+"cik": 1061983,
+"index": 400,
+"name": "Cytokinetics",
+"sector": "Health Care"
+},
+"CZR": {
+"cik": 1590895,
+"index": 600,
+"name": "Caesars Entertainment",
+"sector": "Consumer Discretionary"
+},
+"DAN": {
+"cik": 26780,
+"index": 600,
+"name": "Dana Incorporated",
+"sector": "Consumer Discretionary"
+},
+"DAR": {
+"cik": 916540,
+"index": 400,
+"name": "Darling Ingredients",
+"sector": "Consumer Staples"
+},
+"DAVE": {
+"cik": 1841408,
+"index": 600,
+"name": "Dave, Inc.",
+"sector": "Financials"
+},
+"DBD": {
+"cik": 28823,
+"index": 600,
+"name": "Diebold Nixdorf",
+"sector": "Information Technology"
+},
+"DBX": {
+"cik": 1467623,
+"index": 400,
+"name": "Dropbox",
+"sector": "Information Technology"
+},
+"DCH": {
+"cik": 1062231,
+"index": 600,
+"name": "Dauch Corporation",
+"sector": "Consumer Discretionary"
+},
+"DCI": {
+"cik": 29644,
+"index": 400,
+"name": "Donaldson Company",
+"sector": "Industrials"
+},
+"DCOM": {
+"cik": 846617,
+"index": 600,
+"name": "Dime Community Bancshares, Inc.",
+"sector": "Financials"
+},
+"DEA": {
+"cik": 1622194,
+"index": 600,
+"name": "Easterly Government Properties, Inc.",
+"sector": "Real Estate"
+},
+"DEI": {
+"cik": 1364250,
+"index": 600,
+"name": "Douglas Emmett",
+"sector": "Real Estate"
+},
+"DFH": {
+"cik": 1825088,
+"index": 600,
+"name": "Dream Finders Homes, Inc.",
+"sector": "Consumer Discretionary"
+},
+"DFIN": {
+"cik": 1669811,
+"index": 600,
+"name": "Donnelley Financial Solutions, Inc.",
+"sector": "Financials"
+},
+"DGII": {
+"cik": 854775,
+"index": 600,
+"name": "Digi International Inc.",
+"sector": "Information Technology"
+},
+"DINO": {
+"cik": 1915657,
+"index": 400,
+"name": "HF Sinclair",
+"sector": "Energy"
+},
+"DIOD": {
+"cik": 29002,
+"index": 600,
+"name": "Diodes Incorporated",
+"sector": "Information Technology"
+},
+"DKS": {
+"cik": 1089063,
+"index": 400,
+"name": "Dick's Sporting Goods",
+"sector": "Consumer Discretionary"
+},
+"DLB": {
+"cik": 1308547,
+"index": 400,
+"name": "Dolby",
+"sector": "Information Technology"
+},
+"DLX": {
+"cik": 27996,
+"index": 600,
+"name": "Deluxe Corporation",
+"sector": "Industrials"
+},
+"DMC": {
+"cik": 1047340,
+"index": 600,
+"name": "Del Monte Corporation",
+"sector": "Consumer Staples"
+},
+"DNOW": {
+"cik": 1599617,
+"index": 600,
+"name": "NOW Inc",
+"sector": "Industrials"
+},
+"DOCN": {
+"cik": 1582961,
+"index": 400,
+"name": "DigitalOcean",
+"sector": "Information Technology"
+},
+"DOCS": {
+"cik": 1516513,
+"index": 400,
+"name": "Doximity",
+"sector": "Health Care"
+},
+"DOCU": {
+"cik": 1261333,
+"index": 400,
+"name": "Docusign",
+"sector": "Information Technology"
+},
+"DORM": {
+"cik": 868780,
+"index": 600,
+"name": "Dorman Products, Inc.",
+"sector": "Consumer Discretionary"
+},
+"DRH": {
+"cik": 1298946,
+"index": 600,
+"name": "DiamondRock Hospitality Company",
+"sector": "Real Estate"
+},
+"DT": {
+"cik": 1773383,
+"index": 400,
+"name": "Dynatrace",
+"sector": "Information Technology"
+},
+"DTM": {
+"cik": 1842022,
+"index": 400,
+"name": "DT Midstream",
+"sector": "Energy"
+},
+"DUOL": {
+"cik": 1562088,
+"index": 400,
+"name": "Duolingo",
+"sector": "Consumer Discretionary"
+},
+"DV": {
+"cik": 1819928,
+"index": 600,
+"name": "DoubleVerify Holdings Inc.",
+"sector": "Communication Services"
+},
+"DXC": {
+"cik": 1688568,
+"index": 600,
+"name": "DXC Technology",
+"sector": "Information Technology"
+},
+"DXPE": {
+"cik": 1020710,
+"index": 600,
+"name": "DXP Enterprises, Inc.",
+"sector": "Industrials"
+},
+"DY": {
+"cik": 67215,
+"index": 400,
+"name": "Dycom Industries",
+"sector": "Industrials"
+},
+"EAT": {
+"cik": 703351,
+"index": 600,
+"name": "Brinker International, Inc.",
+"sector": "Consumer Discretionary"
+},
+"EBC": {
+"cik": 1810546,
+"index": 600,
+"name": "Eastern Bankshares, Inc.",
+"sector": "Financials"
+},
+"ECG": {
+"cik": 2015845,
+"index": 600,
+"name": "Everus Construction Group, Inc.",
+"sector": "Industrials"
+},
+"ECPG": {
+"cik": 1084961,
+"index": 600,
+"name": "Encore Capital Group, Inc.",
+"sector": "Financials"
+},
+"EEFT": {
+"cik": 1029199,
+"index": 400,
+"name": "Euronet Worldwide",
+"sector": "Financials"
+},
+"EFC": {
+"cik": 1411342,
+"index": 600,
+"name": "Ellington Financial, Inc.",
+"sector": "Financials"
+},
+"EFOR": {
+"cik": 890564,
+"index": 600,
+"name": "Everforth Inc.",
+"sector": "Information Technology"
+},
+"EGBN": {
+"cik": 1050441,
+"index": 600,
+"name": "Eagle Bancorp Inc",
+"sector": "Financials"
+},
+"EGP": {
+"cik": 49600,
+"index": 400,
+"name": "EastGroup Properties",
+"sector": "Real Estate"
+},
+"EHC": {
+"cik": 785161,
+"index": 400,
+"name": "Encompass Health",
+"sector": "Health Care"
+},
+"EIG": {
+"cik": 1379041,
+"index": 600,
+"name": "Employers Holdings, Inc.",
+"sector": "Financials"
+},
+"ELAN": {
+"cik": 1739104,
+"index": 400,
+"name": "Elanco",
+"sector": "Health Care"
+},
+"ELF": {
+"cik": 1600033,
+"index": 400,
+"name": "e.l.f. Beauty",
+"sector": "Consumer Staples"
+},
+"ELS": {
+"cik": 895417,
+"index": 400,
+"name": "Equity Lifestyle Properties",
+"sector": "Real Estate"
+},
+"EMN": {
+"cik": 915389,
+"index": 600,
+"name": "Eastman Chemical Company",
+"sector": "Materials"
+},
+"ENOV": {
+"cik": 1420800,
+"index": 600,
+"name": "Enovis",
+"sector": "Health Care"
+},
+"ENPH": {
+"cik": 1463101,
+"index": 600,
+"name": "Enphase Energy",
+"sector": "Information Technology"
+},
+"ENR": {
+"cik": 1632790,
+"index": 600,
+"name": "Energizer",
+"sector": "Consumer Staples"
+},
+"ENS": {
+"cik": 1289308,
+"index": 400,
+"name": "EnerSys",
+"sector": "Industrials"
+},
+"ENSG": {
+"cik": 1125376,
+"index": 400,
+"name": "Ensign Group",
+"sector": "Health Care"
+},
+"ENTG": {
+"cik": 1101302,
+"index": 400,
+"name": "Entegris",
+"sector": "Information Technology"
+},
+"ENVA": {
+"cik": 1529864,
+"index": 600,
+"name": "Enova International, Inc.",
+"sector": "Financials"
+},
+"EPAC": {
+"cik": 6955,
+"index": 600,
+"name": "Enerpac Tool Group",
+"sector": "Industrials"
+},
+"EPAM": {
+"cik": 1352010,
+"index": 600,
+"name": "EPAM Systems",
+"sector": "Information Technology"
+},
+"EPC": {
+"cik": 1096752,
+"index": 600,
+"name": "Edgewell Personal Care",
+"sector": "Consumer Staples"
+},
+"EPR": {
+"cik": 1045450,
+"index": 400,
+"name": "EPR Properties",
+"sector": "Real Estate"
+},
+"EPRT": {
+"cik": 1728951,
+"index": 600,
+"name": "Essential Properties Realty Trust, Inc.",
+"sector": "Real Estate"
+},
+"EQH": {
+"cik": 1333986,
+"index": 400,
+"name": "Equitable Holdings",
+"sector": "Financials"
+},
+"ESAB": {
+"cik": 1877322,
+"index": 400,
+"name": "ESAB",
+"sector": "Industrials"
+},
+"ESE": {
+"cik": 866706,
+"index": 600,
+"name": "ESCO Technologies Inc.",
+"sector": "Industrials"
+},
+"ESI": {
+"cik": 1590714,
+"index": 600,
+"name": "Element Solutions",
+"sector": "Materials"
+},
+"ESNT": {
+"cik": 1448893,
+"index": 400,
+"name": "Essent Group Ltd.",
+"sector": "Financials"
+},
+"ETSY": {
+"cik": 1370637,
+"index": 600,
+"name": "Etsy",
+"sector": "Consumer Discretionary"
+},
+"EVR": {
+"cik": 1360901,
+"index": 400,
+"name": "Evercore",
+"sector": "Financials"
+},
+"EVTC": {
+"cik": 1559865,
+"index": 600,
+"name": "EVERTEC, Inc.",
+"sector": "Financials"
+},
+"EWBC": {
+"cik": 1069157,
+"index": 400,
+"name": "East West Bancorp",
+"sector": "Financials"
+},
+"EXEL": {
+"cik": 939767,
+"index": 400,
+"name": "Exelixis",
+"sector": "Health Care"
+},
+"EXLS": {
+"cik": 1297989,
+"index": 400,
+"name": "EXL Service",
+"sector": "Industrials"
+},
+"EXP": {
+"cik": 918646,
+"index": 400,
+"name": "Eagle Materials",
+"sector": "Materials"
+},
+"EXPO": {
+"cik": 851520,
+"index": 400,
+"name": "Exponent, Inc.",
+"sector": "Industrials"
+},
+"EXTR": {
+"cik": 1078271,
+"index": 600,
+"name": "Extreme Networks, Inc.",
+"sector": "Information Technology"
+},
+"EYE": {
+"cik": 1710155,
+"index": 600,
+"name": "National Vision Holdings",
+"sector": "Consumer Discretionary"
+},
+"EZPW": {
+"cik": 876523,
+"index": 600,
+"name": "EZCORP, Inc.",
+"sector": "Financials"
+},
+"FA": {
+"cik": 1210677,
+"index": 600,
+"name": "First Advantage Corporation",
+"sector": "Industrials"
+},
+"FAF": {
+"cik": 1472787,
+"index": 400,
+"name": "First American Financial Corporation",
+"sector": "Financials"
+},
+"FBIN": {
+"cik": 1519751,
+"index": 400,
+"name": "Fortune Brands Innovations",
+"sector": "Industrials"
+},
+"FBK": {
+"cik": 1649749,
+"index": 600,
+"name": "FB Financial Corp.",
+"sector": "Financials"
+},
+"FBNC": {
+"cik": 811589,
+"index": 600,
+"name": "First Bancorp (Southern Pines NC)",
+"sector": "Financials"
+},
+"FBP": {
+"cik": 1057706,
+"index": 600,
+"name": "First BanCorp (Puerto Rico)",
+"sector": "Financials"
+},
+"FBRT": {
+"cik": 1562528,
+"index": 600,
+"name": "Franklin BSP Realty Trust, Inc.",
+"sector": "Real Estate"
+},
+"FCF": {
+"cik": 712537,
+"index": 600,
+"name": "First Commonwealth Financial, Corp.",
+"sector": "Financials"
+},
+"FCFS": {
+"cik": 840489,
+"index": 400,
+"name": "FirstCash",
+"sector": "Financials"
+},
+"FCN": {
+"cik": 887936,
+"index": 400,
+"name": "FTI Consulting",
+"sector": "Industrials"
+},
+"FCPT": {
+"cik": 1650132,
+"index": 600,
+"name": "Four Corners Property Trust, Inc.",
+"sector": "Real Estate"
+},
+"FELE": {
+"cik": 38725,
+"index": 600,
+"name": "Franklin Electric",
+"sector": "Industrials"
+},
+"FFBC": {
+"cik": 708955,
+"index": 600,
+"name": "First Financial Bancorp",
+"sector": "Financials"
+},
+"FFIN": {
+"cik": 36029,
+"index": 400,
+"name": "First Financial Bankshares",
+"sector": "Financials"
+},
+"FG": {
+"cik": 1934850,
+"index": 600,
+"name": "F&G Annuities & Life, Inc.",
+"sector": "Financials"
+},
+"FHB": {
+"cik": 36377,
+"index": 600,
+"name": "First Hawaiian, Inc.",
+"sector": "Financials"
+},
+"FHI": {
+"cik": 1056288,
+"index": 400,
+"name": "Federated Hermes",
+"sector": "Financials"
+},
+"FHN": {
+"cik": 36966,
+"index": 400,
+"name": "First Horizon",
+"sector": "Financials"
+},
+"FIBK": {
+"cik": 860413,
+"index": 600,
+"name": "First Interstate BancSystem, Inc.",
+"sector": "Financials"
+},
+"FIVE": {
+"cik": 1177609,
+"index": 400,
+"name": "Five Below",
+"sector": "Consumer Discretionary"
+},
+"FIVN": {
+"cik": 1288847,
+"index": 600,
+"name": "Five9, Inc.",
+"sector": "Information Technology"
+},
+"FIZZ": {
+"cik": 69891,
+"index": 600,
+"name": "National Beverage Corp.",
+"sector": "Consumer Staples"
+},
+"FLG": {
+"cik": 910073,
+"index": 400,
+"name": "Flagstar Bank",
+"sector": "Financials"
+},
+"FLO": {
+"cik": 1128928,
+"index": 600,
+"name": "Flowers Foods",
+"sector": "Consumer Staples"
+},
+"FLR": {
+"cik": 1124198,
+"index": 400,
+"name": "Fluor",
+"sector": "Industrials"
+},
+"FLS": {
+"cik": 30625,
+"index": 400,
+"name": "Flowserve",
+"sector": "Industrials"
+},
+"FMC": {
+"cik": 37785,
+"index": 600,
+"name": "FMC Corporation",
+"sector": "Materials"
+},
+"FN": {
+"cik": 1408710,
+"index": 400,
+"name": "Fabrinet",
+"sector": "Information Technology"
+},
+"FNB": {
+"cik": 37808,
+"index": 400,
+"name": "FNB Corporation",
+"sector": "Financials"
+},
+"FND": {
+"cik": 1507079,
+"index": 400,
+"name": "Floor & Decor",
+"sector": "Consumer Discretionary"
+},
+"FNF": {
+"cik": 1331875,
+"index": 400,
+"name": "Fidelity National Financial",
+"sector": "Financials"
+},
+"FORM": {
+"cik": 1039399,
+"index": 400,
+"name": "FormFactor",
+"sector": "Information Technology"
+},
+"FOUR": {
+"cik": 1794669,
+"index": 400,
+"name": "Shift4",
+"sector": "Financials"
+},
+"FOXF": {
+"cik": 1424929,
+"index": 600,
+"name": "Fox Factory",
+"sector": "Consumer Discretionary"
+},
+"FR": {
+"cik": 921825,
+"index": 400,
+"name": "First Industrial Realty Trust",
+"sector": "Real Estate"
+},
+"FRPT": {
+"cik": 1611647,
+"index": 600,
+"name": "Freshpet",
+"sector": "Consumer Staples"
+},
+"FRSH": {
+"cik": 1544522,
+"index": 600,
+"name": "Freshworks",
+"sector": "Information Technology"
+},
+"FSS": {
+"cik": 277509,
+"index": 600,
+"name": "Federal Signal Corporation",
+"sector": "Industrials"
+},
+"FTDR": {
+"cik": 1727263,
+"index": 600,
+"name": "Frontdoor, Inc.",
+"sector": "Consumer Discretionary"
+},
+"FTI": {
+"cik": 1681459,
+"index": 400,
+"name": "TechnipFMC",
+"sector": "Energy"
+},
+"FTRE": {
+"cik": 1965040,
+"index": 600,
+"name": "Fortrea",
+"sector": "Health Care"
+},
+"FUL": {
+"cik": 39368,
+"index": 600,
+"name": "H.B. Fuller Company",
+"sector": "Materials"
+},
+"FULT": {
+"cik": 700564,
+"index": 600,
+"name": "Fulton Financial Corporation",
+"sector": "Financials"
+},
+"FUN": {
+"cik": 1999001,
+"index": 600,
+"name": "Six Flags",
+"sector": "Consumer Discretionary"
+},
+"G": {
+"cik": 1398659,
+"index": 400,
+"name": "Genpact",
+"sector": "Industrials"
+},
+"GAP": {
+"cik": 39911,
+"index": 400,
+"name": "Gap Inc.",
+"sector": "Consumer Discretionary"
+},
+"GATX": {
+"cik": 40211,
+"index": 400,
+"name": "GATX",
+"sector": "Industrials"
+},
+"GBCI": {
+"cik": 868671,
+"index": 400,
+"name": "Glacier Bancorp",
+"sector": "Financials"
+},
+"GBX": {
+"cik": 923120,
+"index": 600,
+"name": "The Greenbrier Companies, Inc.",
+"sector": "Industrials"
+},
+"GEF": {
+"cik": 43920,
+"index": 400,
+"name": "Greif, Inc.",
+"sector": "Materials"
+},
+"GEO": {
+"cik": 923796,
+"index": 600,
+"name": "GEO Group, Inc.",
+"sector": "Industrials"
+},
+"GFF": {
+"cik": 50725,
+"index": 600,
+"name": "Griffon Corporation",
+"sector": "Industrials"
+},
+"GGG": {
+"cik": 42888,
+"index": 400,
+"name": "Graco Inc.",
+"sector": "Industrials"
+},
+"GHC": {
+"cik": 104889,
+"index": 400,
+"name": "Graham Holdings",
+"sector": "Consumer Discretionary"
+},
+"GIII": {
+"cik": 821002,
+"index": 600,
+"name": "G-III Apparel Group, Ltd.",
+"sector": "Consumer Discretionary"
+},
+"GKOS": {
+"cik": 1192448,
+"index": 400,
+"name": "Glaukos",
+"sector": "Health Care"
+},
+"GLPI": {
+"cik": 1575965,
+"index": 400,
+"name": "Gaming and Leisure Properties",
+"sector": "Real Estate"
+},
+"GME": {
+"cik": 1326380,
+"index": 400,
+"name": "GameStop",
+"sector": "Consumer Discretionary"
+},
+"GMED": {
+"cik": 1237831,
+"index": 400,
+"name": "Globus Medical",
+"sector": "Health Care"
+},
+"GNL": {
+"cik": 1526113,
+"index": 600,
+"name": "Global Net Lease, Inc.",
+"sector": "Real Estate"
+},
+"GNTX": {
+"cik": 355811,
+"index": 400,
+"name": "Gentex",
+"sector": "Consumer Discretionary"
+},
+"GNW": {
+"cik": 1276520,
+"index": 600,
+"name": "Genworth Financial, Inc.",
+"sector": "Financials"
+},
+"GO": {
+"cik": 1771515,
+"index": 600,
+"name": "Grocery Outlet",
+"sector": "Consumer Staples"
+},
+"GOLF": {
+"cik": 1672013,
+"index": 600,
+"name": "Acushnet Company",
+"sector": "Consumer Discretionary"
+},
+"GPI": {
+"cik": 1031203,
+"index": 600,
+"name": "Group 1 Automotive, Inc.",
+"sector": "Consumer Discretionary"
+},
+"GPK": {
+"cik": 1408075,
+"index": 400,
+"name": "Graphic Packaging",
+"sector": "Materials"
+},
+"GPOR": {
+"cik": 874499,
+"index": 600,
+"name": "Gulfport Energy Corporation",
+"sector": "Energy"
+},
+"GRBK": {
+"cik": 1373670,
+"index": 600,
+"name": "Green Brick Partners, Inc.",
+"sector": "Consumer Discretionary"
+},
+"GSHD": {
+"cik": 1726978,
+"index": 600,
+"name": "Goosehead Insurance, Inc.",
+"sector": "Financials"
+},
+"GT": {
+"cik": 42582,
+"index": 600,
+"name": "Goodyear Tire and Rubber Company",
+"sector": "Consumer Discretionary"
+},
+"GTES": {
+"cik": 1718512,
+"index": 600,
+"name": "Gates Corporation",
+"sector": "Industrials"
+},
+"GTM": {
+"cik": 1794515,
+"index": 600,
+"name": "ZoomInfo",
+"sector": "Communication Services"
+},
+"GTY": {
+"cik": 1052752,
+"index": 600,
+"name": "Getty Realty Corp.",
+"sector": "Real Estate"
+},
+"GVA": {
+"cik": 861459,
+"index": 600,
+"name": "Granite Construction, Inc.",
+"sector": "Industrials"
+},
+"GWRE": {
+"cik": 1528396,
+"index": 400,
+"name": "Guidewire Software",
+"sector": "Information Technology"
+},
+"GXO": {
+"cik": 1852244,
+"index": 400,
+"name": "GXO Logistics",
+"sector": "Industrials"
+},
+"H": {
+"cik": 1468174,
+"index": 400,
+"name": "Hyatt",
+"sector": "Consumer Discretionary"
+},
+"HAE": {
+"cik": 313143,
+"index": 400,
+"name": "Haemonetics",
+"sector": "Health Care"
+},
+"HAFC": {
+"cik": 1109242,
+"index": 600,
+"name": "Hanmi Financial Corporation",
+"sector": "Financials"
+},
+"HALO": {
+"cik": 1159036,
+"index": 400,
+"name": "Halozyme",
+"sector": "Health Care"
+},
+"HASI": {
+"cik": 1561894,
+"index": 600,
+"name": "Hannon Armstrong Sustainable Infrastructure Capital, Inc.",
+"sector": "Financials"
+},
+"HAYW": {
+"cik": 1834622,
+"index": 600,
+"name": "Hayward Holdings, Inc.",
+"sector": "Industrials"
+},
+"HCC": {
+"cik": 1691303,
+"index": 600,
+"name": "Warrior Met Coal, Inc.",
+"sector": "Materials"
+},
+"HCI": {
+"cik": 1400810,
+"index": 600,
+"name": "HCI Group, Inc.",
+"sector": "Financials"
+},
+"HCSG": {
+"cik": 731012,
+"index": 600,
+"name": "Healthcare Services Group, Inc.",
+"sector": "Industrials"
+},
+"HE": {
+"cik": 354707,
+"index": 600,
+"name": "Hawaiian Electric Industries, Inc.",
+"sector": "Utilities"
+},
+"HFWA": {
+"cik": 1046025,
+"index": 600,
+"name": "Heritage Financial Corporation",
+"sector": "Financials"
+},
+"HGV": {
+"cik": 1674168,
+"index": 400,
+"name": "Hilton Grand Vacations",
+"sector": "Consumer Discretionary"
+},
+"HHH": {
+"cik": 1981792,
+"index": 600,
+"name": "Howard Hughes Holdings",
+"sector": "Real Estate"
+},
+"HIMS": {
+"cik": 1773751,
+"index": 400,
+"name": "Hims & Hers Health",
+"sector": "Health Care"
+},
+"HIW": {
+"cik": 921082,
+"index": 600,
+"name": "Highwoods Properties",
+"sector": "Real Estate"
+},
+"HL": {
+"cik": 719413,
+"index": 400,
+"name": "Hecla Mining",
+"sector": "Materials"
+},
+"HLI": {
+"cik": 1302215,
+"index": 400,
+"name": "Houlihan Lokey",
+"sector": "Financials"
+},
+"HLIT": {
+"cik": 851310,
+"index": 600,
+"name": "Harmonic Inc.",
+"sector": "Information Technology"
+},
+"HLNE": {
+"cik": 1433642,
+"index": 400,
+"name": "Hamilton Lane",
+"sector": "Financials"
+},
+"HLX": {
+"cik": 866829,
+"index": 600,
+"name": "Helix Energy Solutions Group, Inc.",
+"sector": "Energy"
+},
+"HMN": {
+"cik": 850141,
+"index": 600,
+"name": "Horace Mann Educators Corporation",
+"sector": "Financials"
+},
+"HNI": {
+"cik": 48287,
+"index": 600,
+"name": "HNI Corporation",
+"sector": "Industrials"
+},
+"HOG": {
+"cik": 793952,
+"index": 400,
+"name": "Harley-Davidson",
+"sector": "Consumer Discretionary"
+},
+"HOMB": {
+"cik": 1331520,
+"index": 400,
+"name": "Home BancShares",
+"sector": "Financials"
+},
+"HOPE": {
+"cik": 1128361,
+"index": 600,
+"name": "Hope Bancorp, Inc.",
+"sector": "Financials"
+},
+"HP": {
+"cik": 46765,
+"index": 600,
+"name": "Helmerich & Payne, Inc.",
+"sector": "Energy"
+},
+"HQY": {
+"cik": 1428336,
+"index": 400,
+"name": "HealthEquity",
+"sector": "Health Care"
+},
+"HR": {
+"cik": 1360604,
+"index": 400,
+"name": "Healthcare Realty Trust",
+"sector": "Real Estate"
+},
+"HRB": {
+"cik": 12659,
+"index": 400,
+"name": "H&R Block",
+"sector": "Consumer Discretionary"
+},
+"HRMY": {
+"cik": 1802665,
+"index": 600,
+"name": "Harmony Biosciences Holdings, Inc.",
+"sector": "Health Care"
+},
+"HSTM": {
+"cik": 1095565,
+"index": 600,
+"name": "HealthStream, Inc.",
+"sector": "Health Care"
+},
+"HTH": {
+"cik": 1265131,
+"index": 600,
+"name": "Hilltop Holdings Inc.",
+"sector": "Financials"
+},
+"HTLD": {
+"cik": 799233,
+"index": 600,
+"name": "Heartland Express, Inc.",
+"sector": "Industrials"
+},
+"HTO": {
+"cik": 766829,
+"index": 600,
+"name": "H2O America",
+"sector": "Utilities"
+},
+"HUBG": {
+"cik": 940942,
+"index": 600,
+"name": "Hub Group, Inc.",
+"sector": "Industrials"
+},
+"HUBS": {
+"cik": 1404655,
+"index": 400,
+"name": "HubSpot",
+"sector": "Information Technology"
+},
+"HURN": {
+"cik": 1289848,
+"index": 600,
+"name": "Huron Consulting Group",
+"sector": "Industrials"
+},
+"HWC": {
+"cik": 750577,
+"index": 400,
+"name": "Hancock Whitney",
+"sector": "Financials"
+},
+"HWKN": {
+"cik": 46250,
+"index": 600,
+"name": "Hawkins, Inc.",
+"sector": "Materials"
+},
+"HXL": {
+"cik": 717605,
+"index": 400,
+"name": "Hexcel",
+"sector": "Industrials"
+},
+"HZN": {
+"cik": null,
+"index": 400,
+"name": "Bright Horizon Energy Corporation",
+"sector": "Utilities"
+},
+"HZO": {
+"cik": 1057060,
+"index": 600,
+"name": "MarineMax, Inc.",
+"sector": "Consumer Discretionary"
+},
+"IART": {
+"cik": 917520,
+"index": 600,
+"name": "Integra Lifesciences Holdings",
+"sector": "Health Care"
+},
+"IBOC": {
+"cik": 315709,
+"index": 400,
+"name": "Intl Bancshares Corp",
+"sector": "Financials"
+},
+"IBP": {
+"cik": 1580905,
+"index": 600,
+"name": "Installed Building Products, Inc.",
+"sector": "Consumer Discretionary"
+},
+"ICHR": {
+"cik": 1652535,
+"index": 600,
+"name": "Ichor Holdings, Ltd.",
+"sector": "Information Technology"
+},
+"ICUI": {
+"cik": 883984,
+"index": 600,
+"name": "ICU Medical",
+"sector": "Health Care"
+},
+"IDA": {
+"cik": 1057877,
+"index": 400,
+"name": "Idacorp",
+"sector": "Utilities"
+},
+"IDCC": {
+"cik": 1405495,
+"index": 400,
+"name": "InterDigital",
+"sector": "Information Technology"
+},
+"IESC": {
+"cik": 1048268,
+"index": 400,
+"name": "IES Holdings",
+"sector": "Industrials"
+},
+"IIPR": {
+"cik": 1677576,
+"index": 600,
+"name": "Innovative Industrial Properties, Inc.",
+"sector": "Real Estate"
+},
+"INDB": {
+"cik": 776901,
+"index": 600,
+"name": "Independent Bank Corp.",
+"sector": "Financials"
+},
+"INGM": {
+"cik": 1897762,
+"index": 600,
+"name": "Ingram Micro Holding Corp.",
+"sector": "Information Technology"
+},
+"INGR": {
+"cik": 1046257,
+"index": 400,
+"name": "Ingredion",
+"sector": "Consumer Staples"
+},
+"INSP": {
+"cik": 1609550,
+"index": 600,
+"name": "Inspire Medical Systems, Inc.",
+"sector": "Health Care"
+},
+"INSW": {
+"cik": 1679049,
+"index": 600,
+"name": "International Seaways, Inc.",
+"sector": "Energy"
+},
+"INVA": {
+"cik": 1080014,
+"index": 600,
+"name": "Innoviva, Inc.",
+"sector": "Health Care"
+},
+"INVX": {
+"cik": 1042893,
+"index": 600,
+"name": "Innovex International, Inc.",
+"sector": "Energy"
+},
+"IOSP": {
+"cik": 1054905,
+"index": 600,
+"name": "Innospec, Inc.",
+"sector": "Materials"
+},
+"IPAR": {
+"cik": 822663,
+"index": 600,
+"name": "Inter Parfums, Inc.",
+"sector": "Consumer Staples"
+},
+"IPGP": {
+"cik": 1111928,
+"index": 400,
+"name": "IPG Photonics",
+"sector": "Information Technology"
+},
+"IRDM": {
+"cik": 1418819,
+"index": 600,
+"name": "Iridium Communications",
+"sector": "Communication Services"
+},
+"IRT": {
+"cik": 1466085,
+"index": 400,
+"name": "Independence Realty Trust",
+"sector": "Real Estate"
+},
+"ITGR": {
+"cik": 1114483,
+"index": 600,
+"name": "Integer Holdings Corporation",
+"sector": "Health Care"
+},
+"ITRI": {
+"cik": 780571,
+"index": 600,
+"name": "Itron, Inc.",
+"sector": "Information Technology"
+},
+"ITT": {
+"cik": 216228,
+"index": 400,
+"name": "ITT Inc.",
+"sector": "Industrials"
+},
+"IVT": {
+"cik": 1307748,
+"index": 600,
+"name": "InvenTrust Properties",
+"sector": "Real Estate"
+},
+"JAZZ": {
+"cik": 1232524,
+"index": 400,
+"name": "Jazz Pharmaceuticals",
+"sector": "Health Care"
+},
+"JBGS": {
+"cik": 1689796,
+"index": 600,
+"name": "JBG Smith",
+"sector": "Real Estate"
+},
+"JBLU": {
+"cik": 1158463,
+"index": 600,
+"name": "JetBlue",
+"sector": "Industrials"
+},
+"JBSS": {
+"cik": 880117,
+"index": 600,
+"name": "John B. Sanfilippo & Son, Inc.",
+"sector": "Consumer Staples"
+},
+"JBTM": {
+"cik": 1433660,
+"index": 600,
+"name": "JBT Marel Corporation",
+"sector": "Industrials"
+},
+"JEF": {
+"cik": 96223,
+"index": 400,
+"name": "Jefferies",
+"sector": "Financials"
+},
+"JHX": {
+"cik": 1159152,
+"index": 400,
+"name": "James Hardie Industries",
+"sector": "Materials"
+},
+"JJSF": {
+"cik": 785956,
+"index": 600,
+"name": "J&J Snack Foods Corp.",
+"sector": "Consumer Staples"
+},
+"JLL": {
+"cik": 1037976,
+"index": 400,
+"name": "Jones Lang LaSalle",
+"sector": "Real Estate"
+},
+"JOE": {
+"cik": 745308,
+"index": 600,
+"name": "St. Joe Company",
+"sector": "Real Estate"
+},
+"JXN": {
+"cik": 1822993,
+"index": 600,
+"name": "Jackson Financial, Inc.",
+"sector": "Financials"
+},
+"KAI": {
+"cik": 886346,
+"index": 600,
+"name": "Kadant Inc.",
+"sector": "Industrials"
+},
+"KALU": {
+"cik": 811596,
+"index": 600,
+"name": "Kaiser Aluminum Corporation",
+"sector": "Materials"
+},
+"KBH": {
+"cik": 795266,
+"index": 400,
+"name": "KB Home",
+"sector": "Consumer Discretionary"
+},
+"KD": {
+"cik": 1867072,
+"index": 400,
+"name": "Kyndryl",
+"sector": "Information Technology"
+},
+"KEX": {
+"cik": 56047,
+"index": 400,
+"name": "Kirby Corporation",
+"sector": "Industrials"
+},
+"KFY": {
+"cik": 56679,
+"index": 600,
+"name": "Korn/Ferry International",
+"sector": "Industrials"
+},
+"KGS": {
+"cik": 1767042,
+"index": 600,
+"name": "Kodiak Gas Services, Inc.",
+"sector": "Energy"
+},
+"KLIC": {
+"cik": 56978,
+"index": 600,
+"name": "Kulicke and Soffa Industries, Inc.",
+"sector": "Information Technology"
+},
+"KMPR": {
+"cik": 860748,
+"index": 600,
+"name": "Kemper Corporation",
+"sector": "Financials"
+},
+"KMT": {
+"cik": 55242,
+"index": 600,
+"name": "Kennametal",
+"sector": "Industrials"
+},
+"KMX": {
+"cik": 1170010,
+"index": 600,
+"name": "CarMax, Inc.",
+"sector": "Consumer Discretionary"
+},
+"KN": {
+"cik": 1587523,
+"index": 600,
+"name": "Knowles Corporation",
+"sector": "Information Technology"
+},
+"KNF": {
+"cik": 1955520,
+"index": 400,
+"name": "Knife River Corporation",
+"sector": "Materials"
+},
+"KNSL": {
+"cik": 1669162,
+"index": 400,
+"name": "Kinsale Capital Group",
+"sector": "Financials"
+},
+"KNTK": {
+"cik": 1692787,
+"index": 600,
+"name": "Kinetik Holdings, Inc.",
+"sector": "Energy"
+},
+"KNX": {
+"cik": 1492691,
+"index": 400,
+"name": "Knight-Swift",
+"sector": "Industrials"
+},
+"KOP": {
+"cik": 1315257,
+"index": 600,
+"name": "Koppers Holdings, Inc.",
+"sector": "Materials"
+},
+"KRC": {
+"cik": 1025996,
+"index": 400,
+"name": "Kilroy Realty Corp",
+"sector": "Real Estate"
+},
+"KRG": {
+"cik": 1286043,
+"index": 400,
+"name": "Kite Realty Group Trust",
+"sector": "Real Estate"
+},
+"KRMN": {
+"cik": 2040127,
+"index": 600,
+"name": "Karman Holdings",
+"sector": "Industrials"
+},
+"KRYS": {
+"cik": 1711279,
+"index": 400,
+"name": "Krystal Biotech",
+"sector": "Health Care"
+},
+"KSS": {
+"cik": 885639,
+"index": 600,
+"name": "Kohl's Corp.",
+"sector": "Consumer Discretionary"
+},
+"KTB": {
+"cik": 1760965,
+"index": 600,
+"name": "Kontoor Brands",
+"sector": "Consumer Discretionary"
+},
+"KTOS": {
+"cik": 1069258,
+"index": 400,
+"name": "Kratos Defense & Security Solutions",
+"sector": "Industrials"
+},
+"KWR": {
+"cik": 81362,
+"index": 600,
+"name": "Quaker Chemical Corporation",
+"sector": "Materials"
+},
+"LAD": {
+"cik": 1023128,
+"index": 400,
+"name": "Lithia Motors",
+"sector": "Consumer Discretionary"
+},
+"LAMR": {
+"cik": 1090425,
+"index": 400,
+"name": "Lamar Advertising Company",
+"sector": "Real Estate"
+},
+"LAUR": {
+"cik": 912766,
+"index": 600,
+"name": "Laureate Education, Inc.",
+"sector": "Consumer Discretionary"
+},
+"LAZ": {
+"cik": 1311370,
+"index": 600,
+"name": "Lazard",
+"sector": "Financials"
+},
+"LBRT": {
+"cik": 1694028,
+"index": 600,
+"name": "Liberty Energy, Inc.",
+"sector": "Energy"
+},
+"LCII": {
+"cik": 763744,
+"index": 600,
+"name": "LCI Industries",
+"sector": "Consumer Discretionary"
+},
+"LEA": {
+"cik": 842162,
+"index": 400,
+"name": "Lear",
+"sector": "Consumer Discretionary"
+},
+"LECO": {
+"cik": 59527,
+"index": 400,
+"name": "Lincoln Electric",
+"sector": "Industrials"
+},
+"LEU": {
+"cik": 1065059,
+"index": 600,
+"name": "Centrus Energy Corp.",
+"sector": "Energy"
+},
+"LFST": {
+"cik": 1845257,
+"index": 600,
+"name": "Lifestance Health",
+"sector": "Health Care"
+},
+"LFUS": {
+"cik": 889331,
+"index": 400,
+"name": "Littelfuse",
+"sector": "Information Technology"
+},
+"LGIH": {
+"cik": 1580670,
+"index": 600,
+"name": "LGI Homes",
+"sector": "Consumer Discretionary"
+},
+"LGND": {
+"cik": 886163,
+"index": 600,
+"name": "Ligand Pharmaceuticals, Inc.",
+"sector": "Health Care"
+},
+"LIF": {
+"cik": 1581760,
+"index": 600,
+"name": "Life360",
+"sector": "Information Technology"
+},
+"LIVN": {
+"cik": 1639691,
+"index": 400,
+"name": "LivaNova",
+"sector": "Health Care"
+},
+"LKFN": {
+"cik": 721994,
+"index": 600,
+"name": "Lakeland Financial",
+"sector": "Financials"
+},
+"LKQ": {
+"cik": 1065696,
+"index": 600,
+"name": "LKQ Corporation",
+"sector": "Consumer Discretionary"
+},
+"LMAT": {
+"cik": 1158895,
+"index": 600,
+"name": "LeMaitre Vascular",
+"sector": "Health Care"
+},
+"LNC": {
+"cik": 59558,
+"index": 600,
+"name": "Lincoln Financial",
+"sector": "Financials"
+},
+"LNN": {
+"cik": 836157,
+"index": 600,
+"name": "Lindsay Corporation",
+"sector": "Materials"
+},
+"LNTH": {
+"cik": 1521036,
+"index": 400,
+"name": "Lantheus Holdings",
+"sector": "Health Care"
+},
+"LOAR": {
+"cik": 2000178,
+"index": 600,
+"name": "Loar Holdings, Inc.",
+"sector": "Industrials"
+},
+"LOPE": {
+"cik": 1434588,
+"index": 400,
+"name": "Grand Canyon Education",
+"sector": "Consumer Discretionary"
+},
+"LPG": {
+"cik": 1596993,
+"index": 600,
+"name": "Dorian LPG Ltd.",
+"sector": "Energy"
+},
+"LPX": {
+"cik": 60519,
+"index": 400,
+"name": "Louisiana-Pacific",
+"sector": "Industrials"
+},
+"LQDA": {
+"cik": 1819576,
+"index": 600,
+"name": "Liquidia Corporation",
+"sector": "Health Care"
+},
+"LQDT": {
+"cik": 1235468,
+"index": 600,
+"name": "Liquidity Services, Inc.",
+"sector": "Industrials"
+},
+"LRN": {
+"cik": 1157408,
+"index": 600,
+"name": "Stride, Inc.",
+"sector": "Consumer Discretionary"
+},
+"LSCC": {
+"cik": 855658,
+"index": 400,
+"name": "Lattice Semiconductor",
+"sector": "Information Technology"
+},
+"LSTR": {
+"cik": 853816,
+"index": 400,
+"name": "Landstar System",
+"sector": "Industrials"
+},
+"LTC": {
+"cik": 887905,
+"index": 600,
+"name": "LTC Properties, Inc.",
+"sector": "Real Estate"
+},
+"LTH": {
+"cik": 1869198,
+"index": 600,
+"name": "Life Time Group Holdings, Inc.",
+"sector": "Consumer Discretionary"
+},
+"LUMN": {
+"cik": 18926,
+"index": 600,
+"name": "Lumen Technologies",
+"sector": "Communication Services"
+},
+"LW": {
+"cik": 1679273,
+"index": 600,
+"name": "Lamb Weston",
+"sector": "Consumer Staples"
+},
+"LYFT": {
+"cik": 1759509,
+"index": 600,
+"name": "Lyft, Inc.",
+"sector": "Industrials"
+},
+"LZ": {
+"cik": 1286139,
+"index": 600,
+"name": "LegalZoom.com, Inc.",
+"sector": "Industrials"
+},
+"LZB": {
+"cik": 57131,
+"index": 600,
+"name": "La-Z-Boy, Inc.",
+"sector": "Consumer Discretionary"
+},
+"M": {
+"cik": 794367,
+"index": 400,
+"name": "Macy's",
+"sector": "Consumer Discretionary"
+},
+"MAC": {
+"cik": 912242,
+"index": 600,
+"name": "Macerich",
+"sector": "Real Estate"
+},
+"MAN": {
+"cik": 871763,
+"index": 600,
+"name": "ManpowerGroup",
+"sector": "Industrials"
+},
+"MANH": {
+"cik": 1056696,
+"index": 400,
+"name": "Manhattan Associates",
+"sector": "Information Technology"
+},
+"MARA": {
+"cik": 1507605,
+"index": 600,
+"name": "MARA Holdings, Inc.",
+"sector": "Information Technology"
+},
+"MAT": {
+"cik": 63276,
+"index": 400,
+"name": "Mattel",
+"sector": "Consumer Discretionary"
+},
+"MATW": {
+"cik": 63296,
+"index": 600,
+"name": "Matthews International Corporation",
+"sector": "Consumer Discretionary"
+},
+"MATX": {
+"cik": 3453,
+"index": 600,
+"name": "Matson, Inc.",
+"sector": "Industrials"
+},
+"MBC": {
+"cik": 1941365,
+"index": 600,
+"name": "MasterBrand, Inc.",
+"sector": "Industrials"
+},
+"MBGL": {
+"cik": 2090312,
+"index": 600,
+"name": "Mobility Global, Inc.",
+"sector": "Industrials"
+},
+"MBIN": {
+"cik": 1629019,
+"index": 600,
+"name": "Merchants Bancorp",
+"sector": "Financials"
+},
+"MC": {
+"cik": 1596967,
+"index": 600,
+"name": "Moelis & Company",
+"sector": "Financials"
+},
+"MCRI": {
+"cik": 907242,
+"index": 600,
+"name": "Monarch Casino & Resort, Inc.",
+"sector": "Consumer Discretionary"
+},
+"MCY": {
+"cik": 64996,
+"index": 600,
+"name": "Mercury General",
+"sector": "Financials"
+},
+"MD": {
+"cik": 893949,
+"index": 600,
+"name": "Pediatrix Medical Group",
+"sector": "Health Care"
+},
+"MDU": {
+"cik": 67716,
+"index": 600,
+"name": "MDU Resources Group, Inc.",
+"sector": "Utilities"
+},
+"MEDP": {
+"cik": 1668397,
+"index": 400,
+"name": "Medpace",
+"sector": "Health Care"
+},
+"MFP": {
+"cik": 2088281,
+"index": 600,
+"name": "Midera Food Processing, Inc.",
+"sector": "Industrials"
+},
+"MGEE": {
+"cik": 1161728,
+"index": 600,
+"name": "MGE Energy, Inc.",
+"sector": "Utilities"
+},
+"MGRC": {
+"cik": 752714,
+"index": 600,
+"name": "McGrath RentCorp",
+"sector": "Industrials"
+},
+"MGY": {
+"cik": 1698990,
+"index": 600,
+"name": "Magnolia Oil & Gas, Corp.",
+"sector": "Energy"
+},
+"MHK": {
+"cik": 851968,
+"index": 600,
+"name": "Mohawk Industries",
+"sector": "Consumer Discretionary"
+},
+"MHO": {
+"cik": 799292,
+"index": 600,
+"name": "M/I Homes, Inc.",
+"sector": "Consumer Discretionary"
+},
+"MIDD": {
+"cik": 769520,
+"index": 400,
+"name": "Middleby",
+"sector": "Industrials"
+},
+"MIR": {
+"cik": 1809987,
+"index": 600,
+"name": "Mirion Technologies, Inc.",
+"sector": "Information Technology"
+},
+"MKSI": {
+"cik": 1049502,
+"index": 400,
+"name": "MKS Inc.[18]",
+"sector": "Information Technology"
+},
+"MKTX": {
+"cik": 1278021,
+"index": 600,
+"name": "MarketAxess",
+"sector": "Financials"
+},
+"MLI": {
+"cik": 89439,
+"index": 400,
+"name": "Mueller Industries",
+"sector": "Industrials"
+},
+"MLKN": {
+"cik": 66382,
+"index": 600,
+"name": "MillerKnoll, Inc.",
+"sector": "Industrials"
+},
+"MMI": {
+"cik": 1578732,
+"index": 600,
+"name": "Marcus & Millichap, Inc.",
+"sector": "Real Estate"
+},
+"MMS": {
+"cik": 1032220,
+"index": 400,
+"name": "Maximus Inc.",
+"sector": "Industrials"
+},
+"MMSI": {
+"cik": 856982,
+"index": 600,
+"name": "Merit Medical Systems, Inc.",
+"sector": "Health Care"
+},
+"MOG-A": {
+"cik": 67887,
+"index": 400,
+"name": "Moog Inc.",
+"sector": "Industrials"
+},
+"MOH": {
+"cik": 1179929,
+"index": 400,
+"name": "Molina Healthcare",
+"sector": "Health Care"
+},
+"MORN": {
+"cik": 1289419,
+"index": 400,
+"name": "Morningstar, Inc.",
+"sector": "Financials"
+},
+"MP": {
+"cik": 1801368,
+"index": 400,
+"name": "MP Materials",
+"sector": "Materials"
+},
+"MPT": {
+"cik": 1287865,
+"index": 600,
+"name": "Medical Properties Trust",
+"sector": "Real Estate"
+},
+"MRCY": {
+"cik": 1049521,
+"index": 600,
+"name": "Mercury Systems",
+"sector": "Industrials"
+},
+"MRP": {
+"cik": 2017206,
+"index": 600,
+"name": "Millrose Properties, Inc.",
+"sector": "Real Estate"
+},
+"MRTN": {
+"cik": 799167,
+"index": 600,
+"name": "Marten Transport, Ltd.",
+"sector": "Industrials"
+},
+"MSA": {
+"cik": 66570,
+"index": 400,
+"name": "MSA Safety",
+"sector": "Industrials"
+},
+"MSEX": {
+"cik": 66004,
+"index": 600,
+"name": "Middlesex Water Company",
+"sector": "Utilities"
+},
+"MSGK": {
+"cik": 1636519,
+"index": 600,
+"name": "MSG Knickerbockers Corp.",
+"sector": "Communication Services"
+},
+"MSGR": {
+"cik": 2132873,
+"index": 600,
+"name": "MSG Rangers Corp.",
+"sector": "Communication Services"
+},
+"MSM": {
+"cik": 1003078,
+"index": 400,
+"name": "MSC Industrial Direct",
+"sector": "Industrials"
+},
+"MTCH": {
+"cik": 891103,
+"index": 600,
+"name": "Match Group",
+"sector": "Communication Services"
+},
+"MTDR": {
+"cik": 1520006,
+"index": 400,
+"name": "Matador Resources",
+"sector": "Energy"
+},
+"MTG": {
+"cik": 876437,
+"index": 400,
+"name": "MGIC Investment Corporation",
+"sector": "Financials"
+},
+"MTH": {
+"cik": 833079,
+"index": 600,
+"name": "Meritage Homes Corporation",
+"sector": "Consumer Discretionary"
+},
+"MTN": {
+"cik": 812011,
+"index": 400,
+"name": "Vail Resorts",
+"sector": "Consumer Discretionary"
+},
+"MTRN": {
+"cik": 1104657,
+"index": 600,
+"name": "Materion Corp.",
+"sector": "Materials"
+},
+"MTSI": {
+"cik": 1493594,
+"index": 400,
+"name": "MACOM Technology Solutions",
+"sector": "Information Technology"
+},
+"MTUS": {
+"cik": 1598428,
+"index": 600,
+"name": "Metallus Inc",
+"sector": "Materials"
+},
+"MTX": {
+"cik": 891014,
+"index": 600,
+"name": "Minerals Technologies",
+"sector": "Materials"
+},
+"MTZ": {
+"cik": 15615,
+"index": 400,
+"name": "MasTec",
+"sector": "Industrials"
+},
+"MUR": {
+"cik": 717423,
+"index": 400,
+"name": "Murphy Oil",
+"sector": "Energy"
+},
+"MUSA": {
+"cik": 1573516,
+"index": 400,
+"name": "Murphy USA",
+"sector": "Consumer Discretionary"
+},
+"MWA": {
+"cik": 1350593,
+"index": 600,
+"name": "Mueller Water Products",
+"sector": "Industrials"
+},
+"MXL": {
+"cik": 1288469,
+"index": 600,
+"name": "MaxLinear, Inc.",
+"sector": "Information Technology"
+},
+"MYRG": {
+"cik": 700923,
+"index": 600,
+"name": "MYR Group, Inc.",
+"sector": "Industrials"
+},
+"MZTI": {
+"cik": null,
+"index": 400,
+"name": "The Marzetti Company",
+"sector": "Consumer Staples"
+},
+"NABL": {
+"cik": 1834488,
+"index": 600,
+"name": "N-able, Inc.",
+"sector": "Information Technology"
+},
+"NATL": {
+"cik": 1974138,
+"index": 600,
+"name": "NCR Atleos",
+"sector": "Financials"
+},
+"NAVI": {
+"cik": 2152623,
+"index": 600,
+"name": "Navient",
+"sector": "Financials"
+},
+"NBHC": {
+"cik": 1475841,
+"index": 600,
+"name": "National Bank Holdings Corporation",
+"sector": "Financials"
+},
+"NBIX": {
+"cik": 914475,
+"index": 400,
+"name": "Neurocrine Biosciences",
+"sector": "Health Care"
+},
+"NBTB": {
+"cik": 790359,
+"index": 600,
+"name": "NBT Bancorp, Inc.",
+"sector": "Financials"
+},
+"NE": {
+"cik": 1895262,
+"index": 600,
+"name": "Noble Corporation",
+"sector": "Energy"
+},
+"NEO": {
+"cik": 1077183,
+"index": 600,
+"name": "NeoGenomics Laboratories, Inc.",
+"sector": "Health Care"
+},
+"NEOG": {
+"cik": 711377,
+"index": 600,
+"name": "Neogen",
+"sector": "Health Care"
+},
+"NEU": {
+"cik": 1282637,
+"index": 400,
+"name": "NewMarket Corporation",
+"sector": "Materials"
+},
+"NFG": {
+"cik": 70145,
+"index": 400,
+"name": "National Fuel Gas",
+"sector": "Utilities"
+},
+"NGVT": {
+"cik": 1653477,
+"index": 600,
+"name": "Ingevity, Corp.",
+"sector": "Materials"
+},
+"NHC": {
+"cik": 1047335,
+"index": 600,
+"name": "National Healthcare, Corp.",
+"sector": "Health Care"
+},
+"NHI": {
+"cik": 877860,
+"index": 600,
+"name": "National Health Investors, Inc.",
+"sector": "Real Estate"
+},
+"NIC": {
+"cik": 1174850,
+"index": 600,
+"name": "Nicolet Bankshares",
+"sector": "Financials"
+},
+"NJR": {
+"cik": 356309,
+"index": 400,
+"name": "New Jersey Resources",
+"sector": "Utilities"
+},
+"NLY": {
+"cik": 1043219,
+"index": 400,
+"name": "Annaly Capital Management",
+"sector": "Financials"
+},
+"NMIH": {
+"cik": 1547903,
+"index": 600,
+"name": "NMI Holdings, Inc.",
+"sector": "Financials"
+},
+"NNN": {
+"cik": 751364,
+"index": 400,
+"name": "NNN Reit",
+"sector": "Real Estate"
+},
+"NOG": {
+"cik": 1104485,
+"index": 600,
+"name": "Northern Oil and Gas, Inc.",
+"sector": "Energy"
+},
+"NOV": {
+"cik": 1021860,
+"index": 400,
+"name": "NOV Inc.",
+"sector": "Energy"
+},
+"NOVT": {
+"cik": 1076930,
+"index": 400,
+"name": "Novanta",
+"sector": "Information Technology"
+},
+"NPK": {
+"cik": 80172,
+"index": 600,
+"name": "National Presto Industries, Inc.",
+"sector": "Industrials"
+},
+"NPO": {
+"cik": 1164863,
+"index": 600,
+"name": "EnPro Industries, Inc.",
+"sector": "Industrials"
+},
+"NSIT": {
+"cik": 932696,
+"index": 600,
+"name": "Insight Enterprises, Inc.",
+"sector": "Industrials"
+},
+"NSP": {
+"cik": 1000753,
+"index": 600,
+"name": "Insperity",
+"sector": "Industrials"
+},
+"NSSC": {
+"cik": 69633,
+"index": 600,
+"name": "Napco Security Technologies",
+"sector": "Information Technology"
+},
+"NTCT": {
+"cik": 1078075,
+"index": 600,
+"name": "NETSCOUT Systems, Inc.",
+"sector": "Information Technology"
+},
+"NTNX": {
+"cik": 1618732,
+"index": 400,
+"name": "Nutanix",
+"sector": "Information Technology"
+},
+"NTST": {
+"cik": 1798100,
+"index": 600,
+"name": "NETSTREIT Corp.",
+"sector": "Real Estate"
+},
+"NVST": {
+"cik": 1757073,
+"index": 400,
+"name": "Envista Holdings",
+"sector": "Health Care"
+},
+"NVT": {
+"cik": 1720635,
+"index": 400,
+"name": "nVent Electric plc",
+"sector": "Industrials"
+},
+"NWBI": {
+"cik": 1471265,
+"index": 600,
+"name": "Northwest Bancshares, Inc.",
+"sector": "Financials"
+},
+"NWL": {
+"cik": 814453,
+"index": 600,
+"name": "Newell Brands",
+"sector": "Consumer Discretionary"
+},
+"NWN": {
+"cik": 1733998,
+"index": 600,
+"name": "NW Natural",
+"sector": "Utilities"
+},
+"NX": {
+"cik": 1423221,
+"index": 600,
+"name": "Quanex Building Products Corporation",
+"sector": "Industrials"
+},
+"NXRT": {
+"cik": 1620393,
+"index": 600,
+"name": "NexPoint Residential Trust, Inc.",
+"sector": "Real Estate"
+},
+"NXST": {
+"cik": 1142417,
+"index": 400,
+"name": "Nexstar Media Group",
+"sector": "Communication Services"
+},
+"NXT": {
+"cik": 1852131,
+"index": 400,
+"name": "Nextpower",
+"sector": "Industrials"
+},
+"NYT": {
+"cik": 71691,
+"index": 400,
+"name": "New York Times Company",
+"sector": "Communication Services"
+},
+"OC": {
+"cik": 1370946,
+"index": 400,
+"name": "Owens Corning",
+"sector": "Industrials"
+},
+"OFG": {
+"cik": 1030469,
+"index": 600,
+"name": "OFG Bancorp",
+"sector": "Financials"
+},
+"OGE": {
+"cik": 1021635,
+"index": 400,
+"name": "OGE Energy",
+"sector": "Utilities"
+},
+"OGN": {
+"cik": 1821825,
+"index": 600,
+"name": "Organon & Co.",
+"sector": "Health Care"
+},
+"OGS": {
+"cik": 1587732,
+"index": 400,
+"name": "One Gas",
+"sector": "Utilities"
+},
+"OHI": {
+"cik": 888491,
+"index": 400,
+"name": "Omega Healthcare Investors",
+"sector": "Real Estate"
+},
+"OI": {
+"cik": 812074,
+"index": 600,
+"name": "O-I Glass, Inc.",
+"sector": "Materials"
+},
+"OII": {
+"cik": 73756,
+"index": 600,
+"name": "Oceaneering International, Inc.",
+"sector": "Energy"
+},
+"OLED": {
+"cik": 1005284,
+"index": 400,
+"name": "Universal Display",
+"sector": "Information Technology"
+},
+"OLLI": {
+"cik": 1639300,
+"index": 400,
+"name": "Ollie's Bargain Outlet",
+"sector": "Consumer Discretionary"
+},
+"OLN": {
+"cik": 74303,
+"index": 600,
+"name": "Olin Corporation",
+"sector": "Materials"
+},
+"OMCL": {
+"cik": 926326,
+"index": 600,
+"name": "Omnicell",
+"sector": "Health Care"
+},
+"ONB": {
+"cik": 707179,
+"index": 400,
+"name": "Old National Bank",
+"sector": "Financials"
+},
+"ONTO": {
+"cik": 704532,
+"index": 400,
+"name": "Onto Innovation",
+"sector": "Information Technology"
+},
+"OPCH": {
+"cik": 1014739,
+"index": 400,
+"name": "Option Care Health",
+"sector": "Health Care"
+},
+"OPLN": {
+"cik": 1395942,
+"index": 600,
+"name": "OPENLANE, Inc.",
+"sector": "Industrials"
+},
+"ORA": {
+"cik": 1296445,
+"index": 400,
+"name": "Ormat Technologies",
+"sector": "Utilities"
+},
+"ORI": {
+"cik": 74260,
+"index": 400,
+"name": "Old Republic International",
+"sector": "Financials"
+},
+"OSIS": {
+"cik": 1039065,
+"index": 600,
+"name": "OSI Systems, Inc.",
+"sector": "Information Technology"
+},
+"OSK": {
+"cik": 775158,
+"index": 400,
+"name": "Oshkosh",
+"sector": "Industrials"
+},
+"OSW": {
+"cik": 1758488,
+"index": 600,
+"name": "OneSpaWorld Holdings Limited",
+"sector": "Consumer Discretionary"
+},
+"OTTR": {
+"cik": 1466593,
+"index": 600,
+"name": "Otter Tail Corporation",
+"sector": "Utilities"
+},
+"OUT": {
+"cik": 1579877,
+"index": 600,
+"name": "Outfront Media",
+"sector": "Real Estate"
+},
+"OVV": {
+"cik": 1792580,
+"index": 400,
+"name": "Ovintiv",
+"sector": "Energy"
+},
+"OZK": {
+"cik": 1569650,
+"index": 400,
+"name": "Bank OZK",
+"sector": "Financials"
+},
+"PAG": {
+"cik": 1019849,
+"index": 400,
+"name": "Penske Automotive Group",
+"sector": "Consumer Discretionary"
+},
+"PAHC": {
+"cik": 1069899,
+"index": 600,
+"name": "Phibro Animal Health",
+"sector": "Health Care"
+},
+"PARR": {
+"cik": 821483,
+"index": 600,
+"name": "Par Pacific Holdings, Inc.",
+"sector": "Energy"
+},
+"PATH": {
+"cik": 1734722,
+"index": 400,
+"name": "UiPath",
+"sector": "Information Technology"
+},
+"PATK": {
+"cik": 76605,
+"index": 600,
+"name": "Patrick Industries, Inc.",
+"sector": "Consumer Discretionary"
+},
+"PAYC": {
+"cik": 1590955,
+"index": 600,
+"name": "Paycom",
+"sector": "Industrials"
+},
+"PAYO": {
+"cik": 1845815,
+"index": 600,
+"name": "Payoneer Global Inc.",
+"sector": "Financials"
+},
+"PB": {
+"cik": 1068851,
+"index": 400,
+"name": "Prosperity Bancshares",
+"sector": "Financials"
+},
+"PBF": {
+"cik": 1534504,
+"index": 400,
+"name": "PBF Energy",
+"sector": "Energy"
+},
+"PBH": {
+"cik": 1295947,
+"index": 600,
+"name": "Prestige Consumer Healthcare",
+"sector": "Health Care"
+},
+"PBI": {
+"cik": 78814,
+"index": 600,
+"name": "Pitney Bowes, Inc.",
+"sector": "Industrials"
+},
+"PCTY": {
+"cik": 1591698,
+"index": 400,
+"name": "Paylocity",
+"sector": "Industrials"
+},
+"PDFS": {
+"cik": 1120914,
+"index": 600,
+"name": "PDF Solutions, Inc.",
+"sector": "Information Technology"
+},
+"PEB": {
+"cik": 1474098,
+"index": 600,
+"name": "Pebblebrook Hotel Trust",
+"sector": "Real Estate"
+},
+"PECO": {
+"cik": 1476204,
+"index": 600,
+"name": "Phillips Edison & Company",
+"sector": "Real Estate"
+},
+"PEGA": {
+"cik": 1013857,
+"index": 400,
+"name": "Pegasystems",
+"sector": "Information Technology"
+},
+"PEN": {
+"cik": 1321732,
+"index": 400,
+"name": "Penumbra, Inc.",
+"sector": "Health Care"
+},
+"PENG": {
+"cik": 1616533,
+"index": 600,
+"name": "Penguin Solutions, Inc.",
+"sector": "Information Technology"
+},
+"PENN": {
+"cik": 921738,
+"index": 600,
+"name": "Penn Entertainment",
+"sector": "Consumer Discretionary"
+},
+"PFBC": {
+"cik": 1492165,
+"index": 600,
+"name": "Preferred Bank",
+"sector": "Financials"
+},
+"PFGC": {
+"cik": 1618673,
+"index": 400,
+"name": "Performance Food Group",
+"sector": "Consumer Staples"
+},
+"PFS": {
+"cik": 1178970,
+"index": 600,
+"name": "Provident Financial Services, Inc.",
+"sector": "Financials"
+},
+"PGNY": {
+"cik": 1551306,
+"index": 600,
+"name": "Progyny, Inc.",
+"sector": "Health Care"
+},
+"PHIN": {
+"cik": 1968915,
+"index": 600,
+"name": "PHINIA, Inc.",
+"sector": "Consumer Discretionary"
+},
+"PI": {
+"cik": 1114995,
+"index": 600,
+"name": "Impinj, Inc.",
+"sector": "Information Technology"
+},
+"PII": {
+"cik": 931015,
+"index": 400,
+"name": "Polaris",
+"sector": "Consumer Discretionary"
+},
+"PINS": {
+"cik": 1506293,
+"index": 400,
+"name": "Pinterest",
+"sector": "Communication Services"
+},
+"PIPR": {
+"cik": 1230245,
+"index": 600,
+"name": "Piper Sandler Companies",
+"sector": "Financials"
+},
+"PJT": {
+"cik": 1626115,
+"index": 600,
+"name": "PJT Partners, Inc.",
+"sector": "Financials"
+},
+"PK": {
+"cik": 1617406,
+"index": 400,
+"name": "Park Hotels & Resorts",
+"sector": "Real Estate"
+},
+"PLAB": {
+"cik": 810136,
+"index": 600,
+"name": "Photronics, Inc.",
+"sector": "Information Technology"
+},
+"PLMR": {
+"cik": 1761312,
+"index": 600,
+"name": "Palomar Holdings, Inc.",
+"sector": "Financials"
+},
+"PLNT": {
+"cik": 1637207,
+"index": 400,
+"name": "Planet Fitness",
+"sector": "Consumer Discretionary"
+},
+"PLUS": {
+"cik": 1022408,
+"index": 600,
+"name": "ePlus, Inc.",
+"sector": "Information Technology"
+},
+"PLXS": {
+"cik": 785786,
+"index": 600,
+"name": "Plexus Corp.",
+"sector": "Information Technology"
+},
+"PMT": {
+"cik": 1464423,
+"index": 600,
+"name": "PennyMac Mortgage Investment Trust",
+"sector": "Real Estate"
+},
+"PNFP": {
+"cik": 1115055,
+"index": 400,
+"name": "Pinnacle Financial Partners",
+"sector": "Financials"
+},
+"POOL": {
+"cik": 945841,
+"index": 600,
+"name": "Pool Corporation",
+"sector": "Consumer Discretionary"
+},
+"POR": {
+"cik": 784977,
+"index": 400,
+"name": "Portland General Electric",
+"sector": "Utilities"
+},
+"POST": {
+"cik": 1530950,
+"index": 400,
+"name": "Post Holdings",
+"sector": "Consumer Staples"
+},
+"POWI": {
+"cik": 833640,
+"index": 600,
+"name": "Power Integrations",
+"sector": "Information Technology"
+},
+"POWL": {
+"cik": 80420,
+"index": 600,
+"name": "Powell Industries, Inc.",
+"sector": "Industrials"
+},
+"PPC": {
+"cik": 802481,
+"index": 400,
+"name": "Pilgrim's Pride",
+"sector": "Consumer Staples"
+},
+"PPLI": {
+"cik": 1800227,
+"index": 600,
+"name": "People Inc.",
+"sector": "Communication Services"
+},
+"PR": {
+"cik": 1658566,
+"index": 400,
+"name": "Permian Resources",
+"sector": "Energy"
+},
+"PRDO": {
+"cik": 1046568,
+"index": 600,
+"name": "Perdoceo Education Corp.",
+"sector": "Consumer Discretionary"
+},
+"PRG": {
+"cik": 1808834,
+"index": 600,
+"name": "PROG Holdings, Inc.",
+"sector": "Financials"
+},
+"PRGO": {
+"cik": 1585364,
+"index": 600,
+"name": "Perrigo",
+"sector": "Health Care"
+},
+"PRGS": {
+"cik": 876167,
+"index": 600,
+"name": "Progress Software Corporation",
+"sector": "Information Technology"
+},
+"PRI": {
+"cik": 1475922,
+"index": 400,
+"name": "Primerica",
+"sector": "Financials"
+},
+"PRIM": {
+"cik": 1361538,
+"index": 600,
+"name": "Primoris Services Corporation",
+"sector": "Industrials"
+},
+"PRK": {
+"cik": 805676,
+"index": 600,
+"name": "Park National Corp.",
+"sector": "Financials"
+},
+"PRKS": {
+"cik": 1564902,
+"index": 600,
+"name": "United Parks & Resorts",
+"sector": "Consumer Discretionary"
+},
+"PRLB": {
+"cik": 1443669,
+"index": 600,
+"name": "Protolabs",
+"sector": "Industrials"
+},
+"PRSU": {
+"cik": 884219,
+"index": 600,
+"name": "Pursuit Attractions & Hospitality, Inc.",
+"sector": "Consumer Discretionary"
+},
+"PRVA": {
+"cik": 1759655,
+"index": 600,
+"name": "Privia Health Group, Inc.",
+"sector": "Health Care"
+},
+"PSMT": {
+"cik": 1041803,
+"index": 600,
+"name": "PriceSmart",
+"sector": "Consumer Staples"
+},
+"PSN": {
+"cik": 275880,
+"index": 400,
+"name": "Parsons Corporation",
+"sector": "Industrials"
+},
+"PTCT": {
+"cik": 1070081,
+"index": 600,
+"name": "PTC Therapeutics, Inc.",
+"sector": "Health Care"
+},
+"PTEN": {
+"cik": 889900,
+"index": 600,
+"name": "Patterson-UTI Energy, Inc.",
+"sector": "Energy"
+},
+"PTGX": {
+"cik": 1377121,
+"index": 600,
+"name": "Protagonist Therapeutics, Inc.",
+"sector": "Health Care"
+},
+"PTON": {
+"cik": 1639825,
+"index": 600,
+"name": "Peloton Interactive, Inc.",
+"sector": "Consumer Discretionary"
+},
+"PVH": {
+"cik": 78239,
+"index": 400,
+"name": "PVH Corp.",
+"sector": "Consumer Discretionary"
+},
+"PZZA": {
+"cik": 901491,
+"index": 600,
+"name": "Papa John's Pizza",
+"sector": "Consumer Discretionary"
+},
+"QDEL": {
+"cik": 1906324,
+"index": 600,
+"name": "QuidelOrtho",
+"sector": "Health Care"
+},
+"QLYS": {
+"cik": 1107843,
+"index": 400,
+"name": "Qualys",
+"sector": "Information Technology"
+},
+"QNST": {
+"cik": 1117297,
+"index": 600,
+"name": "QuinStreet, Inc.",
+"sector": "Communication Services"
+},
+"QTWO": {
+"cik": 1410384,
+"index": 600,
+"name": "Q2 Holdings, Inc.",
+"sector": "Information Technology"
+},
+"R": {
+"cik": 85961,
+"index": 400,
+"name": "Ryder",
+"sector": "Industrials"
+},
+"RAL": {
+"cik": 2041385,
+"index": 600,
+"name": "Ralliant Corp",
+"sector": "Information Technology"
+},
+"RBA": {
+"cik": 1046102,
+"index": 400,
+"name": "RB Global",
+"sector": "Industrials"
+},
+"RBC": {
+"cik": 1324948,
+"index": 400,
+"name": "RBC Bearings",
+"sector": "Industrials"
+},
+"RCUS": {
+"cik": 1724521,
+"index": 600,
+"name": "Arcus Biosciences, Inc.",
+"sector": "Health Care"
+},
+"RDN": {
+"cik": 890926,
+"index": 600,
+"name": "Radian Group, Inc.",
+"sector": "Financials"
+},
+"RDNT": {
+"cik": 790526,
+"index": 600,
+"name": "RadNet, Inc.",
+"sector": "Health Care"
+},
+"RELY": {
+"cik": 1782170,
+"index": 600,
+"name": "Remitly",
+"sector": "Financials"
+},
+"RES": {
+"cik": 742278,
+"index": 600,
+"name": "RPC, Inc.",
+"sector": "Energy"
+},
+"REX": {
+"cik": 744187,
+"index": 600,
+"name": "REX American Resources Corporation",
+"sector": "Energy"
+},
+"REXR": {
+"cik": 1571283,
+"index": 400,
+"name": "Rexford Industrial Realty",
+"sector": "Real Estate"
+},
+"REYN": {
+"cik": 1786431,
+"index": 600,
+"name": "Reynolds Consumer Products",
+"sector": "Consumer Staples"
+},
+"REZI": {
+"cik": 1740332,
+"index": 600,
+"name": "Resideo Technologies, Inc.",
+"sector": "Industrials"
+},
+"RGA": {
+"cik": 898174,
+"index": 400,
+"name": "Reinsurance Group of America",
+"sector": "Financials"
+},
+"RGEN": {
+"cik": 730272,
+"index": 400,
+"name": "Repligen",
+"sector": "Health Care"
+},
+"RGLD": {
+"cik": 85535,
+"index": 400,
+"name": "Royal Gold",
+"sector": "Materials"
+},
+"RH": {
+"cik": 1528849,
+"index": 400,
+"name": "RH",
+"sector": "Consumer Discretionary"
+},
+"RHI": {
+"cik": 315213,
+"index": 600,
+"name": "Robert Half",
+"sector": "Industrials"
+},
+"RHP": {
+"cik": 1040829,
+"index": 600,
+"name": "Ryman Hospitality Properties",
+"sector": "Real Estate"
+},
+"RIG": {
+"cik": 1451505,
+"index": 400,
+"name": "Transocean",
+"sector": "Energy"
+},
+"RITM": {
+"cik": 1556593,
+"index": 600,
+"name": "Rithm Capital",
+"sector": "Financials"
+},
+"RLI": {
+"cik": 84246,
+"index": 400,
+"name": "RLI Corp.",
+"sector": "Financials"
+},
+"RMBS": {
+"cik": 917273,
+"index": 400,
+"name": "Rambus",
+"sector": "Information Technology"
+},
+"RNG": {
+"cik": 1384905,
+"index": 600,
+"name": "RingCentral, Inc.",
+"sector": "Information Technology"
+},
+"RNR": {
+"cik": 913144,
+"index": 400,
+"name": "RenaissanceRe",
+"sector": "Financials"
+},
+"RNST": {
+"cik": 715072,
+"index": 600,
+"name": "Renasant Corp.",
+"sector": "Financials"
+},
+"ROAD": {
+"cik": 1718227,
+"index": 600,
+"name": "Construction Partners, Inc.",
+"sector": "Industrials"
+},
+"ROCK": {
+"cik": 912562,
+"index": 600,
+"name": "Gibraltar Industries, Inc.",
+"sector": "Industrials"
+},
+"ROG": {
+"cik": 84748,
+"index": 600,
+"name": "Rogers Corporation",
+"sector": "Information Technology"
+},
+"RPM": {
+"cik": 110621,
+"index": 400,
+"name": "RPM International",
+"sector": "Materials"
+},
+"RRC": {
+"cik": 315852,
+"index": 400,
+"name": "Range Resources",
+"sector": "Energy"
+},
+"RRR": {
+"cik": 1653653,
+"index": 600,
+"name": "Red Rock Resorts, Inc.",
+"sector": "Consumer Discretionary"
+},
+"RRX": {
+"cik": 82811,
+"index": 400,
+"name": "Regal Rexnord",
+"sector": "Industrials"
+},
+"RS": {
+"cik": 861884,
+"index": 400,
+"name": "Reliance, Inc.",
+"sector": "Materials"
+},
+"RSI": {
+"cik": 1793659,
+"index": 600,
+"name": "Rush Street Interactive, Inc.",
+"sector": "Consumer Discretionary"
+},
+"RUN": {
+"cik": 1469367,
+"index": 600,
+"name": "Sunrun",
+"sector": "Industrials"
+},
+"RUSHA": {
+"cik": 1012019,
+"index": 600,
+"name": "Rush Enterprises (Class A)",
+"sector": "Industrials"
+},
+"RUSHB": {
+"cik": 1012019,
+"index": 600,
+"name": "Rush Enterprises (Class B)",
+"sector": "Industrials"
+},
+"RXO": {
+"cik": 1929561,
+"index": 600,
+"name": "RXO, Inc.",
+"sector": "Industrials"
+},
+"RYAN": {
+"cik": 1849253,
+"index": 400,
+"name": "Ryan Specialty",
+"sector": "Financials"
+},
+"RYN": {
+"cik": 52827,
+"index": 400,
+"name": "Rayonier",
+"sector": "Real Estate"
+},
+"SABR": {
+"cik": 1597033,
+"index": 600,
+"name": "Sabre",
+"sector": "Consumer Discretionary"
+},
+"SAFE": {
+"cik": 1095651,
+"index": 600,
+"name": "Safehold, Inc.",
+"sector": "Real Estate"
+},
+"SAFT": {
+"cik": 1172052,
+"index": 600,
+"name": "Safety Insurance Group, Inc.",
+"sector": "Financials"
+},
+"SAH": {
+"cik": 1043509,
+"index": 600,
+"name": "Sonic Automotive, Inc.",
+"sector": "Consumer Discretionary"
+},
+"SAIA": {
+"cik": 1177702,
+"index": 400,
+"name": "Saia",
+"sector": "Industrials"
+},
+"SAIC": {
+"cik": 1571123,
+"index": 400,
+"name": "Science Applications Intl Corp",
+"sector": "Industrials"
+},
+"SANM": {
+"cik": 897723,
+"index": 400,
+"name": "Sanmina Corporation",
+"sector": "Information Technology"
+},
+"SARO": {
+"cik": 2025410,
+"index": 400,
+"name": "StandardAero",
+"sector": "Industrials"
+},
+"SBCF": {
+"cik": 730708,
+"index": 600,
+"name": "Seacoast Banking Corporation of Florida",
+"sector": "Financials"
+},
+"SBH": {
+"cik": 1368458,
+"index": 600,
+"name": "Sally Beauty Holdings, Inc.",
+"sector": "Consumer Discretionary"
+},
+"SBRA": {
+"cik": 1492298,
+"index": 400,
+"name": "Sabra Health Care REIT",
+"sector": "Real Estate"
+},
+"SBSI": {
+"cik": 705432,
+"index": 600,
+"name": "Southside Bancshares, Inc.",
+"sector": "Financials"
+},
+"SCHL": {
+"cik": 866729,
+"index": 600,
+"name": "Scholastic Corporation",
+"sector": "Consumer Discretionary"
+},
+"SCI": {
+"cik": 89089,
+"index": 400,
+"name": "Service Corp Intl",
+"sector": "Consumer Discretionary"
+},
+"SCL": {
+"cik": 94049,
+"index": 600,
+"name": "Stepan Company",
+"sector": "Materials"
+},
+"SCSC": {
+"cik": 918965,
+"index": 600,
+"name": "ScanSource, Inc.",
+"sector": "Information Technology"
+},
+"SDGR": {
+"cik": 1490978,
+"index": 600,
+"name": "Schr\u00f6dinger, Inc.",
+"sector": "Health Care"
+},
+"SEDG": {
+"cik": 1419612,
+"index": 600,
+"name": "SolarEdge",
+"sector": "Information Technology"
+},
+"SEI": {
+"cik": 1697500,
+"index": 600,
+"name": "Solaris Energy Infrastructure, Inc.",
+"sector": "Energy"
+},
+"SEIC": {
+"cik": 350894,
+"index": 400,
+"name": "SEI Investments Company",
+"sector": "Financials"
+},
+"SEZL": {
+"cik": 1662991,
+"index": 600,
+"name": "Sezzle",
+"sector": "Financials"
+},
+"SF": {
+"cik": 720672,
+"index": 400,
+"name": "Stifel",
+"sector": "Financials"
+},
+"SFBS": {
+"cik": 1430723,
+"index": 600,
+"name": "ServisFirst Bancshares, Inc.",
+"sector": "Financials"
+},
+"SFM": {
+"cik": 1575515,
+"index": 400,
+"name": "Sprouts Farmers Market",
+"sector": "Consumer Staples"
+},
+"SFNC": {
+"cik": 90498,
+"index": 600,
+"name": "Simmons First National Corporation",
+"sector": "Financials"
+},
+"SGI": {
+"cik": 1206264,
+"index": 400,
+"name": "Somnigroup International",
+"sector": "Consumer Discretionary"
+},
+"SHAK": {
+"cik": 1620533,
+"index": 600,
+"name": "Shake Shack, Inc.",
+"sector": "Consumer Discretionary"
+},
+"SHC": {
+"cik": 1822479,
+"index": 400,
+"name": "Sotera Health",
+"sector": "Health Care"
+},
+"SHEN": {
+"cik": 354963,
+"index": 600,
+"name": "Shenandoah Telecommunications Co",
+"sector": "Communication Services"
+},
+"SHO": {
+"cik": 1295810,
+"index": 600,
+"name": "Sunstone Hotel Investors, Inc.",
+"sector": "Real Estate"
+},
+"SHOO": {
+"cik": 913241,
+"index": 600,
+"name": "Steven Madden, Ltd.",
+"sector": "Consumer Discretionary"
+},
+"SIG": {
+"cik": 832988,
+"index": 600,
+"name": "Signet Jewelers",
+"sector": "Consumer Discretionary"
+},
+"SIGI": {
+"cik": 230557,
+"index": 400,
+"name": "Selective Insurance Group",
+"sector": "Financials"
+},
+"SIRI": {
+"cik": 908937,
+"index": 400,
+"name": "SiriusXM",
+"sector": "Communication Services"
+},
+"SITM": {
+"cik": 1451809,
+"index": 400,
+"name": "SiTime",
+"sector": "Information Technology"
+},
+"SKT": {
+"cik": 899715,
+"index": 600,
+"name": "Tanger Factory Outlet Centers, Inc.",
+"sector": "Real Estate"
+},
+"SKY": {
+"cik": 90896,
+"index": 600,
+"name": "Champion Homes, Inc.",
+"sector": "Consumer Discretionary"
+},
+"SKYW": {
+"cik": 793733,
+"index": 600,
+"name": "SkyWest, Inc.",
+"sector": "Industrials"
+},
+"SLAB": {
+"cik": 1038074,
+"index": 400,
+"name": "Silicon Labs",
+"sector": "Information Technology"
+},
+"SLG": {
+"cik": 1040971,
+"index": 600,
+"name": "SL Green Realty",
+"sector": "Real Estate"
+},
+"SLGN": {
+"cik": 849869,
+"index": 400,
+"name": "Silgan Holdings",
+"sector": "Materials"
+},
+"SLM": {
+"cik": 1032033,
+"index": 400,
+"name": "SLM Corp",
+"sector": "Financials"
+},
+"SLVM": {
+"cik": 1856485,
+"index": 600,
+"name": "Sylvamo Corp.",
+"sector": "Materials"
+},
+"SM": {
+"cik": 893538,
+"index": 600,
+"name": "SM Energy Company",
+"sector": "Energy"
+},
+"SMG": {
+"cik": 825542,
+"index": 400,
+"name": "Scotts Miracle-Gro Company",
+"sector": "Materials"
+},
+"SMP": {
+"cik": 93389,
+"index": 600,
+"name": "Standard Motor Products, Inc.",
+"sector": "Consumer Discretionary"
+},
+"SMPL": {
+"cik": 1702744,
+"index": 600,
+"name": "Simply Good Foods Company",
+"sector": "Consumer Staples"
+},
+"SMTC": {
+"cik": 88941,
+"index": 400,
+"name": "Semtech",
+"sector": "Information Technology"
+},
+"SNDR": {
+"cik": 1692063,
+"index": 600,
+"name": "Schneider National",
+"sector": "Industrials"
+},
+"SNEX": {
+"cik": 913760,
+"index": 600,
+"name": "StoneX Group Inc.",
+"sector": "Financials"
+},
+"SNX": {
+"cik": 1177394,
+"index": 400,
+"name": "TD Synnex",
+"sector": "Information Technology"
+},
+"SOLS": {
+"cik": null,
+"index": 400,
+"name": "Solstice Advanced Materials",
+"sector": "Materials"
+},
+"SON": {
+"cik": 91767,
+"index": 400,
+"name": "Sonoco",
+"sector": "Materials"
+},
+"SONO": {
+"cik": 1314727,
+"index": 600,
+"name": "Sonos, Inc.",
+"sector": "Consumer Discretionary"
+},
+"SPHR": {
+"cik": 1795250,
+"index": 600,
+"name": "Sphere Entertainment",
+"sector": "Communication Services"
+},
+"SPNT": {
+"cik": 1576018,
+"index": 600,
+"name": "SiriusPoint Ltd.",
+"sector": "Financials"
+},
+"SPSC": {
+"cik": 1092699,
+"index": 600,
+"name": "SPS Commerce, Inc.",
+"sector": "Information Technology"
+},
+"SPXC": {
+"cik": 88205,
+"index": 400,
+"name": "SPX Technologies",
+"sector": "Industrials"
+},
+"SR": {
+"cik": 1126956,
+"index": 400,
+"name": "Spire",
+"sector": "Utilities"
+},
+"SRPT": {
+"cik": 873303,
+"index": 600,
+"name": "Sarepta Therapeutics",
+"sector": "Health Care"
+},
+"SSB": {
+"cik": 764038,
+"index": 400,
+"name": "South State Bank",
+"sector": "Financials"
+},
+"SSD": {
+"cik": 920371,
+"index": 400,
+"name": "Simpson Manufacturing",
+"sector": "Industrials"
+},
+"SSNC": {
+"cik": 1402436,
+"index": 400,
+"name": "SS&C Technologies",
+"sector": "Industrials"
+},
+"ST": {
+"cik": 1477294,
+"index": 400,
+"name": "Sensata Technologies",
+"sector": "Industrials"
+},
+"STAA": {
+"cik": 718937,
+"index": 600,
+"name": "STAAR Surgical Company",
+"sector": "Health Care"
+},
+"STAG": {
+"cik": 1479094,
+"index": 400,
+"name": "STAG Industrial",
+"sector": "Real Estate"
+},
+"STBA": {
+"cik": 719220,
+"index": 600,
+"name": "S&T Bancorp, Inc.",
+"sector": "Financials"
+},
+"STC": {
+"cik": 94344,
+"index": 600,
+"name": "Stewart Information Services Corporation",
+"sector": "Financials"
+},
+"STEP": {
+"cik": 1796022,
+"index": 600,
+"name": "StepStone Group",
+"sector": "Financials"
+},
+"STRA": {
+"cik": 1013934,
+"index": 600,
+"name": "Strategic Education, Inc.",
+"sector": "Consumer Discretionary"
+},
+"STRL": {
+"cik": 874238,
+"index": 400,
+"name": "Sterling Infrastructure",
+"sector": "Industrials"
+},
+"STWD": {
+"cik": 1465128,
+"index": 400,
+"name": "Starwood Property Trust",
+"sector": "Financials"
+},
+"SUI": {
+"cik": 912593,
+"index": 400,
+"name": "Sun Communities",
+"sector": "Real Estate"
+},
+"SUPN": {
+"cik": 1625297,
+"index": 600,
+"name": "Supernus, Inc",
+"sector": "Health Care"
+},
+"SWX": {
+"cik": 1692115,
+"index": 400,
+"name": "Southwest Gas Corp",
+"sector": "Utilities"
+},
+"SXI": {
+"cik": 310354,
+"index": 600,
+"name": "Standex International Corporation",
+"sector": "Industrials"
+},
+"SXT": {
+"cik": 310142,
+"index": 600,
+"name": "Sensient Technologies",
+"sector": "Materials"
+},
+"SYNA": {
+"cik": 817720,
+"index": 400,
+"name": "Synaptics",
+"sector": "Information Technology"
+},
+"TALO": {
+"cik": 1724965,
+"index": 600,
+"name": "Talos Energy, Inc.",
+"sector": "Energy"
+},
+"TBBK": {
+"cik": 1295401,
+"index": 600,
+"name": "The Bancorp, Inc.",
+"sector": "Financials"
+},
+"TDC": {
+"cik": 816761,
+"index": 600,
+"name": "Teradata",
+"sector": "Information Technology"
+},
+"TDS": {
+"cik": 1051512,
+"index": 600,
+"name": "Telephone and Data Systems, Inc.",
+"sector": "Communication Services"
+},
+"TDW": {
+"cik": 98222,
+"index": 600,
+"name": "Tidewater, Inc.",
+"sector": "Energy"
+},
+"TENB": {
+"cik": 1660280,
+"index": 600,
+"name": "Tenable, Inc.",
+"sector": "Information Technology"
+},
+"TEX": {
+"cik": 97216,
+"index": 400,
+"name": "Terex",
+"sector": "Industrials"
+},
+"TFIN": {
+"cik": 1539638,
+"index": 600,
+"name": "Triumph Bancorp, Inc.",
+"sector": "Financials"
+},
+"TFX": {
+"cik": 96943,
+"index": 600,
+"name": "Teleflex",
+"sector": "Health Care"
+},
+"TGTX": {
+"cik": 1001316,
+"index": 600,
+"name": "TG Therapeutics, Inc.",
+"sector": "Health Care"
+},
+"THC": {
+"cik": 70318,
+"index": 400,
+"name": "Tenet Health",
+"sector": "Health Care"
+},
+"THG": {
+"cik": 944695,
+"index": 400,
+"name": "Hanover Insurance",
+"sector": "Financials"
+},
+"THO": {
+"cik": 730263,
+"index": 400,
+"name": "Thor Industries",
+"sector": "Consumer Discretionary"
+},
+"THRM": {
+"cik": 903129,
+"index": 600,
+"name": "Gentherm Incorporated",
+"sector": "Consumer Discretionary"
+},
+"TILE": {
+"cik": 715787,
+"index": 600,
+"name": "Interface, Inc.",
+"sector": "Industrials"
+},
+"TKR": {
+"cik": 98362,
+"index": 400,
+"name": "Timken",
+"sector": "Industrials"
+},
+"TLN": {
+"cik": 1622536,
+"index": 400,
+"name": "Talen Energy",
+"sector": "Utilities"
+},
+"TMDX": {
+"cik": 1756262,
+"index": 600,
+"name": "TransMedics Group, Inc.",
+"sector": "Health Care"
+},
+"TMP": {
+"cik": 1005817,
+"index": 600,
+"name": "Tompkins Financial Corporation",
+"sector": "Financials"
+},
+"TNC": {
+"cik": 97134,
+"index": 600,
+"name": "Tennant Company",
+"sector": "Industrials"
+},
+"TNDM": {
+"cik": 1438133,
+"index": 600,
+"name": "Tandem Diabetes Care",
+"sector": "Health Care"
+},
+"TNL": {
+"cik": 1361658,
+"index": 400,
+"name": "Travel + Leisure Co.",
+"sector": "Consumer Discretionary"
+},
+"TOL": {
+"cik": 794170,
+"index": 400,
+"name": "Toll Brothers",
+"sector": "Consumer Discretionary"
+},
+"TOST": {
+"cik": 1650164,
+"index": 400,
+"name": "Toast, Inc.",
+"sector": "Financials"
+},
+"TPC": {
+"cik": 77543,
+"index": 600,
+"name": "Tutor Perini Corporation",
+"sector": "Industrials"
+},
+"TR": {
+"cik": 98677,
+"index": 600,
+"name": "Tootsie Roll Industries, Inc.",
+"sector": "Consumer Staples"
+},
+"TREX": {
+"cik": 1069878,
+"index": 400,
+"name": "Trex",
+"sector": "Industrials"
+},
+"TRIP": {
+"cik": 1526520,
+"index": 600,
+"name": "TripAdvisor",
+"sector": "Communication Services"
+},
+"TRMK": {
+"cik": 36146,
+"index": 600,
+"name": "Trustmark Corp.",
+"sector": "Financials"
+},
+"TRN": {
+"cik": 99780,
+"index": 600,
+"name": "Trinity Industries, Inc.",
+"sector": "Industrials"
+},
+"TRNO": {
+"cik": 1476150,
+"index": 600,
+"name": "Terreno Realty Corporation",
+"sector": "Real Estate"
+},
+"TRST": {
+"cik": 357301,
+"index": 600,
+"name": "TrustCo Bank Corp NY",
+"sector": "Financials"
+},
+"TRU": {
+"cik": 1552033,
+"index": 400,
+"name": "TransUnion",
+"sector": "Industrials"
+},
+"TRUP": {
+"cik": 1371285,
+"index": 600,
+"name": "Trupanion",
+"sector": "Financials"
+},
+"TTC": {
+"cik": 737758,
+"index": 400,
+"name": "Toro",
+"sector": "Industrials"
+},
+"TTEK": {
+"cik": 831641,
+"index": 400,
+"name": "Tetra Tech",
+"sector": "Industrials"
+},
+"TTMI": {
+"cik": 1116942,
+"index": 400,
+"name": "TTM Technologies",
+"sector": "Information Technology"
+},
+"TXCP": {
+"cik": null,
+"index": 400,
+"name": "Texas Capital Bancshares[35]",
+"sector": "Financials"
+},
+"TXNM": {
+"cik": 1108426,
+"index": 400,
+"name": "TXNM Energy",
+"sector": "Utilities"
+},
+"TXRH": {
+"cik": 1289460,
+"index": 400,
+"name": "Texas Roadhouse",
+"sector": "Consumer Discretionary"
+},
+"UA": {
+"cik": 1336917,
+"index": 600,
+"name": "Under Armour (Class C)",
+"sector": "Consumer Discretionary"
+},
+"UAA": {
+"cik": 1336917,
+"index": 600,
+"name": "Under Armour (Class A)",
+"sector": "Consumer Discretionary"
+},
+"UBSI": {
+"cik": 729986,
+"index": 400,
+"name": "United Bankshares",
+"sector": "Financials"
+},
+"UCB": {
+"cik": 857855,
+"index": 600,
+"name": "United Community Banks, Inc.",
+"sector": "Financials"
+},
+"UCTT": {
+"cik": 1275014,
+"index": 600,
+"name": "Ultra Clean Holdings, Inc.",
+"sector": "Information Technology"
+},
+"UE": {
+"cik": 1611547,
+"index": 600,
+"name": "Urban Edge Properties",
+"sector": "Real Estate"
+},
+"UFCS": {
+"cik": 101199,
+"index": 600,
+"name": "United Fire Group, Inc.",
+"sector": "Financials"
+},
+"UFPI": {
+"cik": 912767,
+"index": 400,
+"name": "UFP Industries",
+"sector": "Industrials"
+},
+"UFPT": {
+"cik": 914156,
+"index": 600,
+"name": "UFP Technologies, Inc.",
+"sector": "Health Care"
+},
+"UGI": {
+"cik": 884614,
+"index": 400,
+"name": "UGI Corp",
+"sector": "Utilities"
+},
+"ULS": {
+"cik": 1901440,
+"index": 400,
+"name": "UL Solutions",
+"sector": "Industrials"
+},
+"UMBF": {
+"cik": 101382,
+"index": 400,
+"name": "UMB Financial Corp.",
+"sector": "Financials"
+},
+"UNF": {
+"cik": 717954,
+"index": 600,
+"name": "UniFirst Corporation",
+"sector": "Industrials"
+},
+"UNFI": {
+"cik": 1020859,
+"index": 600,
+"name": "United Natural Foods Inc",
+"sector": "Consumer Staples"
+},
+"UNIT": {
+"cik": 2020795,
+"index": 600,
+"name": "Uniti Group",
+"sector": "Communication Services"
+},
+"UNM": {
+"cik": 5513,
+"index": 400,
+"name": "Unum",
+"sector": "Financials"
+},
+"UPBD": {
+"cik": 933036,
+"index": 600,
+"name": "Upbound Group, Inc.",
+"sector": "Consumer Discretionary"
+},
+"UPWK": {
+"cik": 1627475,
+"index": 600,
+"name": "Upwork, Inc.",
+"sector": "Industrials"
+},
+"URBN": {
+"cik": 912615,
+"index": 600,
+"name": "Urban Outfitters, Inc.",
+"sector": "Consumer Discretionary"
+},
+"USFD": {
+"cik": 1665918,
+"index": 400,
+"name": "US Foods",
+"sector": "Consumer Staples"
+},
+"USLM": {
+"cik": 82020,
+"index": 600,
+"name": "United States Lime & Minerals, Inc.",
+"sector": "Materials"
+},
+"USPH": {
+"cik": 885978,
+"index": 600,
+"name": "U.S. Physical Therapy, Inc.",
+"sector": "Health Care"
+},
+"UTHR": {
+"cik": 1082554,
+"index": 400,
+"name": "United Therapeutics",
+"sector": "Health Care"
+},
+"UTI": {
+"cik": 1261654,
+"index": 600,
+"name": "Universal Technical Institute",
+"sector": "Consumer Discretionary"
+},
+"UTL": {
+"cik": 755001,
+"index": 600,
+"name": "Unitil Corporation",
+"sector": "Utilities"
+},
+"UVV": {
+"cik": 102037,
+"index": 600,
+"name": "Universal Corporation",
+"sector": "Consumer Staples"
+},
+"VAC": {
+"cik": 1524358,
+"index": 600,
+"name": "Marriott Vacations Worldwide",
+"sector": "Consumer Discretionary"
+},
+"VC": {
+"cik": 1111335,
+"index": 400,
+"name": "Visteon",
+"sector": "Consumer Discretionary"
+},
+"VCEL": {
+"cik": 887359,
+"index": 600,
+"name": "Vericel",
+"sector": "Health Care"
+},
+"VCTR": {
+"cik": 1570827,
+"index": 600,
+"name": "Victory Capital Holdings, Inc.",
+"sector": "Financials"
+},
+"VCYT": {
+"cik": 1384101,
+"index": 600,
+"name": "Veracyte, Inc.",
+"sector": "Health Care"
+},
+"VECO": {
+"cik": 103145,
+"index": 600,
+"name": "Veeco Instruments Inc.",
+"sector": "Information Technology"
+},
+"VFC": {
+"cik": 103379,
+"index": 400,
+"name": "VF Corporation",
+"sector": "Consumer Discretionary"
+},
+"VGNT": {
+"cik": 2078008,
+"index": 600,
+"name": "Versigent PLC",
+"sector": "Consumer Discretionary"
+},
+"VIAV": {
+"cik": 912093,
+"index": 400,
+"name": "Viavi Solutions",
+"sector": "Information Technology"
+},
+"VICR": {
+"cik": 751978,
+"index": 400,
+"name": "Vicor Corporation",
+"sector": "Industrials"
+},
+"VIR": {
+"cik": 1706431,
+"index": 600,
+"name": "Vir Biotechnology, Inc.",
+"sector": "Health Care"
+},
+"VIRT": {
+"cik": 1592386,
+"index": 600,
+"name": "Virtu Financial, Inc.",
+"sector": "Financials"
+},
+"VLY": {
+"cik": 714310,
+"index": 400,
+"name": "Valley Bank",
+"sector": "Financials"
+},
+"VMI": {
+"cik": 102729,
+"index": 400,
+"name": "Valmont Industries",
+"sector": "Industrials"
+},
+"VNO": {
+"cik": 899689,
+"index": 400,
+"name": "Vornado Realty Trust",
+"sector": "Real Estate"
+},
+"VNOM": {
+"cik": 1602065,
+"index": 400,
+"name": "Viper Energy",
+"sector": "Energy"
+},
+"VNT": {
+"cik": 1786842,
+"index": 400,
+"name": "Vontier",
+"sector": "Information Technology"
+},
+"VOYA": {
+"cik": 1535929,
+"index": 400,
+"name": "Voya Financial",
+"sector": "Financials"
+},
+"VRRM": {
+"cik": 1682745,
+"index": 600,
+"name": "Verra Mobility Corporation",
+"sector": "Industrials"
+},
+"VRTS": {
+"cik": 883237,
+"index": 600,
+"name": "Virtus Investment Partners, Inc.",
+"sector": "Financials"
+},
+"VSAT": {
+"cik": 797721,
+"index": 600,
+"name": "Viasat, Inc.",
+"sector": "Information Technology"
+},
+"VSEC": {
+"cik": 102752,
+"index": 600,
+"name": "VSE Corporation",
+"sector": "Industrials"
+},
+"VSH": {
+"cik": 103730,
+"index": 600,
+"name": "Vishay Intertechnology",
+"sector": "Information Technology"
+},
+"VSNT": {
+"cik": 2067876,
+"index": 600,
+"name": "Versant Media Group, Inc.",
+"sector": "Communication Services"
+},
+"VSTS": {
+"cik": 1967649,
+"index": 600,
+"name": "Vestis",
+"sector": "Industrials"
+},
+"VSXY": {
+"cik": 1856437,
+"index": 600,
+"name": "Victoria's Secret",
+"sector": "Consumer Discretionary"
+},
+"VTOL": {
+"cik": 1525221,
+"index": 600,
+"name": "Bristow Group Inc.",
+"sector": "Energy"
+},
+"VVV": {
+"cik": 1674910,
+"index": 400,
+"name": "Valvoline",
+"sector": "Consumer Discretionary"
+},
+"VVX": {
+"cik": 1601548,
+"index": 600,
+"name": "V2X, Inc.",
+"sector": "Industrials"
+},
+"VYX": {
+"cik": 70866,
+"index": 600,
+"name": "NCR Voyix",
+"sector": "Information Technology"
+},
+"WABC": {
+"cik": 311094,
+"index": 600,
+"name": "Westamerica Bank",
+"sector": "Financials"
+},
+"WAFD": {
+"cik": 936528,
+"index": 600,
+"name": "WaFd, Inc.",
+"sector": "Financials"
+},
+"WAL": {
+"cik": 1212545,
+"index": 400,
+"name": "Western Alliance Bancorporation",
+"sector": "Financials"
+},
+"WAY": {
+"cik": 1990354,
+"index": 600,
+"name": "Waystar Holding Corp",
+"sector": "Health Care"
+},
+"WCC": {
+"cik": 929008,
+"index": 400,
+"name": "WESCO International",
+"sector": "Industrials"
+},
+"WD": {
+"cik": 1497770,
+"index": 600,
+"name": "Walker & Dunlop, Inc.",
+"sector": "Financials"
+},
+"WDFC": {
+"cik": 105132,
+"index": 600,
+"name": "WD-40 Company",
+"sector": "Consumer Staples"
+},
+"WEN": {
+"cik": 30697,
+"index": 600,
+"name": "The Wendy's Company",
+"sector": "Consumer Discretionary"
+},
+"WERN": {
+"cik": 793074,
+"index": 600,
+"name": "Werner Enterprises",
+"sector": "Industrials"
+},
+"WEX": {
+"cik": 1309108,
+"index": 400,
+"name": "WEX Inc.",
+"sector": "Financials"
+},
+"WFRD": {
+"cik": 1603923,
+"index": 400,
+"name": "Weatherford International",
+"sector": "Energy"
+},
+"WGO": {
+"cik": 107687,
+"index": 600,
+"name": "Winnebago Industries, Inc.",
+"sector": "Consumer Discretionary"
+},
+"WH": {
+"cik": 1722684,
+"index": 400,
+"name": "Wyndham Hotels & Resorts",
+"sector": "Consumer Discretionary"
+},
+"WHD": {
+"cik": 1699136,
+"index": 600,
+"name": "Cactus, Inc.",
+"sector": "Energy"
+},
+"WINA": {
+"cik": 908315,
+"index": 600,
+"name": "Winmark",
+"sector": "Consumer Discretionary"
+},
+"WING": {
+"cik": 1636222,
+"index": 400,
+"name": "Wingstop",
+"sector": "Consumer Discretionary"
+},
+"WK": {
+"cik": 1445305,
+"index": 600,
+"name": "Workiva",
+"sector": "Information Technology"
+},
+"WKC": {
+"cik": 789460,
+"index": 600,
+"name": "World Kinect Corporation",
+"sector": "Energy"
+},
+"WLK": {
+"cik": 1262823,
+"index": 400,
+"name": "Westlake Corporation",
+"sector": "Materials"
+},
+"WLY": {
+"cik": 107140,
+"index": 600,
+"name": "John Wiley & Sons",
+"sector": "Communication Services"
+},
+"WMG": {
+"cik": 1319161,
+"index": 400,
+"name": "Warner Music Group",
+"sector": "Communication Services"
+},
+"WMS": {
+"cik": 1604028,
+"index": 400,
+"name": "Advanced Drainage Systems",
+"sector": "Industrials"
+},
+"WOR": {
+"cik": 108516,
+"index": 600,
+"name": "Worthington Enterprises",
+"sector": "Industrials"
+},
+"WPC": {
+"cik": 1025378,
+"index": 400,
+"name": "W. P. Carey",
+"sector": "Real Estate"
+},
+"WRBY": {
+"cik": 1504776,
+"index": 600,
+"name": "Warby Parker",
+"sector": "Consumer Discretionary"
+},
+"WRLD": {
+"cik": 108385,
+"index": 600,
+"name": "World Acceptance Corporation",
+"sector": "Financials"
+},
+"WS": {
+"cik": 1968487,
+"index": 600,
+"name": "Worthington Steel",
+"sector": "Materials"
+},
+"WSBC": {
+"cik": 203596,
+"index": 600,
+"name": "WesBanco",
+"sector": "Financials"
+},
+"WSC": {
+"cik": 1647088,
+"index": 600,
+"name": "WillScot Holdings Corp.",
+"sector": "Industrials"
+},
+"WSFS": {
+"cik": 828944,
+"index": 600,
+"name": "WSFS Financial Corporation",
+"sector": "Financials"
+},
+"WSO": {
+"cik": 105016,
+"index": 400,
+"name": "Watsco",
+"sector": "Industrials"
+},
+"WT": {
+"cik": 880631,
+"index": 600,
+"name": "WisdomTree Investments, Inc.",
+"sector": "Financials"
+},
+"WTFC": {
+"cik": 1015328,
+"index": 400,
+"name": "Wintrust Financial",
+"sector": "Financials"
+},
+"WTRG": {
+"cik": 78128,
+"index": 400,
+"name": "Essential Utilities",
+"sector": "Utilities"
+},
+"WTS": {
+"cik": 795403,
+"index": 400,
+"name": "Watts Water Technologies",
+"sector": "Industrials"
+},
+"WU": {
+"cik": 1365135,
+"index": 600,
+"name": "Western Union",
+"sector": "Financials"
+},
+"WWD": {
+"cik": 108312,
+"index": 400,
+"name": "Woodward, Inc.",
+"sector": "Industrials"
+},
+"WWW": {
+"cik": 110471,
+"index": 600,
+"name": "Wolverine World Wide, Inc.",
+"sector": "Consumer Discretionary"
+},
+"XHR": {
+"cik": 1616000,
+"index": 600,
+"name": "Xenia Hotels & Resorts, Inc.",
+"sector": "Real Estate"
+},
+"XNCR": {
+"cik": 1326732,
+"index": 600,
+"name": "Xencor Inc",
+"sector": "Health Care"
+},
+"XPEL": {
+"cik": 1767258,
+"index": 600,
+"name": "XPEL, Inc.",
+"sector": "Consumer Discretionary"
+},
+"XPO": {
+"cik": 1166003,
+"index": 400,
+"name": "XPO, Inc.",
+"sector": "Industrials"
+},
+"XRAY": {
+"cik": 818479,
+"index": 400,
+"name": "Dentsply Sirona",
+"sector": "Health Care"
+},
+"YELP": {
+"cik": 1345016,
+"index": 600,
+"name": "Yelp, Inc.",
+"sector": "Communication Services"
+},
+"YETI": {
+"cik": 1670592,
+"index": 400,
+"name": "Yeti Holdings",
+"sector": "Consumer Discretionary"
+},
+"YOU": {
+"cik": 1856314,
+"index": 600,
+"name": "Clear Secure, Inc.",
+"sector": "Information Technology"
+},
+"ZD": {
+"cik": 1084048,
+"index": 600,
+"name": "Ziff Davis",
+"sector": "Communication Services"
+},
+"ZION": {
+"cik": 109380,
+"index": 400,
+"name": "Zions Bancorporation",
+"sector": "Financials"
+},
+"ZWS": {
+"cik": 1439288,
+"index": 600,
+"name": "Zurn Elkay Water Solutions Corp.",
+"sector": "Industrials"
+}
+}
