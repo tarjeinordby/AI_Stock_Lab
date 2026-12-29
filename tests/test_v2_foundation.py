@@ -51,8 +51,8 @@ class TestV1Isolation:
         from modules.versioning import PORTFOLIO_VERSION
         import modules.v2_strategy
         from modules.versioning import PORTFOLIO_VERSION as after
-        assert PORTFOLIO_VERSION == "risk_parity_pyramid_v1"
-        assert after == "risk_parity_pyramid_v1"
+        assert PORTFOLIO_VERSION == "risk_parity_pyramid_v2"
+        assert after == "risk_parity_pyramid_v2"
 
     def test_v1_strategies_dict_not_contaminated(self):
         from modules.scoring import STRATEGIES

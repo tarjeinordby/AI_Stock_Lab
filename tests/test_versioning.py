@@ -424,7 +424,7 @@ class TestValidateAll:
     def test_validate_all_fails_if_portfolio_hash_wrong(self, monkeypatch):
         registry = get_portfolio_registry()
         bad = copy.deepcopy(registry)
-        bad["risk_parity_pyramid_v1"]["portfolio_config_hash"] = "f" * 64
+        bad[PORTFOLIO_VERSION]["portfolio_config_hash"] = "f" * 64
         monkeypatch.setattr("modules.versioning.get_portfolio_registry", lambda: bad)
         with pytest.raises(ModelVersionMismatchError):
             validate_all()

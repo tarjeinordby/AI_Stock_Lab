@@ -6,7 +6,7 @@ from modules.state import now_utc, safe_float, safe_round, today_str, trading_da
 EXECUTION_PRICE_SOURCE = "next_session_daily_open_v1"
 
 
-MIN_POSITION_VALUE = 500
+MIN_POSITION_VALUE = 100   # 1% of start capital; see risk_parity_pyramid_v2
 SECTOR_CAP = 0.25
 
 

@@ -132,10 +132,22 @@ class TestRejectedBuyStatus:
     def test_below_min_position_is_cancelled_not_missing_price(self, harness):
         """Reproduces the 114 orders from 2026-10-14: price existed, order was just too small."""
         from modules.orders import CANCELLED
-        trades_df, buy_orders = harness(weight=0.05, open_price=100.0)  # 10000*0.05*0.6 = $300
+        trades_df, buy_orders = harness(weight=0.015, open_price=100.0)  # 10000*0.015*0.6 = $90
         assert trades_df.empty or len(trades_df[trades_df["ticker"] == "AAPL"]) == 0
         assert buy_orders[0]["status"] == CANCELLED
         assert buy_orders[0]["failure_code"] == "below_min_position"
+
+    def test_typical_small_order_is_filled(self, harness):
+        """A normal ~$140 first buy must fill; a $500 minimum rejected all 123 on 2026-12-28."""
+        from modules.orders import EXECUTED
+        trades_df, buy_orders = harness(weight=0.0237, open_price=100.0)  # 10000*0.0237*0.6 = $142
+        assert buy_orders[0]["status"] == EXECUTED
+        assert trades_df.iloc[-1]["value"] == pytest.approx(142.2)
+
+    def test_min_position_matches_versioned_config(self):
+        from modules.portfolio import MIN_POSITION_VALUE
+        from modules.versioning import get_portfolio_config
+        assert get_portfolio_config()["general"]["min_position_value_usd"] == MIN_POSITION_VALUE
 
     def test_open_gap_is_cancelled_with_gap_code(self, harness):
         from modules.orders import CANCELLED

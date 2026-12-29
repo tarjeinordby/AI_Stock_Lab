@@ -43,7 +43,7 @@ _EXECUTION_VERSIONS_FILE  = _CONFIG_DIR / "execution_versions.yml"
 # ---------------------------------------------------------------------------
 
 MODEL_VERSION     = "quant_baseline_v1"
-PORTFOLIO_VERSION = "risk_parity_pyramid_v1"
+PORTFOLIO_VERSION = "risk_parity_pyramid_v2"
 EXECUTION_VERSION = "exec_next_open_v1"
 
 SENTIMENT_PROMPT_VERSION = "sentiment_v1"
