@@ -67,7 +67,7 @@ def world(monkeypatch, tmp_path):
 @pytest.fixture
 def cfg():
     c = copy.deepcopy(common.config())
-    c.update(enabled=True, lotteries=8)
+    c.update(enabled=True, ai_enabled=True, lotteries=8)
     return c
 
 
@@ -86,7 +86,7 @@ def test_reports_are_read_once_and_old_notes_are_used_when_the_money_is_spent(wo
     bot.score_candidates(cfg, cs)
     assert read == ["A", "B", "C", "D"]
     filing["accessionNumber"] = "2"
-    common.add_cost("ai", 14.0, "before")
+    common.add_cost("ai", 13.9, "before")
     assert bot.score_candidates(cfg, cs)["A"]["filing"] == "1" and "nyeste rapporten" in world.sent[-1]
     with pytest.raises(ai.AIError):
         bot.score_candidates(cfg, [{"ticker": t, "cik": 1} for t in ("A", "X", "Y")])
@@ -224,6 +224,7 @@ def test_scout_buys_with_a_sector_fund_and_draws(world, cfg, monkeypatch):
     pick = {"ticker": "NEW", "name": "N", "theme": "T", "sector": "Energy", "reason": "r", "sources": ["u"], "wrong_if": "w",
             "problem": None}
     monkeypatch.setattr(ai, "find_themes", lambda m, c: [{"name": "T", "why": "w", "x_query": "q"}])
+    monkeypatch.setattr(ai, "check_sources", lambda p, c: None)
     monkeypatch.setattr(ai, "find_picks", lambda *a: [dict(pick), {**pick, "ticker": "T01", "problem": "mangler kilde utenfor X"}])
     begin(world, cfg)
     s = run(world, cfg, "2027-01-01", "2027-01-11")
@@ -280,3 +281,54 @@ def test_ai_check_scores_ten_companies_and_buys_nothing(world, cfg, monkeypatch)
     monkeypatch.setattr(bot, "score_candidates", lambda c, cs: {x["ticker"]: {"score": 50, "reason": "r"} for x in cs})
     bot.run_check(cfg)
     assert len(common.load("ai_check.json")) == 10 and common.load("state.json") == before
+
+
+# --- found by the independent review
+
+def news_run(cfg, monkeypatch, serious, codes=()):
+    items = [{"id": t, "ticker": t, "url": "u", "title": "t", "codes": ["4.02"] if t in codes else []} for t in TICKERS]
+    common.save("news_seen.json", {})
+    monkeypatch.setattr(bot.news, "collect", lambda *a: (items, []))
+    monkeypatch.setattr(ai, "check_news", lambda *a: [
+        {"id": t, "ticker": t, "serious": True, "kind": "annet", "summary": "s"} for t in serious])
+    bot.run_news(cfg)
+    return common.load("blocked.json")
+
+
+def test_ai_cannot_block_most_candidates_and_tarjei_is_told(world, cfg, monkeypatch):
+    begin(world, cfg)
+    run(world, cfg, "2027-01-01", "2027-01-08")
+    assert list(news_run(cfg, monkeypatch, TICKERS, codes=["T03"])) == ["T03"]
+    assert any("trolig en feil" in m for m in world.sent)
+    assert set(news_run(cfg, monkeypatch, ["T04", "T05"])) == {"T03", "T04", "T05"}
+    assert "T04" in world.sent[-1]
+
+
+def test_two_bad_quarters_never_sell_for_the_scout(world, cfg):
+    begin(world, cfg)
+    run(world, cfg, "2027-01-01", "2027-02-12")
+    s = common.load("state.json")
+    held_stock = dict(s["portfolios"]["jeger"]["positions"]["T00"])
+    for name in ("speider", "speiderlodd-000"):
+        s["portfolios"][name]["positions"]["T00"] = dict(held_stock)
+    s["bad_accounts"], s["accounts_week"] = ["T00"], bot.week("2027-02-15")
+    common.save("state.json", s)
+    s = run(world, cfg, "2027-02-16", "2027-02-17")
+    assert "T00" not in s["portfolios"]["jeger"]["positions"]
+    assert "T00" in s["portfolios"]["speider"]["positions"] and "T00" in s["portfolios"]["speiderlodd-000"]["positions"]
+
+
+def test_stop_can_be_lifted_by_hand(world, cfg):
+    begin(world, cfg)
+    with pytest.raises(SystemExit):
+        bot.resume()
+    s = common.load("state.json")
+    s["portfolios"]["jeger"].update(halted=True, value=4900.0)
+    common.save("state.json", s)
+    bot.resume()
+    p = common.load("state.json")["portfolios"]["jeger"]
+    assert not p["halted"] and p["peak"] == 4900.0
+
+
+def test_ai_is_off_by_default():
+    assert common.config()["ai_enabled"] is False

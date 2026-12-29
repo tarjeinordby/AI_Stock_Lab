@@ -1,6 +1,6 @@
 # Rules for jegerboten. Changing a rule restarts the measurement (see README.md).
 enabled: false          # nothing runs until this is true
-ai_enabled: true        # false = trial with random picks also in the main bot
+ai_enabled: false       # false = trial with random picks also in the main bot
 start_cash: 10000
 cost_per_trade: 0.0025
 lotteries: 100
@@ -40,6 +40,7 @@ brake:
 ai:
   model: claude-opus-5-6
   monthly_cap_usd: 21
+  max_blocked_share: 0.15 # news read by the AI can postpone at most this share of the candidates
   reserve_usd: 7          # reading reports stops here, so scores, news and the scout can still run
 x:
   monthly_cap_usd: 14

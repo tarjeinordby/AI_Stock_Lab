@@ -47,7 +47,7 @@ def enum(*values):
 
 def data(payload):
     text = payload if isinstance(payload, str) else json.dumps(payload, ensure_ascii=False, sort_keys=True)
-    return "<data>\n" + text.replace("</data>", "") + "\n</data>"
+    return "<data>\n" + text.replace("<", "&lt;") + "\n</data>"      # no text can close the block
 
 
 def usage_cost(model, usage):
@@ -61,8 +61,8 @@ def usage_cost(model, usage):
     return tokens + SEARCH_USD * ((tools.web_search_requests or 0) if tools else 0)
 
 
-def ask(purpose, prompt, schema, cfg, effort="medium", searches=0, max_tokens=16000):
-    """One question with a fixed answer format. Returns (answer, urls found by web search)."""
+def ask(purpose, prompt, schema, cfg, effort="medium", searches=0, fetches=0, max_tokens=16000):
+    """One question with a fixed answer format. Returns (answer, urls found by search or opened)."""
     try:
         import anthropic
     except ImportError as exc:
@@ -71,9 +71,8 @@ def ask(purpose, prompt, schema, cfg, effort="medium", searches=0, max_tokens=16
     if model not in PRICES:
         raise AIError(f"Ukjent pris for {model}")
     i, o, _, _ = PRICES[model]
-    # three characters per token is a high estimate; searches add about 8,000 tokens each
-    estimate = (len(prompt) / 3 * i + 3000 * o) / 1e6 + searches * (SEARCH_USD + 8000 * i / 1e6)
-    common.check_budget("ai", estimate, cfg["monthly_cap_usd"])
+    # A high estimate: 2.5 characters per token, the longest possible answer, 20,000 tokens per page read
+    estimate = ((len(prompt) / 2.5 + 20_000 * (searches + fetches)) * i + max_tokens * o) / 1e6 + searches * SEARCH_USD
 
     request = {
         "model": model, "max_tokens": max_tokens, "system": SYSTEM,
@@ -82,18 +81,30 @@ def ask(purpose, prompt, schema, cfg, effort="medium", searches=0, max_tokens=16
     }
     if searches:
         request["tools"] = [{"type": "web_search_20260318", "name": "web_search", "max_uses": searches}]
-    messages, urls = [{"role": "user", "content": prompt}], set()
+    if fetches:
+        request["tools"] = [{"type": "web_fetch_20260318", "name": "web_fetch", "max_uses": fetches,
+                             "max_content_tokens": 10_000}]
+    messages, urls, searched = [{"role": "user", "content": prompt}], set(), 0
     try:
         client = anthropic.Anthropic()
         for _ in range(6):
+            common.check_budget("ai", estimate, cfg["monthly_cap_usd"])     # before every call, also a continued one
             with client.beta.messages.stream(messages=messages, **request) as stream:
                 reply = stream.get_final_message()
-            common.add_cost("ai", usage_cost(reply.model if reply.model in PRICES else model, reply.usage), purpose)
+            cost = usage_cost(reply.model if reply.model in PRICES else model, reply.usage)
+            common.add_cost("ai", cost, purpose)
+            estimate = max(estimate, cost)
+            tools = getattr(reply.usage, "server_tool_use", None)
+            searched += (tools.web_search_requests or 0) if tools else 0
             for block in reply.content:
                 if block.type == "web_search_tool_result" and isinstance(block.content, list):
                     urls.update(r.url for r in block.content if getattr(r, "url", None))
+                if block.type == "web_fetch_tool_result" and getattr(block.content, "type", "") == "web_fetch_result":
+                    urls.add(block.content.url)
             if reply.stop_reason != "pause_turn":
                 break
+            if searches and searched >= searches:      # a continued call would get a fresh allowance
+                raise AIError(f"AI-kallet «{purpose}» brukte opp søkene uten å svare")
             messages.append({"role": "assistant", "content": reply.content})
             if getattr(reply, "container", None):
                 request["container"] = reply.container.id
@@ -242,12 +253,42 @@ def find_picks(themes, material, cfg):
         p["problem"] = None
         if p["theme"] not in names:
             p["problem"] = "ukjent tema"
-        elif not any(not _on_x(u) for u in p["sources"]):
+        elif not outside_x(p["sources"]):
             p["problem"] = "mangler kilde utenfor X"
         out.append(p)
     return out
 
 
+SOURCE = obj(checks=arr(obj(source=STR, supports=BOOL, copy_of_x=BOOL, explanation=STR)))
+
+
+def check_sources(pick, cfg):
+    """Open the pages behind a pick. Returns what is wrong, or None when one page supports the idea."""
+    pages = outside_x(pick["sources"])[:3]
+    prompt = (
+        f"Åpne hver av sidene og kontroller om de støtter begrunnelsen for {pick['name']} ({pick['ticker']}). supports er "
+        "bare sann når siden selv omtaler selskapet og sier det som begrunnelsen bygger på. copy_of_x er sann når siden "
+        "er en kopi, et speil eller bare en gjengivelse av innlegg på X. source skal være adressen slik den står i "
+        "listen. Kan du ikke åpne en side, er supports usann.\n\n"
+        + data({"begrunnelse": pick["reason"], "sider": pages}))
+    # the pages are named outside the data block too, since only addresses in the question can be opened
+    got, opened = ask(f"kildesjekk {pick['ticker']}", prompt + "\n\nSidene:\n" + "\n".join(pages), SOURCE, cfg, "low",
+                      fetches=len(pages))
+    opened = {u.rstrip("/") for u in opened}
+    good = [c for c in got["checks"] if c["source"] in pages and c["source"].rstrip("/") in opened
+            and c["supports"] and not c["copy_of_x"]]
+    return None if good else "ingen kilde utenfor X støtter begrunnelsen"
+
+
+def outside_x(urls):
+    return [u for u in urls if u.startswith("https://") and not _on_x(u) and not set(u) & set(" <>\n\r")]
+
+
+X_SITES = ("x.com", "twitter.com", "t.co", "xcancel.com", "twstalker.com", "threadreaderapp.com", "fxtwitter.com",
+           "vxtwitter.com", "fixupx.com", "sotwe.com", "twitterviewer.net")
+
+
 def _on_x(url):
     host = url.split("//")[-1].split("/")[0].lower().split(":")[0]
-    return host in ("x.com", "twitter.com", "t.co") or host.endswith((".x.com", ".twitter.com"))
+    # known mirrors as well; others are caught when the page is opened
+    return (host in X_SITES or host.endswith(tuple("." + s for s in X_SITES)) or "nitter" in host)

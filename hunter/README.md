@@ -2,7 +2,7 @@
 
 Kjøper aksjer med lekepenger og måler om AI-valg slår tilfeldige valg.
 
-**Avslått** til `enabled: true` i `config.yml`. Alle regler og grenser står i den filen.
+**Avslått** til `enabled: true` i `config.yml`. AI er i tillegg avslått til `ai_enabled: true`. Alle regler og grenser står i den filen.
 
 ## Hvordan den virker
 
@@ -23,6 +23,7 @@ En beslutning tatt etter stengetid utføres alltid til neste åpningskurs. Kostn
 | `engine.py` | Porteføljereglene |
 | `universe.py`, `sec.py`, `prices.py` | Selskaper, regnskap og kurser |
 | `ai.py`, `news.py`, `xapi.py` | AI, nyheter og X |
+| `replay.py` | Kjører boten på gamle kurser, uten AI |
 | `report.py`, `common.py` | Meldinger, lagring og kostnadstak |
 
 Resultatene lagres i `data_hunter/`. Tekster fra X lagres aldri, bare antall, id-er og AI-ens egne notater.
@@ -39,6 +40,7 @@ Resultatene lagres i `data_hunter/`. Tekster fra X lagres aldri, bare antall, id
 
 ```
 python -m hunter.bot start          # prøvekjøring
+python -m hunter.bot resume         # opphever stoppen etter 50 % fall
 python -m hunter.bot start --real   # arkiverer prøven og starter målingen
 python -m hunter.bot daily
 python -m hunter.bot news

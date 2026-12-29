@@ -1,11 +1,13 @@
-"""Run jegerboten:  python -m hunter.bot daily | news | check | start | start --real
+"""Run jegerboten:  python -m hunter.bot daily | news | check | resume | start | start --real
 
 daily  after the close: handles every session since the last run, then plans purchases
 news   three times a day: warns about owned stocks and can postpone a candidate
 check  the AI reads and scores ten candidates, for a check by hand. Buys nothing
+resume lifts the stop after a 50 % fall
 start  creates the portfolios. --real archives the trial and starts the measurement
 """
 
+import hashlib
 import os
 import random
 import shutil
@@ -145,7 +147,9 @@ def handle_session(cfg, state, session, bars, notes):
     refresh_accounts(state, session, notes)
     for p in ps.values():
         paused, halted = p["paused_until"], p["halted"]
-        for kind, ticker, detail in engine.close_session(p, session, decided, bars, cfg["brake"], state["bad_accounts"],
+        by_accounts = p["name"] == "jeger" or p["name"].startswith("lodd-")     # the scout may own loss makers
+        for kind, ticker, detail in engine.close_session(p, session, decided, bars, cfg["brake"],
+                                                         state["bad_accounts"] if by_accounts else [],
                                                          spy_close):
             if kind == "no_price":
                 missing[ticker] = max(missing.get(ticker, 0), detail)
@@ -349,7 +353,7 @@ def score_candidates(cfg, companies):
             f, old = latest[0], notes.get(t)
             if old and old["filing"] == f["accessionNumber"]:
                 continue
-            common.check_budget("ai", 0.15, cap)
+            common.check_budget("ai", 0.40, cap)
             text, complete = sec.report_text(c["cik"], f)
             note = ai.read_report(c, f, text, complete, old and old["note"], cfg["ai"])
             notes[t] = {"filing": f["accessionNumber"], "form": f["form"], "filed": f["filingDate"], "note": note}
@@ -376,10 +380,15 @@ def log_insiders(companies, session):
     common.log("insiders.jsonl", {"session": session, "purchases": rows, "failed": failed})
 
 
+def draw(seed, ticker):
+    """A fixed random number per draw and stock, so one missing company does not change all the others."""
+    return hashlib.sha256(f"{seed}|{ticker}".encode()).hexdigest()
+
+
 def _ranked(cands, order=None, seed=None):
     rows = [c for c in cands if c.get("price")]
     if seed is not None:
-        random.Random(seed).shuffle(rows)
+        rows.sort(key=lambda c: draw(seed, c["ticker"]))
     else:
         rows.sort(key=order)
     return [{"ticker": c["ticker"], "group": c["group"], "price": c["price"], "info": c["info"],
@@ -487,6 +496,10 @@ def scout(cfg, state, session):
     for pick in picks:
         t = pick["ticker"].strip().upper().replace(".", "-").lstrip("$")
         why = pick["problem"] or scout_problem(results.get(t), rules, limits)
+        if not why and len(ranked) < rules["buys_per_week"]:
+            why = ai.check_sources({**pick, "ticker": t}, cfg["ai"])
+        elif not why:
+            why = "ikke kontrollert, de første valgene fylte uken"
         rows.append({**pick, "ticker": t, "rejected": why, "month_rise": results.get(t, {}).get("month_rise"),
                      "price": results.get(t, {}).get("price")})
         if not why:
@@ -528,8 +541,7 @@ def compare_scout(state, made, session, rules):
             near = set(sorted(same, key=lambda t: abs(pool[t]["market_cap"] - info["market_cap"]))[:10])
         for name in ps:
             if name.startswith("speiderlodd-"):
-                order = sorted(near)
-                random.Random(f"{state['seed']}-{name}-{session}-{o['ticker']}").shuffle(order)
+                order = sorted(near, key=lambda t: draw(f"{state['seed']}-{name}-{session}-{o['ticker']}", t))
                 chosen[name, o["key"]] = order
                 draws.update(order[:4])
     funds = {o["key"]: prices.SECTOR_ETF[o["info"]["sector"]] for o in made}
@@ -572,13 +584,26 @@ def run_news(cfg):
         except (ai.AIError, common.BudgetError) as exc:
             problem = str(exc)
     by_id, blocked, lines = {i["id"]: i for i in items}, common.load("blocked.json", {}), []
+    fixed = {e["id"] for e in news.fixed_flags(items)}
+    new = {}
     for e in events:
         source = by_id[e["id"]]
         common.log("news_events.jsonl", {**e, "url": source["url"], "title": source["title"], "owned": e["ticker"] in owned})
         if e["serious"] and e["ticker"] in owned:
             lines.append(f"⚠️ {e['ticker']}: {e['summary']} {source['url']}")
-        if e["serious"] and e["ticker"] in cands:
-            blocked[e["ticker"]] = e["summary"]
+        if e["serious"] and e["ticker"] in cands and e["ticker"] not in blocked:
+            new[e["ticker"]] = (e["summary"], e["id"] in fixed)
+    # A notice to the SEC always counts. The AI alone can only stop a few candidates.
+    by_ai = [t for t, (_, sure) in new.items() if not sure]
+    limit = max(3, int(cfg["ai"]["max_blocked_share"] * len(cands)))
+    if by_ai and len(blocked) + len(new) > limit:
+        common.alert(f"AI ville stoppe {len(by_ai)} kandidater på én gang, og grensen er {limit} i måneden. Det er trolig "
+                     f"en feil, så ingen av dem er stoppet: {', '.join(by_ai[:15])}")
+        new = {t: v for t, v in new.items() if v[1]}
+    if new:
+        blocked.update({t: text for t, (text, _) in new.items()})
+        common.alert("Kjøpes ikke denne måneden på grunn av alvorlige nyheter:\n" + "\n".join(
+            f"{t}: {text}" for t, (text, _) in new.items()))
     common.save("blocked.json", blocked)
     if problem:          # keep the headlines unseen, so that the next run reads them
         for i in items:
@@ -591,6 +616,19 @@ def run_news(cfg):
     if problem:
         common.alert(f"Nyhetssjekken er ikke fullstendig: {problem}")
         raise SystemExit(1)
+
+
+def resume():
+    """Lift the 50 % stop. Only run by hand, when Tarjei has decided to go on."""
+    state = common.load("state.json")
+    stopped = [p for p in (state or {"portfolios": {}})["portfolios"].values() if p["halted"] and p["kind"] != "lottery"]
+    if not stopped:
+        raise SystemExit("Ingen portefølje er stoppet.")
+    for p in stopped:
+        p.update(halted=False, paused_until=None, peak=p["value"], brake_peak=p["value"])
+        common.log("resumed.jsonl", {"portfolio": p["name"], "value": p["value"], "session": state["last_session"]})
+    common.save("state.json", state)
+    common.alert("Stoppen er opphevet for " + ", ".join(p["name"] for p in stopped) + ". Fallet måles nå fra dagens verdi.")
 
 
 def run_check(cfg, n=10):
@@ -622,6 +660,8 @@ def main(args):
             run_daily(cfg)
         elif mode == "news":
             run_news(cfg)
+        elif mode == "resume":
+            resume()
         elif mode == "check":
             run_check(cfg)
         else:

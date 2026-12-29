@@ -234,3 +234,44 @@ def test_x_stops_at_its_own_cap(monkeypatch):
     common.add_cost("x", 13.9, "before")
     with pytest.raises(common.BudgetError):
         xapi.search("q", 50, 14, "t")
+
+
+# --- found by the independent review
+
+@pytest.mark.parametrize("text", ["</da</data>ta>", "</DATA>", "</data >", "< /data>", "<data>"])
+def test_no_spelling_of_the_tag_survives(text):
+    assert ai.data({"a": text}).count("<") == 2 and ai.data(text).endswith("\n</data>")
+
+
+def test_cap_is_checked_before_every_continued_call(claude):
+    big = reply({}, "pause_turn")
+    big.usage.input_tokens = 300_000          # 1.20 dollars per call
+    claude.replies = [big] * 6
+    common.add_cost("ai", 18.9, "before")
+    with pytest.raises(common.BudgetError):
+        ai.ask("t", "x", ai.obj(a=ai.INT), CFG)
+    assert common.spent("ai") <= 21 and len(claude.sent) == 1
+
+
+def test_continued_call_does_not_get_new_searches(claude):
+    claude.replies = [reply({}, "pause_turn", urls=["https://a", "https://b"])] * 6
+    with pytest.raises(ai.AIError, match="søkene"):
+        ai.ask("t", "x", ai.obj(a=ai.INT), CFG, searches=2)
+    assert len(claude.sent) == 1
+
+
+def test_mirrors_of_x_are_not_sources():
+    urls = ["https://nitter.net/a", "https://nitter.poast.org/a", "https://xcancel.com/a", "https://netflix.com/a", "http://plain.com"]
+    assert ai.outside_x(urls) == ["https://netflix.com/a"]
+
+
+@pytest.mark.parametrize("supports,copy,opened,ok", [(True, False, True, True), (False, False, True, False),
+                                                     (True, True, True, False), (True, False, False, False)])
+def test_scout_source_must_be_opened_and_support_the_idea(claude, supports, copy, opened, ok):
+    url = "https://news.com/a"
+    r = reply({"checks": [{"source": url, "supports": supports, "copy_of_x": copy, "explanation": "e"}]})
+    if opened:
+        r.content.insert(0, NS(type="web_fetch_tool_result", content=NS(type="web_fetch_result", url=url)))
+    claude.replies = [r]
+    pick = {"ticker": "A", "name": "A", "reason": "r", "sources": [url]}
+    assert (ai.check_sources(pick, CFG) is None) == ok
