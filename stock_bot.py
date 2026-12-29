@@ -471,7 +471,8 @@ def run_signal():
     # Build signal payload
     strategies_payload = {}
     for strat_name, config in STRATEGIES.items():
-        candidates = make_strategy_candidates(score_df, strat_name, config)
+        candidates = make_strategy_candidates(
+            score_df, strat_name, config, held=load_strategy_state(strat_name)["positions"])
         strategies_payload[strat_name] = {
             "description": config["description"],
             "score_column": config["score_column"],

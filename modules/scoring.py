@@ -471,12 +471,17 @@ def build_score_table(analyzed_stocks, fundamentals, sentiment_scores, earnings_
     return df
 
 
-def make_strategy_candidates(score_df, strategy_name, config):
+def make_strategy_candidates(score_df, strategy_name, config, held=()):
+    """Top candidates, plus every held stock with its real rank even when it is far down.
+
+    Execute can then tell "ranked low" (may be sold) from "no data" (must be held).
+    """
     col = config["score_column"]
     df = score_df.copy().sort_values(col, ascending=False)
     df["strategy_score"] = df[col]
     df["rank"] = range(1, len(df) + 1)
     df["score_percentile"] = df[col].rank(pct=True)
 
-    candidates = df.head(TOP_CANDIDATES_TO_SAVE).reset_index().to_dict(orient="records")
+    keep = (df["rank"] <= TOP_CANDIDATES_TO_SAVE) | df.index.isin(list(held))
+    candidates = df[keep].reset_index().to_dict(orient="records")
     return candidates

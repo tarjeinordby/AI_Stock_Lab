@@ -161,8 +161,10 @@ def filter_correlated_sells(positions, candidates_by_ticker, corr_pairs, thresho
         if a in flagged or b in flagged:
             continue
 
-        score_a = (candidates_by_ticker.get(a) or {}).get("strategy_score") or 0
-        score_b = (candidates_by_ticker.get(b) or {}).get("strategy_score") or 0
+        score_a = (candidates_by_ticker.get(a) or {}).get("strategy_score")
+        score_b = (candidates_by_ticker.get(b) or {}).get("strategy_score")
+        if score_a is None or score_b is None:
+            continue  # cannot tell which is weaker without data for both
 
         sell, keep = (b, a) if score_a >= score_b else (a, b)
 
