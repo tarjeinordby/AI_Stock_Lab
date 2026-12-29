@@ -86,18 +86,3 @@ def test_run_execute_reconciles_after_saving_trades():
     import stock_bot as sb
     src = inspect.getsource(sb.run_execute)
     assert src.index("save_csv(trades_df, TRADES_FILE)") < src.index("run_post_execute_reconciliation()")
-
-
-def test_split_is_recorded_and_not_applied_twice(monkeypatch):
-    import stock_bot as sb
-    strat = next(iter(sb.STRATEGIES))
-    store = {s: {"positions": {}} for s in sb.STRATEGIES}
-    store[strat] = {"positions": {"NVDA": {"shares": 3.0, "avg_price": 900.0}}}
-    monkeypatch.setattr(sb, "load_strategy_state", lambda s: copy.deepcopy(store[s]))
-    monkeypatch.setattr(sb, "save_strategy_state", lambda s, st: store.__setitem__(s, copy.deepcopy(st)))
-    splits = [{"ticker": "NVDA", "ratio": 10}]
-    _, df = sb.apply_split_adjustments(splits, pd.DataFrame(), "2026-10-15")
-    _, df = sb.apply_split_adjustments(splits, df, "2026-10-15")
-    assert store[strat]["positions"]["NVDA"]["shares"] == 30.0
-    rows = df[df["action"] == "SPLIT"]
-    assert len(rows) == 1 and rows.iloc[0]["shares"] == 27.0 and rows.iloc[0]["net_cash_effect"] == 0.0

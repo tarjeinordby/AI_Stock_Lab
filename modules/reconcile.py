@@ -2,7 +2,8 @@
 
 Replays every trade since the portfolio was created (state["created_at"]) from
 START_CAPITAL and compares the resulting cash and share counts with the state file.
-SPLIT rows change share counts without touching cash.
+SPLIT rows change share counts without touching cash, DIVIDEND rows add cash without
+touching shares, and MERGER rows pay out and close the position.
 """
 
 import pandas as pd
@@ -38,8 +39,10 @@ def reconcile_strategy(trades_df, state, strategy):
             shares[ticker] = shares.get(ticker, 0.0) + float(r["shares"])
             continue
         cash += _cash_effect(r)
+        if action == "DIVIDEND":
+            continue
         last_price[ticker] = float(r["price"])
-        if action == "SELL":
+        if action in ("SELL", "MERGER"):
             shares[ticker] = 0.0
         else:
             shares[ticker] = shares.get(ticker, 0.0) + float(r["shares"])

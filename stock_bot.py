@@ -57,6 +57,14 @@ from modules.risk import (
     should_sell_position,
     spy_is_recovering,
 )
+from modules.corporate_actions import (
+    CorporateActionDataError,
+    apply_to_strategy,
+    fetch_corporate_actions,
+    find_positions_without_price,
+    hold_unexplained_moves,
+    load_mergers,
+)
 from modules.correlation import (
     check_correlation_against_held,
     check_sub_sector_concentration,
@@ -190,7 +198,12 @@ def benchmark_return(benchmark_state, symbol):
     last = b.get("last_price")
     if not start or not last:
         return None
-    return (last / start) - 1
+    # Count dividends and splits since the start, exactly as for the strategies
+    events = [e for e in b.get("events", []) if e["date"] > str(b.get("start_date"))]
+    for e in events:
+        if e["split"]:
+            start /= e["split"]
+    return ((last + sum(e["dividend"] for e in events)) / start) - 1
 
 
 # ============================================================
@@ -263,62 +276,58 @@ def run_post_execute_reconciliation(send_fn=None):
 
 
 # ============================================================
-# SPLIT ADJUSTMENTS
+# SPLITS, DIVIDENDS AND TAKEOVERS
 # ============================================================
 
-def apply_split_adjustments(split_detected, trades_df, session_date):
-    """
-    For confirmed splits, adjust shares and avg_price in all strategy states and record
-    each adjustment as a SPLIT row in trades_df (share change, no cash effect), so that
-    trades.csv stays a complete record of every share-count change.
+def apply_corporate_actions(trades_df, session_date):
+    """Bring every portfolio and the benchmarks up to date before any price is compared."""
+    states = {name: load_strategy_state(name) for name in STRATEGIES}
+    benchmarks = load_benchmark_state()
+    starts = {s: benchmarks.get(s, {}).get("start_date") or session_date for s in ("SPY", "QQQ")}
+    for state in states.values():
+        for ticker, pos in state["positions"].items():
+            bought = str(pos.get("buy_date") or session_date)
+            starts[ticker] = min(bought, starts.get(ticker, bought))
+    events, _ = fetch_corporate_actions(starts, session_date)
+    if "SPY" not in events:
+        raise CorporateActionDataError("Kan ikke hente splitter og utbytter: SPY mangler")
 
-    Idempotent per (strategy, ticker, session): a split already recorded for this session
-    is not applied again if execute runs twice.
-    Returns (adjustments, trades_df).
-    """
-    import hashlib  # noqa: PLC0415
-
-    existing = set()
-    if not trades_df.empty and "trade_id" in trades_df.columns:
-        existing = set(trades_df["trade_id"].dropna().astype(str))
-    adjustments, rows = [], []
-    for split in split_detected:
-        ratio = split.get("ratio")
-        if not ratio:
+    # A strategy with an unfinished order from a crash is compared by hash with its saved
+    # state. Leave it alone until that is settled; the events are applied on the next run.
+    settling = {o.get("strategy") for o in load_orders().values() if o.get("status") == SETTLING}
+    mergers = load_mergers()
+    for name, state in states.items():
+        if name in settling:
+            print(f"  [{name}] uavklart ordre: splitter og utbytter venter til neste kjøring")
             continue
-        ticker = split["ticker"]
-        for strat_name in STRATEGIES:
-            split_id = "split-" + hashlib.sha256(
-                f"{strat_name}|{ticker}|{session_date}".encode()).hexdigest()[:12]
-            if split_id in existing:
-                print(f"  Split {ticker} [{strat_name}] allerede registrert for {session_date} — hopper over")
-                continue
-            state = load_strategy_state(strat_name)
-            pos = state["positions"].get(ticker)
-            if not pos:
-                continue
-            old_shares = pos.get("shares", 0)
-            old_avg = pos.get("avg_price", 0)
-            pos["shares"] = round(old_shares * ratio, 6)
-            pos["avg_price"] = round(old_avg / ratio, 6)
-            if pos.get("pyramid_min_price"):
-                pos["pyramid_min_price"] = round(pos["pyramid_min_price"] / ratio, 6)
-            save_strategy_state(strat_name, state)
-            adjustments.append({
-                "ticker": ticker, "strategy": strat_name, "ratio": ratio,
-                "old_shares": old_shares, "new_shares": pos["shares"],
-            })
-            rows.append({
-                "date": session_date, "timestamp_utc": now_utc().isoformat(),
-                "strategy": strat_name, "action": "SPLIT", "ticker": ticker,
-                "shares": round(pos["shares"] - old_shares, 6), "price": 0.0, "value": 0.0,
-                "cost": 0.0, "reason": f"Split {ratio}:1", "execution_session": session_date,
-                "net_cash_effect": 0.0, "order_id": split_id, "trade_id": split_id,
-            })
-            print(f"  Split {ticker} {ratio}:1 [{strat_name}]: {old_shares:.2f} → {pos['shares']:.2f} aksjer")
-    if rows:
-        trades_df = pd.concat([trades_df, pd.DataFrame(rows)], ignore_index=True)
-    return adjustments, trades_df
+        before = json.dumps(state, sort_keys=True, default=str)
+        state, trades_df = apply_to_strategy(state, trades_df, name, events, mergers, session_date)
+        if json.dumps(state, sort_keys=True, default=str) != before:
+            save_strategy_state(name, state)
+
+    for symbol in ("SPY", "QQQ"):
+        if benchmarks.get(symbol) and symbol in events:
+            benchmarks[symbol]["events"] = events[symbol]
+    save_benchmark_state(benchmarks)
+    return trades_df
+
+
+def pause_unexplained_moves(execution_prices, valuation_prices, session_date):
+    """Hold split-like moves for a day, and report held stocks that no longer have a price."""
+    states = {name: load_strategy_state(name) for name in STRATEGIES}
+    before = {n: json.dumps(s, sort_keys=True, default=str) for n, s in states.items()}
+    no_price = find_positions_without_price(states, execution_prices) if execution_prices else []
+    paused = hold_unexplained_moves(states, execution_prices, valuation_prices, session_date)
+    for name, state in states.items():
+        if json.dumps(state, sort_keys=True, default=str) != before[name]:
+            save_strategy_state(name, state)
+    if paused:
+        send_telegram(f"⚠️ Uvanlig kurshopp uten registrert splitt: {', '.join(paused)}. "
+                      "Handles ikke i dag, og vurderes på nytt neste børsdag.")
+    if no_price:
+        send_telegram(f"⚠️ Eide aksjer uten kurs {session_date}: {', '.join(no_price)}. "
+                      "De beholdes til siste kjente kurs. Sjekk om selskapet er kjøpt opp eller tatt av børs.")
+    return paused
 
 
 # ============================================================
@@ -1555,16 +1564,19 @@ def run_execute():
     sentiment_scores = signal.get("sentiment_scores", {})
     quality_report = signal.get("quality_report", {})
 
-    # Apply split adjustments before running strategies
-    split_detected = quality_report.get("split_detected", [])
-    if split_detected:
-        print(f"Mulige splits oppdaget: {[s['ticker'] for s in split_detected]}")
-        _, trades_df = apply_split_adjustments(split_detected, trades_df, session_date)
+    # Splits, dividends and takeovers first: every price below is compared with the position
+    try:
+        trades_df = apply_corporate_actions(trades_df, session_date)
+    except CorporateActionDataError as exc:
+        send_telegram(f"⚠️ KJØRING AVBRUTT {session_date}: {exc}")
+        raise
 
     # --- MOO execution model: collect all tickers + yesterday's closes ---
     # fallback_prices = yesterday's close from signal (open price fallback + premarket reference)
     fallback_prices = {}
     pm_tickers = set()
+    split_today = set() if trades_df.empty else set(
+        trades_df[(trades_df["action"] == "SPLIT") & (trades_df["date"] == session_date)]["ticker"])
 
     for strat_name in STRATEGIES:
         strat_state = load_strategy_state(strat_name)
@@ -1578,7 +1590,8 @@ def run_execute():
                 if t not in fallback_prices and c.get("price"):
                     fallback_prices[t] = c["price"]
         for t, pos in held.items():
-            if t not in fallback_prices:
+            # Yesterday's signal price is from before today's split; the position is adjusted
+            if t not in fallback_prices or t in split_today:
                 fallback_prices[t] = pos.get("last_price") or pos.get("avg_price")
 
     all_tickers = pm_tickers | {"SPY", "QQQ"}
@@ -1590,6 +1603,7 @@ def run_execute():
 
     # Valuation cache: open prices with signal-price fallback — used for MTM, drawdown, benchmarks
     valuation_price_cache = prefetch_open_prices(list(all_tickers), fallback_prices)
+    pause_unexplained_moves(execution_price_cache, valuation_price_cache, session_date)
 
     benchmark_state = update_benchmarks(valuation_price_cache)
     spy_ret = benchmark_return(benchmark_state, "SPY")
