@@ -127,7 +127,7 @@ def test_source_failure_stops_instead_of_missing_a_split(monkeypatch):
         raise OSError("nede")
     monkeypatch.setattr(ca.yf, "download", boom)
     with pytest.raises(ca.CorporateActionDataError):
-        ca.fetch_corporate_actions({"NVDA": "2026-12-01"}, "2026-12-15")
+        ca.fetch_corporate_actions({"NVDA": "2026-12-01"}, "2026-12-15", sleep_fn=lambda s: None)
 
 
 def test_fetch_reads_recorded_splits_and_dividends(monkeypatch):

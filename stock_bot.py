@@ -37,7 +37,7 @@ from modules.market_data import (
     download_session_data,
     get_price_cached,
     get_vix,
-    prefetch_execution_prices,
+    fetch_opening_prices,
     prefetch_open_prices,
     run_data_quality_checks,
     seconds_until_final,
@@ -64,6 +64,7 @@ from modules.corporate_actions import (
     CorporateActionDataError,
     apply_to_strategy,
     fetch_corporate_actions,
+    find_positions_without_analysis,
     find_positions_without_price,
     hold_unexplained_moves,
     load_mergers,
@@ -115,6 +116,7 @@ from modules.state import (
     today_str,
     trading_days_between,
 )
+from modules.publication import get_signal_publication
 from modules.technicals import analyze_stock
 from modules.universe import build_universe
 from modules.fundamentals import FUNDAMENTALS_CACHE_FILE
@@ -283,7 +285,12 @@ def run_post_execute_reconciliation(send_fn=None):
 # ============================================================
 
 def apply_corporate_actions(trades_df, session_date):
-    """Bring every portfolio and the benchmarks up to date before any price is compared."""
+    """Bring every portfolio and the benchmarks up to date before any price is compared.
+
+    Returns (trades_df, unchecked): the held stocks whose splits could not be checked. A failed
+    check does not cancel the day, since the stop-losses must still run. Events found later are
+    applied then, because they are matched by date.
+    """
     states = {name: load_strategy_state(name) for name in STRATEGIES}
     benchmarks = load_benchmark_state()
     starts = {s: benchmarks.get(s, {}).get("start_date") or session_date for s in ("SPY", "QQQ")}
@@ -291,9 +298,11 @@ def apply_corporate_actions(trades_df, session_date):
         for ticker, pos in state["positions"].items():
             bought = str(pos.get("buy_date") or session_date)
             starts[ticker] = min(bought, starts.get(ticker, bought))
-    events, _ = fetch_corporate_actions(starts, session_date)
-    if "SPY" not in events:
-        raise CorporateActionDataError("Kan ikke hente splitter og utbytter: SPY mangler")
+    try:
+        events, unchecked = fetch_corporate_actions(starts, session_date)
+    except CorporateActionDataError as exc:
+        print(exc)
+        events, unchecked = {}, sorted(starts)
 
     # A strategy with an unfinished order from a crash is compared by hash with its saved
     # state. Leave it alone until that is settled; the events are applied on the next run.
@@ -312,21 +321,27 @@ def apply_corporate_actions(trades_df, session_date):
         if benchmarks.get(symbol) and symbol in events:
             benchmarks[symbol]["events"] = events[symbol]
     save_benchmark_state(benchmarks)
-    return trades_df
+
+    held = {t for state in states.values() for t in state["positions"]}
+    unchecked = held & set(unchecked)
+    if unchecked:
+        send_telegram(f"⚠️ Splitter og utbytter kunne ikke kontrolleres {session_date} for: "
+                      f"{', '.join(sorted(unchecked))}. Aksjer med store kurshopp handles ikke før de er kontrollert.")
+    return trades_df, unchecked
 
 
-def pause_unexplained_moves(execution_prices, valuation_prices, session_date):
+def pause_unexplained_moves(execution_prices, valuation_prices, session_date, unchecked=()):
     """Hold split-like moves for a day, and report held stocks that no longer have a price."""
     states = {name: load_strategy_state(name) for name in STRATEGIES}
     before = {n: json.dumps(s, sort_keys=True, default=str) for n, s in states.items()}
     no_price = find_positions_without_price(states, execution_prices) if execution_prices else []
-    paused = hold_unexplained_moves(states, execution_prices, valuation_prices, session_date)
+    paused = hold_unexplained_moves(states, execution_prices, valuation_prices, session_date, unchecked)
     for name, state in states.items():
         if json.dumps(state, sort_keys=True, default=str) != before[name]:
             save_strategy_state(name, state)
     if paused:
         send_telegram(f"⚠️ Uvanlig kurshopp uten registrert splitt: {', '.join(paused)}. "
-                      "Handles ikke i dag, og vurderes på nytt neste børsdag.")
+                      "Handles ikke i dag, heller ikke på stop-loss, og vurderes på nytt neste børsdag.")
     if no_price:
         send_telegram(f"⚠️ Eide aksjer uten kurs {session_date}: {', '.join(no_price)}. "
                       "De beholdes til siste kjente kurs. Sjekk om selskapet er kjøpt opp eller tatt av børs.")
@@ -338,18 +353,26 @@ def pause_unexplained_moves(execution_prices, valuation_prices, session_date):
 # ============================================================
 
 def signal_needed():
-    """False when a published signal for the last closed session already exists."""
-    path = f"{SIGNALS_DIR}/{last_completed_session()}_signal.json"
-    return load_json(path, {}).get("publication_status") != "published"
+    """False when a published and confirmed signal for the last closed session already exists."""
+    signal = load_json(f"{SIGNALS_DIR}/{last_completed_session()}_signal.json", {})
+    if signal.get("publication_status") != "published":
+        return True
+    # Execute rejects a signal whose final push was never confirmed
+    record = get_signal_publication(signal.get("signal_run_id")) or {}
+    return not record.get("finalized_commit_sha")
+
+
+def _write_step_output(name, value):
+    if os.environ.get("GITHUB_OUTPUT"):
+        with open(os.environ["GITHUB_OUTPUT"], "a") as f:
+            f.write(f"{name}={'true' if value else 'false'}\n")
 
 
 def run_check_signal():
     """Tell signal.yml whether a scheduled (backup) run has anything to do."""
     needed = os.environ.get("GITHUB_EVENT_NAME") != "schedule" or signal_needed()
     print(f"Nytt signal nødvendig: {needed}")
-    if os.environ.get("GITHUB_OUTPUT"):
-        with open(os.environ["GITHUB_OUTPUT"], "a") as f:
-            f.write(f"needed={'true' if needed else 'false'}\n")
+    _write_step_output("needed", needed)
 
 
 def session_to_execute(now=None):
@@ -420,6 +443,9 @@ def run_signal():
     try:
         market_data, freshness = download_session_data(universe, _signal_date)
     except StalePriceDataError as exc:
+        if os.environ.get("SIGNAL_LAST_ATTEMPT") == "false":
+            print(f"{exc}. Reservekjøringen prøver igjen.")
+            return False
         send_telegram(f"⚠️ INGEN NYTT SIGNAL for {_signal_date}: {exc}. Ingen nye kjøp før kursene er på plass.")
         exc.alerted = True
         raise
@@ -712,6 +738,7 @@ def run_signal():
 
     print(f"Signal (draft) lagret: {signal_path}")
     print("Venter på finalisering etter vellykket git push (BOT_MODE=finalize_signal).")
+    return True
 
 
 # ============================================================
@@ -1545,10 +1572,11 @@ def run_execute():
         send_telegram(f"⚠️ KRITISK: NYSE-kalender utilgjengelig — execute avbrutt: {exc}")
         exc.alerted = True
         raise
+    scheduled = os.environ.get("GITHUB_EVENT_NAME") == "schedule"
+    if (scheduled or session_date != ny_date) and already_executed(load_performance(), session_date):
+        print(f"{session_date} er allerede kjørt — ingen kjøring")
+        return
     if session_date != ny_date:
-        if already_executed(load_performance(), session_date):
-            print(f"{session_date} er allerede kjørt, og {ny_date} har ikke åpnet — ingen kjøring")
-            return
         print(f"Forsinket kjøring: tar igjen {session_date}")
 
     if signal is not None:
@@ -1628,12 +1656,7 @@ def run_execute():
     quality_report = signal.get("quality_report", {})
 
     # Splits, dividends and takeovers first: every price below is compared with the position
-    try:
-        trades_df = apply_corporate_actions(trades_df, session_date)
-    except CorporateActionDataError as exc:
-        send_telegram(f"⚠️ KJØRING AVBRUTT {session_date}: {exc}")
-        exc.alerted = True
-        raise
+    trades_df, unchecked = apply_corporate_actions(trades_df, session_date)
 
     # --- MOO execution model: collect all tickers + yesterday's closes ---
     # fallback_prices = yesterday's close from signal (open price fallback + premarket reference)
@@ -1663,11 +1686,23 @@ def run_execute():
     # session_date and signal_validation set above (before price prefetch)
 
     # Execution cache: session-validated open prices — no fallback, no fill if missing
-    execution_price_cache = prefetch_execution_prices(list(pm_tickers), session_date)
+    try:
+        execution_price_cache = fetch_opening_prices(sorted(all_tickers), session_date)
+    except StalePriceDataError as exc:
+        send_telegram(f"⚠️ {exc}. Dagen er ikke regnet som kjørt, og ingen stop-loss er utført. "
+                      "Neste kjøring prøver igjen.")
+        exc.alerted = True
+        raise
 
     # Valuation cache: open prices with signal-price fallback — used for MTM, drawdown, benchmarks
     valuation_price_cache = prefetch_open_prices(list(all_tickers), fallback_prices)
-    pause_unexplained_moves(execution_price_cache, valuation_price_cache, session_date)
+    pause_unexplained_moves(execution_price_cache, valuation_price_cache, session_date, unchecked)
+    if signal_validation.is_valid:
+        no_analysis = find_positions_without_analysis(
+            {name: load_strategy_state(name) for name in STRATEGIES}, signal["strategies"])
+        if no_analysis:
+            send_telegram(f"⚠️ Eide aksjer uten analyse {session_date}: {', '.join(no_analysis)}. "
+                          "De beholdes, og bare stop-loss gjelder.")
 
     benchmark_state = update_benchmarks(valuation_price_cache)
     spy_ret = benchmark_return(benchmark_state, "SPY")
@@ -1837,7 +1872,7 @@ def main():
 
 def _run_mode(mode):
     if mode == "signal":
-        run_signal()
+        _write_step_output("made", run_signal())
     elif mode == "check_signal":
         run_check_signal()
     elif mode == "finalize_signal":
@@ -1851,6 +1886,7 @@ def _run_mode(mode):
     elif mode == "backtest":
         from modules.backtest import run_backtest
         run_backtest()
+        _write_step_output("made", True)  # signal.yml then commits the results, as before
     elif mode == "refresh_universe":
         from modules.universe import refresh_universe_file
         refresh_universe_file()

@@ -109,6 +109,7 @@ def test_backup_signal_run_is_skipped_when_the_signal_exists(tmp_path, monkeypat
     f.write_text(json.dumps({"publication_status": "draft"}))
     assert sb.signal_needed()
     f.write_text(json.dumps({"publication_status": "published"}))
+    monkeypatch.setattr(sb, "get_signal_publication", lambda r: {"finalized_commit_sha": "abc"})
     assert not sb.signal_needed()
 
 
@@ -122,7 +123,7 @@ def test_workflows_can_send_alerts_and_have_backup_runs():
     steps = wf["jobs"]["signal"]["steps"]
     i = next(i for i, s in enumerate(steps) if s.get("id") == "check")
     for s in steps[i + 1:]:
-        assert "steps.check.outputs.needed" in s.get("if", "") or "always()" in s.get("if", ""), s["name"]
+        assert "steps.check.outputs.needed" in s.get("if", "") or "steps.draft.outputs.made" in s.get("if", "") or "always()" in s.get("if", ""), s["name"]
 
 
 def test_shadow_report_is_not_marked_sent_when_nothing_was_sent():

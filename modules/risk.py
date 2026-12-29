@@ -10,7 +10,8 @@ def get_portfolio_drawdown(state, total_value):
 
 def should_sell_position(ticker, pos, candidate, config):
     # No data about a held stock is a data problem, not a bad stock: hold it. The missing
-    # price or analysis is reported separately (find_positions_without_data).
+    # price or analysis is reported separately (find_positions_without_price and
+    # find_positions_without_analysis).
     if candidate is None:
         return False, ""
 

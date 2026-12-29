@@ -11,6 +11,7 @@ applied twice, and a log row lost in a crash is written back to trades.csv on th
 """
 
 import hashlib
+import time
 from pathlib import Path
 
 import pandas as pd
@@ -21,8 +22,10 @@ from modules.state import now_utc
 
 EVENTS_FILE = Path(__file__).parent.parent / "config" / "corporate_events.yml"
 _PRICE_FIELDS = ("avg_price", "last_price", "highest_price", "pyramid_min_price")
-# An overnight move outside this range looks like a split the source has not recorded yet.
-_UNEXPLAINED_LOW, _UNEXPLAINED_HIGH = 0.60, 1.70
+# A move outside this range since the last price may be a split the source has not recorded
+# yet (3:2 gives 0.67). When splits could not be checked at all, the range is narrower.
+_UNEXPLAINED = (0.72, 1.40)
+_UNCHECKED = (0.85, 1.18)
 
 
 class CorporateActionDataError(RuntimeError):
@@ -34,7 +37,19 @@ def load_mergers(path=EVENTS_FILE):
         return (yaml.safe_load(f) or {}).get("mergers", [])
 
 
-def fetch_corporate_actions(start_dates, session_date):
+def fetch_corporate_actions(start_dates, session_date, attempts=3, wait_seconds=60, sleep_fn=time.sleep):
+    """Fetch recorded splits and dividends, retrying when the source does not answer."""
+    for attempt in range(1, attempts + 1):
+        try:
+            return _fetch_once(start_dates, session_date)
+        except CorporateActionDataError as exc:
+            print(f"Forsøk {attempt}/{attempts}: {exc}")
+            if attempt == attempts:
+                raise
+            sleep_fn(wait_seconds)
+
+
+def _fetch_once(start_dates, session_date):
     """
     Fetch recorded splits and dividends for {ticker: first date of interest}.
 
@@ -102,11 +117,12 @@ def apply_to_strategy(state, trades_df, strategy, events, mergers, session_date)
             if e["dividend"]:
                 event_id = _event_id(state, strategy, ticker, "DIVIDEND", e["date"])
                 if event_id not in done:
-                    # The source divides old dividends by every later split. Undo that, since
-                    # the position still holds the share count from the dividend date.
+                    # The source divides old dividends by every later split. Undo that for the
+                    # splits this position has not been adjusted for yet.
                     later = 1.0
                     for other in relevant:
-                        if other["split"] and other["date"] > e["date"]:
+                        split_id = _event_id(state, strategy, ticker, "SPLIT", other["date"])
+                        if other["split"] and other["date"] > e["date"] and split_id not in done:
                             later *= other["split"]
                     per_share = e["dividend"] * later
                     cash = round(pos["shares"] * per_share, 2)
@@ -149,11 +165,12 @@ def apply_to_strategy(state, trades_df, strategy, events, mergers, session_date)
     return state, trades_df
 
 
-def hold_unexplained_moves(states, execution_prices, valuation_prices, session_date):
+def hold_unexplained_moves(states, execution_prices, valuation_prices, session_date, unchecked=()):
     """
     Pause trading for one session in a held stock whose price moved like a split, with no
     split recorded. A late split record would otherwise trigger a false stop-loss. If the
-    price is still there next session it is accepted as real.
+    price is still there next session it is accepted as real. A stock whose splits could not
+    be checked (unchecked) stays paused until they can.
 
     Mutates the price caches and the positions. Returns the paused tickers.
     """
@@ -163,8 +180,13 @@ def hold_unexplained_moves(states, execution_prices, valuation_prices, session_d
             price, last = execution_prices.get(ticker), pos.get("last_price")
             if not price or not last:
                 continue
-            if _UNEXPLAINED_LOW < price / last < _UNEXPLAINED_HIGH:
+            low, high = _UNCHECKED if ticker in unchecked else _UNEXPLAINED
+            if low < price / last < high:
                 pos.pop("price_check_session", None)
+            elif ticker in unchecked:
+                pos["price_check_session"] = session_date
+                paused.add(ticker)
+                valuation_prices[ticker] = last
             elif pos.setdefault("price_check_session", session_date) == session_date:
                 paused.add(ticker)
                 valuation_prices[ticker] = last
@@ -178,3 +200,12 @@ def hold_unexplained_moves(states, execution_prices, valuation_prices, session_d
 def find_positions_without_price(states, execution_prices):
     held = {t for state in states.values() for t in state["positions"]}
     return sorted(held - set(execution_prices))
+
+
+def find_positions_without_analysis(states, strategies_payload):
+    """Held stocks the signal has no rank for. Only the price stops protect them."""
+    missing = set()
+    for name, state in states.items():
+        ranked = {c.get("ticker") for c in strategies_payload.get(name, {}).get("candidates", [])}
+        missing |= set(state["positions"]) - ranked
+    return sorted(missing)

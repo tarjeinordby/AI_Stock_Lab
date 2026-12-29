@@ -335,6 +335,21 @@ def prefetch_execution_prices(tickers, session_date, chunk_size=80):
     return cache
 
 
+def fetch_opening_prices(tickers, session_date, attempts=3, wait_seconds=300, sleep_fn=time.sleep):
+    """Opening prices for the session. Raises when none exist, so the day is not counted as run.
+
+    Include SPY and QQQ: they always trade, so an empty answer means the source is not ready.
+    """
+    for attempt in range(1, attempts + 1):
+        prices = prefetch_execution_prices(tickers, session_date)
+        if prices:
+            return prices
+        print(f"Forsøk {attempt}/{attempts}: ingen åpningskurser for {session_date}")
+        if attempt < attempts:
+            sleep_fn(wait_seconds)
+    raise StalePriceDataError(f"Ingen åpningskurser for {session_date}")
+
+
 def _get_latest_close_from_raw(raw, ticker):
     """Extract latest close price for a ticker from a yf.download result."""
     try:

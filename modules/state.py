@@ -358,6 +358,9 @@ def load_benchmark_state():
         except (OSError, json.JSONDecodeError) as exc:
             raise RuntimeError(f"Referansefilen {BENCHMARK_FILE} er skadet: {exc}. "
                                "Hent tilbake forrige versjon fra git.") from exc
+    if not load_performance().empty:
+        raise RuntimeError(f"Referansefilen {BENCHMARK_FILE} mangler, men boten har historikk. "
+                           "Hent tilbake forrige versjon fra git.")
     return load_json(BENCHMARK_FILE, {
         "created_at": now_utc().isoformat(),
         "SPY": {},
