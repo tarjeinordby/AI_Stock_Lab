@@ -1471,15 +1471,17 @@ class TestNYSECalendarValidation:
             assert "test error" in str(exc)
 
     def test_run_execute_source_uses_is_trading_session(self):
-        """run_execute() source must call is_trading_session for fail-closed validation."""
+        """run_execute() must get its session from the calendar-validated session_to_execute."""
         with open("stock_bot.py") as f:
             src = f.read()
         start = src.find("def run_execute()")
         assert start != -1
         snippet = src[start:start + 2000]
-        assert "is_trading_session" in snippet, (
-            "run_execute must call is_trading_session to validate session_date"
+        assert "session_to_execute()" in snippet, (
+            "run_execute must take session_date from the NYSE calendar"
         )
+        helper = src[src.find("def session_to_execute("):][:900]
+        assert "is_trading_session(" in helper and "last_completed_session(" in helper
         assert "CalendarUnavailableError" in snippet, (
             "run_execute must handle CalendarUnavailableError fail-closed"
         )
@@ -1830,7 +1832,7 @@ class TestPoint1ProtectiveSellsWithoutSignal:
         start = src.find("def run_execute()")
         snippet = src[start:start + 5000]
         signal_load_pos = snippet.find("load_latest_signal()")
-        calendar_pos = snippet.find("is_trading_session(")
+        calendar_pos = snippet.find("session_to_execute(")
         assert signal_load_pos != -1
         assert calendar_pos != -1
         # Calendar check must come after signal load attempt (not abort before it)

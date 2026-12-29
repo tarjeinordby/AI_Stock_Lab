@@ -1,4 +1,5 @@
 import os
+import time
 
 import requests
 
@@ -63,24 +64,34 @@ def split_message(text, max_length=3800):
     return chunks
 
 
+def _send_chunk(url, chunk, attempts=3):
+    for attempt in range(1, attempts + 1):
+        try:
+            resp = requests.post(url, json={"chat_id": CHAT_ID, "text": chunk}, timeout=30)
+            if resp.status_code == 200:
+                return True
+            print(f"Telegram-feil (forsøk {attempt}/{attempts}): {resp.text}")
+        except requests.RequestException as e:
+            # Never print the exception text: it contains the URL with the bot token
+            print(f"Telegram-feil (forsøk {attempt}/{attempts}): {type(e).__name__}")
+        if attempt < attempts:
+            time.sleep(5 * attempt)
+    return False
+
+
 def send_telegram(message):
+    """Return True when delivered, False when delivery failed, None when not configured."""
     if not BOT_TOKEN or not CHAT_ID:
         print("Telegram secrets mangler — skriver melding til stdout:\n")
         print("─" * 60)
         print(message)
         print("─" * 60)
-        return
+        return None
 
     url = f"https://api.telegram.org/bot{BOT_TOKEN}/sendMessage"
-    for chunk in split_message(message):
-        try:
-            resp = requests.post(url, json={"chat_id": CHAT_ID, "text": chunk}, timeout=30)
-            if resp.status_code == 200:
-                print("Melding sendt til Telegram ✅")
-            else:
-                print(f"Telegram-feil: {resp.text}")
-        except Exception as e:
-            print(f"Telegram exception: {e}")
+    delivered = all([_send_chunk(url, chunk) for chunk in split_message(message)])
+    print("Melding sendt til Telegram ✅" if delivered else "Melding IKKE levert til Telegram ❌")
+    return delivered
 
 
 # ============================================================
@@ -117,7 +128,7 @@ def _build_data_quality_section(quality_report):
     lines = [f"\n⚠️ DATAKVALITET: {total} aksjer flagget i dag"]
     for f in price_flags:
         sign = "+" if f["pct_change"] > 0 else ""
-        lines.append(f"  {f['ticker']}: {sign}{f['pct_change']:.0%} (mistenkelig)")
+        lines.append(f"  {f['ticker']}: {sign}{f['pct_change']:.0%} (stor bevegelse, kursen er beholdt)")
     for v in volume_excluded:
         lines.append(f"  {v['ticker']}: 0 volum {v['zero_days']} dager")
     for s in split_detected:

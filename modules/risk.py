@@ -9,8 +9,11 @@ def get_portfolio_drawdown(state, total_value):
 
 
 def should_sell_position(ticker, pos, candidate, config):
+    # No data about a held stock is a data problem, not a bad stock: hold it. The missing
+    # price or analysis is reported separately (find_positions_without_price and
+    # find_positions_without_analysis).
     if candidate is None:
-        return True, "Falt ut av universet"
+        return False, ""
 
     price = candidate.get("live_price", candidate.get("price", pos.get("last_price", pos.get("avg_price"))))
     avg_price = safe_float(pos.get("avg_price"), 0)
@@ -31,7 +34,11 @@ def should_sell_position(ticker, pos, candidate, config):
     if not candidate.get("above_sma200", True):
         return True, "Under 200-dagers snitt"
 
-    rank = int(candidate.get("rank", 999))
+    # The remaining rules need a real rank and score. Without them only the price stops apply.
+    if candidate.get("rank") is None or safe_float(candidate.get("strategy_score")) is None:
+        return False, ""
+
+    rank = int(candidate["rank"])
     score = safe_float(candidate.get("strategy_score"), 0)
     if rank > config["sell_rank_threshold"] and score < 45:
         return True, f"Svekket ranking (#{rank}, score {safe_round(score, 1)})"

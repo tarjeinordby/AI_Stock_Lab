@@ -1,0 +1,12 @@
+# Takeovers and delistings of held stocks, entered by hand with a source.
+# The paper portfolio is paid the full deal value in cash on the first run after the
+# effective date. Shares received in the buyer are valued at stock_price, the buyer's
+# closing price on the effective date, and are not kept as a new position.
+mergers:
+  - ticker: ROKU
+    effective_date: "2026-11-06"
+    cash_per_share: 95.30
+    stock_ticker: FOXA
+    stock_ratio: 0.9799
+    stock_price: 66.64
+    source: https://www.thewrap.com/industry-news/deals-ma/fox-completes-22-billion-roku-acquisition/

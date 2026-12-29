@@ -3,6 +3,9 @@ name: Signal — Bygg signalfil
 on:
   schedule:
     - cron: "0 21 * * 1-5"   # 21:00 UTC = 23:00 Oslo (CEST), etter US-børslutt
+    # Reserve: gjør bare noe hvis kveldens signal mangler (forsinket jobb eller manglende kurser)
+    - cron: "0 6 * * 2-6"
+    - cron: "0 11 * * 2-6"
   workflow_dispatch:
     inputs:
       mode:
@@ -28,12 +31,16 @@ jobs:
 
     env:
       BOT_MODE: ${{ inputs.mode || 'signal' }}
+      TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+      TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
       ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
 
     steps:
       - name: Check out repository
         uses: actions/checkout@v4
         with:
+          # Nyeste versjon, ikke den som gjaldt da jobben ble satt i kø
+          ref: ${{ github.ref_name }}
           token: ${{ secrets.GITHUB_TOKEN }}
           fetch-depth: 0
 
@@ -45,12 +52,24 @@ jobs:
       - name: Install dependencies
         run: pip install -r requirements.txt
 
+      - name: Sjekk om signalet allerede finnes
+        id: check
+        env:
+          BOT_MODE: check_signal
+        run: python stock_bot.py
+
       # Phase 1: Run signal analysis → saves draft (publication_status="draft")
       - name: Run signal (draft)
+        if: steps.check.outputs.needed == 'true'
+        id: draft
+        env:
+          # Bare den siste reservekjøringen (eller en manuell) varsler og feiler ved manglende kurser
+          SIGNAL_LAST_ATTEMPT: ${{ github.event.schedule != '0 21 * * 1-5' && github.event.schedule != '0 6 * * 2-6' }}
         run: python stock_bot.py
 
       # Phase 2: Commit and push the draft signal + ledger records
       - name: Commit og push utkast-signal
+        if: steps.draft.outputs.made == 'true'
         id: draft_push
         run: |
           git config --global user.name "github-actions"
@@ -82,6 +101,7 @@ jobs:
       # Phase 3: Finalize signal — sets published fields + writes publication record
       # Only runs after successful push; SIGNAL_COMMIT_SHA is the SHA of the draft commit.
       - name: Finaliser signal-publikasjon
+        if: steps.draft.outputs.made == 'true'
         env:
           BOT_MODE: finalize_signal
           SIGNAL_COMMIT_SHA: ${{ steps.draft_push.outputs.sha }}
@@ -126,6 +146,7 @@ jobs:
       # Phase 4: Commit and push the finalized signal + publication record
       # Not run if Phase 3 (finalize_signal) failed — avoids pushing incomplete state
       - name: Commit og push finalisert signal
+        if: steps.draft.outputs.made == 'true'
         id: final_push
         run: |
           git add data_v4/ || true
@@ -154,6 +175,7 @@ jobs:
       # Phase 5: Persistence-ack — record the finalized commit SHA
       # This proves the finalized signal file is in git and the SHA is traceable.
       - name: Skriv persistence-ack (finalized_commit_sha)
+        if: steps.draft.outputs.made == 'true'
         env:
           BOT_MODE: ack_publication
           FINAL_COMMIT_SHA: ${{ steps.final_push.outputs.sha }}
@@ -161,6 +183,7 @@ jobs:
 
       # Phase 6: Commit and push the ack record (signal_publications.jsonl)
       - name: Commit og push persistence-ack
+        if: steps.draft.outputs.made == 'true'
         run: |
           git add data_v4/ledger/signal_publications.jsonl || true
 

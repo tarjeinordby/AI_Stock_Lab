@@ -1,3 +1,5 @@
+import time
+
 import pandas as pd
 import yfinance as yf
 
@@ -5,37 +7,35 @@ MIN_PRICE = 10
 MIN_AVG_DOLLAR_VOLUME = 25_000_000
 
 SUSPICIOUS_DAILY_MOVE = 0.15    # flag if >15% single-day change
-SPLIT_DAILY_DROP = 0.40         # >40% drop = possible split
 MAX_ZERO_VOLUME_DAYS = 3        # exclude if 0 volume for 3+ consecutive days
-_SPLIT_RATIOS = [2, 3, 4, 5, 10]
 
 
-def _detect_split_ratio(pct_drop):
-    """Guess split ratio from price drop. pct_drop is negative (e.g. -0.50 for 2:1)."""
-    for ratio in _SPLIT_RATIOS:
-        expected = 1 - (1.0 / ratio)   # 2:1 → 0.50, 3:1 → 0.667, etc.
-        if abs(abs(pct_drop) - expected) < 0.06:
-            return ratio
-    return None
+FINAL_PRICE_DELAY_MINUTES = 20  # Yahoo quotes lag; the bar is not final right at the close
+MIN_FRESH_SHARE = 0.80          # below this share of tickers with the session's bar: stop
+
+
+class StalePriceDataError(RuntimeError):
+    """Raised when the price source does not have the session the signal is about."""
 
 
 def run_data_quality_checks(market_data):
     """
-    Scan market_data for suspicious prices, zero-volume streaks, and possible splits.
+    Scan market_data for large price moves and zero-volume streaks.
 
-    Fixes applied in-place:
-      - Suspicious price (>15%, not split): last Close replaced with previous day's Close
+      - Large move (>15%): flagged only. The Close is never changed, because a real jump
+        or fall is exactly what the analysis and the stop-loss need to see.
       - Zero-volume streak (>=3 days): ticker removed from market_data
 
     Returns (market_data, quality_report) where quality_report = {
         "price_flags":      [{ticker, pct_change, last_price, prev_price}],
         "volume_excluded":  [{ticker, zero_days}],
-        "split_detected":   [{ticker, pct_drop, ratio, last_price, prev_price}],
+        "split_detected":   [] (kept for schema compatibility; splits come from the
+                            recorded split dates in modules/corporate_actions.py, never
+                            from a guess based on the size of a fall)
     }
     """
     price_flags = []
     volume_excluded = []
-    split_detected = []
     to_remove = set()
 
     for ticker, df in list(market_data.items()):
@@ -66,23 +66,7 @@ def run_data_quality_checks(market_data):
 
         pct_change = (last_price / prev_price) - 1
 
-        # Split: >40% single-day drop
-        if pct_change <= -SPLIT_DAILY_DROP:
-            ratio = _detect_split_ratio(pct_change)
-            split_detected.append({
-                "ticker": ticker,
-                "pct_drop": round(pct_change, 4),
-                "ratio": ratio,
-                "last_price": last_price,
-                "prev_price": prev_price,
-            })
-            continue
-
-        # Suspicious move: >15% in one day — replace last Close with prev to protect technicals
         if abs(pct_change) > SUSPICIOUS_DAILY_MOVE:
-            fixed_df = df.copy()
-            fixed_df.iloc[-1, fixed_df.columns.get_loc("Close")] = prev_price
-            market_data[ticker] = fixed_df
             price_flags.append({
                 "ticker": ticker,
                 "pct_change": round(pct_change, 4),
@@ -96,20 +80,17 @@ def run_data_quality_checks(market_data):
     quality_report = {
         "price_flags": price_flags,
         "volume_excluded": volume_excluded,
-        "split_detected": split_detected,
+        "split_detected": [],
     }
 
-    total = len(price_flags) + len(volume_excluded) + len(split_detected)
+    total = len(price_flags) + len(volume_excluded)
     if total:
         print(f"⚠️ Datakvalitet: {total} problem(er) oppdaget")
         for f in price_flags:
             sign = "+" if f["pct_change"] > 0 else ""
-            print(f"  ⚠️ {f['ticker']} {sign}{f['pct_change']:.0%} — mulig feil, bruker forrige kurs")
+            print(f"  ⚠️ {f['ticker']} {sign}{f['pct_change']:.0%} — stor bevegelse, flagget (kursen er beholdt)")
         for v in volume_excluded:
             print(f"  ⚠️ {v['ticker']} — 0 volum {v['zero_days']} dager, ekskludert")
-        for s in split_detected:
-            ratio_str = f" ({s['ratio']}:1 split?)" if s["ratio"] else ""
-            print(f"  ⚠️ {s['ticker']} {s['pct_drop']:.0%}{ratio_str} — mulig split")
 
     return market_data, quality_report
 
@@ -161,6 +142,56 @@ def download_daily_data(tickers, chunk_size=80):
             print(f"Nedlastingsfeil chunk {chunk_num}: {e}")
     print(f"Prisdata hentet for {len(all_data)}/{len(tickers)} tickere")
     return all_data
+
+
+def seconds_until_final(close_utc, now_utc=None):
+    """Seconds left until the closing prices for a session can be treated as final."""
+    now = now_utc if now_utc is not None else pd.Timestamp.now(tz="UTC")
+    ready = close_utc + pd.Timedelta(minutes=FINAL_PRICE_DELAY_MINUTES)
+    return max(0, int((ready - now).total_seconds()))
+
+
+def align_to_session(market_data, session_date, expected_count=None):
+    """
+    Keep only data that ends exactly on session_date.
+
+    Bars after the session (a trading day still in progress) are cut away. Tickers whose
+    last bar is older are left out and listed, never analysed with old prices. Raises
+    StalePriceDataError when SPY/QQQ or more than 20% of the tickers lack the session.
+    """
+    session = pd.Timestamp(session_date)
+    kept, stale = {}, []
+    for ticker, df in market_data.items():
+        dates = pd.DatetimeIndex(df.index).tz_localize(None).normalize()
+        df = df[dates <= session]
+        if df.empty or dates[dates <= session][-1] != session:
+            stale.append(ticker)
+        else:
+            kept[ticker] = df
+
+    missing_benchmarks = [t for t in ("SPY", "QQQ") if t not in kept]
+    total = max(len(market_data), expected_count or 0)
+    share = len(kept) / total if total else 0.0
+    if missing_benchmarks or share < MIN_FRESH_SHARE:
+        raise StalePriceDataError(
+            f"Kurser for {session_date} er ikke klare: {len(kept)} av {total} aksjer har dem"
+            + (f", mangler {'/'.join(missing_benchmarks)}" if missing_benchmarks else "")
+        )
+    if stale:
+        print(f"⚠️ {len(stale)} aksjer uten kurs for {session_date}, holdt utenfor: {', '.join(sorted(stale)[:20])}")
+    return kept, {"session": session_date, "stale_tickers": sorted(stale)}
+
+
+def download_session_data(tickers, session_date, attempts=4, wait_seconds=600, sleep_fn=time.sleep):
+    """Download daily data, retrying while the source has not published session_date yet."""
+    for attempt in range(1, attempts + 1):
+        try:
+            return align_to_session(download_daily_data(tickers), session_date, expected_count=len(tickers))
+        except StalePriceDataError as exc:
+            print(f"Forsøk {attempt}/{attempts}: {exc}")
+            if attempt == attempts:
+                raise
+            sleep_fn(wait_seconds)
 
 
 def get_latest_price(ticker, fallback_price=None):
@@ -302,6 +333,21 @@ def prefetch_execution_prices(tickers, session_date, chunk_size=80):
     if n_missing > 0:
         print(f"  {n_missing} tickere mangler gyldig åpningspris — ingen fill for disse")
     return cache
+
+
+def fetch_opening_prices(tickers, session_date, attempts=3, wait_seconds=300, sleep_fn=time.sleep):
+    """Opening prices for the session. Raises when none exist, so the day is not counted as run.
+
+    Include SPY and QQQ: they always trade, so an empty answer means the source is not ready.
+    """
+    for attempt in range(1, attempts + 1):
+        prices = prefetch_execution_prices(tickers, session_date)
+        if prices:
+            return prices
+        print(f"Forsøk {attempt}/{attempts}: ingen åpningskurser for {session_date}")
+        if attempt < attempts:
+            sleep_fn(wait_seconds)
+    raise StalePriceDataError(f"Ingen åpningskurser for {session_date}")
 
 
 def _get_latest_close_from_raw(raw, ticker):

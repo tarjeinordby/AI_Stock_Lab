@@ -59,7 +59,14 @@ print(f"Intended execution session: {INTENDED_SESSION}")
 # ── Run shadow report ─────────────────────────────────────────────────────────
 print("Running V2B shadow report...")
 
-result = run_shadow_report(INTENDED_SESSION, send_telegram_fn=send_telegram)
+
+def send_or_raise(message):
+    # The report is recorded as sent unless this raises, so a message that never left must raise
+    if send_telegram(message) is not True:
+        raise RuntimeError("Telegram-meldingen ble ikke levert")
+
+
+result = run_shadow_report(INTENDED_SESSION, send_telegram_fn=send_or_raise)
 
 if result.status == "FAILED":
     print(f"Shadow report not available: {result.error}")

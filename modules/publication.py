@@ -85,12 +85,15 @@ def write_signal_publication(
 ) -> None:
     """
     Append a signal_publication record after the draft push (Phase 2).
-    Idempotent: if a signal_publication already exists for this signal_run_id, no-op.
+    Idempotent: the same publication is written only once. A signal that was made again keeps
+    its signal_run_id when the prices are identical, so a new commit or publication time is
+    appended as a new record, and the newest one counts.
 
     Raises PublicationWriteError on I/O failure.
     """
     existing = get_signal_publication(signal_run_id)
-    if existing is not None and existing.get("record_type") == "signal_publication":
+    if existing is not None and (existing.get("commit_sha"), existing.get("published_at")) == (
+            commit_sha, published_at):
         return
 
     record = {
@@ -112,7 +115,7 @@ def write_publication_ack(signal_run_id: str, finalized_commit_sha: str) -> None
     """
     Append a publication_ack record after the final push (Phase 4).
     Records the SHA of the commit that contains the finalized signal file.
-    Idempotent: if a publication_ack already exists for this signal_run_id, no-op.
+    Idempotent: if the newest publication of this signal_run_id is already acked, no-op.
 
     Raises PublicationWriteError on I/O failure.
     """
@@ -124,24 +127,8 @@ def write_publication_ack(signal_run_id: str, finalized_commit_sha: str) -> None
             f"Finner ikke {PUBLICATIONS_FILE} — kjør finalize_signal før ack"
         )
 
-    # Idempotency: check for existing ack
-    try:
-        with open(PUBLICATIONS_FILE, encoding="utf-8") as f:
-            for line in f:
-                line = line.strip()
-                if not line:
-                    continue
-                try:
-                    rec = json.loads(line)
-                    if (
-                        rec.get("signal_run_id") == signal_run_id
-                        and rec.get("record_type") == "publication_ack"
-                    ):
-                        return  # already acked
-                except json.JSONDecodeError:
-                    pass
-    except OSError as exc:
-        raise PublicationWriteError(f"Kunne ikke lese publikasjonsfil: {exc}") from exc
+    if (get_signal_publication(signal_run_id) or {}).get("finalized_commit_sha"):
+        return  # already acked
 
     record = {
         "schema_version": 1,
@@ -161,7 +148,7 @@ def get_signal_publication(signal_run_id: str) -> dict | None:
 
     Scans both signal_publication and publication_ack records for the given
     signal_run_id and returns a merged dict with finalized_commit_sha included
-    if the ack record exists.
+    if the ack record exists. The newest publication counts, with the ack written after it.
     """
     if not PUBLICATIONS_FILE.exists():
         return None
@@ -179,7 +166,7 @@ def get_signal_publication(signal_run_id: str) -> dict | None:
                         continue
                     rtype = rec.get("record_type")
                     if rtype == "signal_publication":
-                        initial = rec
+                        initial, ack = rec, None
                     elif rtype == "publication_ack":
                         ack = rec
                 except json.JSONDecodeError:
