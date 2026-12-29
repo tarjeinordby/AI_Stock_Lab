@@ -86,9 +86,14 @@ def to_json_safe(obj):
 
 
 def save_json(payload, path):
+    # Write to a temporary file first, so an interrupted write never damages the old one
     ensure_dirs()
-    with open(path, "w") as f:
+    tmp = path + ".tmp"
+    with open(tmp, "w") as f:
         json.dump(to_json_safe(payload), f, indent=2, sort_keys=True)
+        f.flush()
+        os.fsync(f.fileno())
+    os.replace(tmp, path)
 
 
 def load_json(path, default=None):
@@ -194,9 +199,44 @@ def initial_strategy_state(strategy_name):
     }
 
 
+def _strategy_has_history(strategy_name):
+    for df in (load_trades(), load_performance()):
+        if not df.empty and (df["strategy"] == strategy_name).any():
+            return True
+    return False
+
+
+def _check_strategy_state(state, strategy_name, path):
+    problems = []
+    if not isinstance(state, dict):
+        problems.append("filen er ikke en portefølje")
+    else:
+        cash = safe_float(state.get("cash"))
+        if cash is None or cash < -1.0:
+            problems.append(f"ugyldig kontantbeløp ({state.get('cash')})")
+        positions = state.get("positions")
+        if not isinstance(positions, dict):
+            problems.append("listen over aksjer mangler")
+        else:
+            for ticker, pos in positions.items():
+                if any((safe_float(pos.get(k)) or 0) <= 0 for k in ("shares", "avg_price")):
+                    problems.append(f"{ticker} mangler antall eller kjøpskurs")
+    if problems:
+        raise RuntimeError(
+            f"Porteføljefil for '{strategy_name}' er ufullstendig: {path}. {'; '.join(problems)}. "
+            "Hent tilbake forrige versjon fra git."
+        )
+
+
 def load_strategy_state(strategy_name):
     path = strategy_state_file(strategy_name)
     if not os.path.exists(path):
+        # Set ALLOW_NEW_PORTFOLIO to the strategy's name to restart it on purpose
+        if os.environ.get("ALLOW_NEW_PORTFOLIO") != strategy_name and _strategy_has_history(strategy_name):
+            raise RuntimeError(
+                f"Porteføljefil for '{strategy_name}' mangler: {path}, men strategien har historikk. "
+                "Hent tilbake forrige versjon fra git. Starter ikke på nytt med ny kapital."
+            )
         return initial_strategy_state(strategy_name)
     try:
         with open(path, "r") as f:
@@ -206,15 +246,16 @@ def load_strategy_state(strategy_name):
     if not content.strip():
         raise RuntimeError(
             f"Porteføljefil for '{strategy_name}' er tom: {path}. "
-            "Slett filen for å starte på nytt med initial kapital."
+            "Hent tilbake forrige versjon fra git."
         )
     try:
         state = json.loads(content)
     except json.JSONDecodeError as exc:
         raise RuntimeError(
             f"Porteføljefil for '{strategy_name}' er korrupt: {path}. "
-            f"JSON-feil: {exc}. Slett eller reparer filen manuelt."
+            f"JSON-feil: {exc}. Hent tilbake forrige versjon fra git."
         ) from exc
+    _check_strategy_state(state, strategy_name, path)
     # Backward-compat migrations
     if "highest_portfolio_value" not in state:
         state["highest_portfolio_value"] = START_CAPITAL
@@ -310,6 +351,13 @@ def load_latest_signal():
 
 
 def load_benchmark_state():
+    if os.path.exists(BENCHMARK_FILE):
+        try:
+            with open(BENCHMARK_FILE) as f:
+                return json.load(f)
+        except (OSError, json.JSONDecodeError) as exc:
+            raise RuntimeError(f"Referansefilen {BENCHMARK_FILE} er skadet: {exc}. "
+                               "Hent tilbake forrige versjon fra git.") from exc
     return load_json(BENCHMARK_FILE, {
         "created_at": now_utc().isoformat(),
         "SPY": {},
