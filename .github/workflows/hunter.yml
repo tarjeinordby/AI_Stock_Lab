@@ -18,7 +18,7 @@ on:
         required: true
         default: daily
         type: choice
-        options: [daily, news, start, "start --real"]
+        options: [daily, news, check, start, "start --real"]
 
 permissions:
   contents: write

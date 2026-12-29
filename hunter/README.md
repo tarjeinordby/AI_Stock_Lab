@@ -42,4 +42,5 @@ python -m hunter.bot start          # prøvekjøring
 python -m hunter.bot start --real   # arkiverer prøven og starter målingen
 python -m hunter.bot daily
 python -m hunter.bot news
+python -m hunter.bot check          # AI vurderer ti selskaper, kjøper ingenting
 ```

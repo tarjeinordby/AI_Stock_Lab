@@ -271,3 +271,12 @@ def test_nothing_runs_until_it_is_switched_on(monkeypatch):
     assert common.config()["enabled"] is False
     monkeypatch.setattr(bot, "run_daily", lambda c: pytest.fail("skulle ikke kjørt"))
     bot.main(["daily"])
+
+
+def test_ai_check_scores_ten_companies_and_buys_nothing(world, cfg, monkeypatch):
+    cfg["ai_enabled"] = False
+    begin(world, cfg)
+    before = run(world, cfg, "2027-01-01", "2027-01-08")
+    monkeypatch.setattr(bot, "score_candidates", lambda c, cs: {x["ticker"]: {"score": 50, "reason": "r"} for x in cs})
+    bot.run_check(cfg)
+    assert len(common.load("ai_check.json")) == 10 and common.load("state.json") == before

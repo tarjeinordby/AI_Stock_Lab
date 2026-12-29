@@ -1,7 +1,8 @@
-"""Run jegerboten:  python -m hunter.bot daily | news | start | start --real
+"""Run jegerboten:  python -m hunter.bot daily | news | check | start | start --real
 
 daily  after the close: handles every session since the last run, then plans purchases
 news   three times a day: warns about owned stocks and can postpone a candidate
+check  the AI reads and scores ten candidates, for a check by hand. Buys nothing
 start  creates the portfolios. --real archives the trial and starts the measurement
 """
 
@@ -592,6 +593,22 @@ def run_news(cfg):
         raise SystemExit(1)
 
 
+def run_check(cfg, n=10):
+    """Let the AI read and score ten candidates, for a check by hand. Buys nothing."""
+    state = common.load("state.json")
+    if not (state and state["plan"]):
+        raise SystemExit("Kjør start og daily først, så det finnes kandidater.")
+    cands = sorted(state["plan"]["candidates"], key=lambda c: c["ticker"])
+    chosen = random.Random(state["seed"]).sample(cands, min(n, len(cands)))
+    results = universe.examine({c["ticker"]: {"name": c["name"], "sector": c["group"], "cik": c["info"]["cik"]}
+                                for c in chosen}, state["last_session"], cfg["universe"])
+    companies = [r for r in results.values() if r.get("market_cap")]
+    scores, notes = score_candidates(cfg, companies), common.load("notes.json", {})
+    common.save("ai_check.json", {t: {**s, "notat": notes.get(t)} for t, s in scores.items()})
+    common.alert(f"AI har lest og vurdert {len(scores)} selskaper. Ingenting er kjøpt.\n" + "\n".join(
+        f"{t}: {s['score']} poeng. {s['reason']}" for t, s in sorted(scores.items(), key=lambda x: -x[1]["score"])))
+
+
 def main(args):
     cfg = common.config()
     mode = args[0] if args else "daily"
@@ -605,6 +622,8 @@ def main(args):
             run_daily(cfg)
         elif mode == "news":
             run_news(cfg)
+        elif mode == "check":
+            run_check(cfg)
         else:
             raise SystemExit(f"Ukjent modus: {mode}")
     except Exception as exc:
