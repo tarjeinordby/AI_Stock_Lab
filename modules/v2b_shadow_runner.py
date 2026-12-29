@@ -16,6 +16,7 @@ import uuid
 from dataclasses import dataclass, field
 from datetime import datetime, timezone
 from typing import Any
+from zoneinfo import ZoneInfo
 
 import pandas as pd
 
@@ -145,7 +146,8 @@ def validate_data_cutoff(data_cutoff_at: str, as_of_date: str) -> None:
     """
     Validate data_cutoff_at:
     - Must be a timezone-aware ISO 8601 datetime string
-    - Must not be after the end of as_of_date in UTC (future data rejected)
+    - Must not fall on a later New York date than as_of_date (future data rejected).
+      as_of_date is a New York date, so a run after 00:00 UTC can still be the same day.
 
     Raises StaleDataError on any violation.
     """
@@ -166,12 +168,9 @@ def validate_data_cutoff(data_cutoff_at: str, as_of_date: str) -> None:
             f"data_cutoff_at {data_cutoff_at!r} must include timezone info (e.g. +00:00)"
         )
 
-    # Reject if cutoff is after end-of-day on as_of_date
-    as_of_eod = datetime.fromisoformat(f"{as_of_date}T23:59:59+00:00")
-    cutoff_utc = cutoff_dt.astimezone(timezone.utc)
-    as_of_utc = as_of_eod.astimezone(timezone.utc)
-
-    if cutoff_utc > as_of_utc:
+    # Reject if cutoff is after end-of-day on as_of_date, in New York time
+    cutoff_ny_date = cutoff_dt.astimezone(ZoneInfo("America/New_York")).date()
+    if cutoff_ny_date > datetime.fromisoformat(as_of_date).date():
         raise StaleDataError(
             f"data_cutoff_at ({data_cutoff_at}) is after end-of-day on as_of_date "
             f"({as_of_date}) — refusing to use data from the future"

@@ -233,6 +233,22 @@ class TestDataValidation:
         with pytest.raises(StaleDataError, match="future"):
             validate_data_cutoff(future_cutoff, MONDAY)
 
+    @pytest.mark.parametrize("cutoff, as_of", [
+        ("2026-12-29T03:49:55+00:00", "2026-12-28"),  # EST: 22:49 in New York on 12-28
+        ("2026-08-11T03:59:59+00:00", MONDAY),        # EDT: 23:59 in New York on MONDAY
+    ])
+    def test_cutoff_after_midnight_utc_same_new_york_day_accepted(self, cutoff, as_of):
+        """Delayed GitHub runs start after 00:00 UTC while it is still as_of_date in New York."""
+        validate_data_cutoff(cutoff, as_of)
+
+    @pytest.mark.parametrize("cutoff, as_of", [
+        ("2026-12-29T05:00:00+00:00", "2026-12-28"),  # EST: midnight in New York
+        ("2026-08-11T04:00:00+00:00", MONDAY),        # EDT: midnight in New York
+    ])
+    def test_cutoff_on_next_new_york_day_rejected(self, cutoff, as_of):
+        with pytest.raises(StaleDataError, match="future"):
+            validate_data_cutoff(cutoff, as_of)
+
     def test_no_timezone_in_cutoff_rejected(self):
         no_tz = "2026-08-10T20:00:00"  # no timezone
         with pytest.raises(StaleDataError, match="timezone"):
