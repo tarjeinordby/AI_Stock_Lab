@@ -1,9 +1,43 @@
 {
-  "cash": 8878.655506838362,
+  "cash": 9527.665506838362,
   "cooldowns": {},
+  "corporate_actions": {
+    "dividend-b0e375539121": {
+      "action": "DIVIDEND",
+      "cost": 0.0,
+      "date": "2026-12-29",
+      "execution_session": "2026-12-29",
+      "net_cash_effect": 3.16,
+      "order_id": "dividend-b0e375539121",
+      "price": 1.73,
+      "reason": "Utbytte 2026-10-15",
+      "shares": 1.826358,
+      "strategy": "Quality_Momentum_AI",
+      "ticker": "ABBV",
+      "timestamp_utc": "2026-12-29T21:29:35.456764+00:00",
+      "trade_id": "dividend-b0e375539121",
+      "value": 3.16
+    },
+    "merger-706c189ffcb8": {
+      "action": "MERGER",
+      "cost": 0.0,
+      "date": "2026-12-29",
+      "execution_session": "2026-12-29",
+      "net_cash_effect": 645.85,
+      "order_id": "merger-706c189ffcb8",
+      "price": 160.6005,
+      "reason": "Oppkj\u00f8pt 2026-11-06",
+      "shares": 4.021491,
+      "strategy": "Quality_Momentum_AI",
+      "ticker": "ROKU",
+      "timestamp_utc": "2026-12-29T21:29:35.456780+00:00",
+      "trade_id": "merger-706c189ffcb8",
+      "value": 645.85
+    }
+  },
   "created_at": "2026-10-13T11:32:36.497470+00:00",
   "highest_portfolio_value": 10080.198108674087,
-  "last_execution_date": "2026-12-28",
+  "last_execution_date": "2026-12-29",
   "portfolio_id": "1590fe1a-3af8-458b-ac0d-875e10218243",
   "portfolio_version": "risk_parity_pyramid_v1",
   "positions": {
@@ -13,23 +47,11 @@
       "buy_score": 81.9,
       "highest_price": 302.1400146484375,
       "is_partial": false,
-      "last_price": 292.9599914550781,
-      "market_value": 535.0499566139772,
+      "last_price": 292.6499938964844,
+      "market_value": 534.4837899526109,
       "pyramid_min_price": 282.54,
       "pyramid_remaining_value": 0.0,
       "shares": 1.8263584524169425
-    },
-    "ROKU": {
-      "avg_price": 152.75999450683594,
-      "buy_date": "2026-10-14",
-      "buy_score": 77.4,
-      "highest_price": 163.11000061035156,
-      "is_partial": false,
-      "last_price": 160.52000427246094,
-      "market_value": 645.5297887583832,
-      "pyramid_min_price": 155.8152,
-      "pyramid_remaining_value": 0.0,
-      "shares": 4.021491225870415
     }
   },
   "strategy": "Quality_Momentum_AI",
