@@ -187,3 +187,35 @@ def test_held_stock_without_analysis_is_listed():
     states = {"S": _states()["S"]}
     assert ca.find_positions_without_analysis(states, {"S": {"candidates": [{"ticker": "Y"}]}}) == ["X"]
     assert ca.find_positions_without_analysis(states, {"S": {"candidates": [{"ticker": "X"}]}}) == []
+
+
+# --- second review ---
+
+def test_remade_signal_with_the_same_run_id_gets_its_own_publication(monkeypatch, tmp_path):
+    import modules.publication as pub
+    monkeypatch.setattr(pub, "PUBLICATIONS_FILE", tmp_path / "p.jsonl")
+    monkeypatch.setattr(pub, "_LOCK_FILE", tmp_path / "p.lock")
+
+    pub.write_signal_publication("r", "s.json", "sha1", "T1")
+    pub.write_signal_publication("r", "s.json", "sha1", "T1")            # plain retry: no new record
+    assert len((tmp_path / "p.jsonl").read_text().splitlines()) == 1
+
+    pub.write_signal_publication("r", "s.json", "sha2", "T2")            # remade, never confirmed
+    rec = pub.get_signal_publication("r")
+    assert (rec["commit_sha"], rec["published_at"]) == ("sha2", "T2")
+    assert not rec.get("finalized_commit_sha")
+    pub.write_publication_ack("r", "final2")
+    pub.write_publication_ack("r", "other")                              # plain retry: no new record
+    assert pub.get_signal_publication("r")["finalized_commit_sha"] == "final2"
+
+    pub.write_signal_publication("r", "s.json", "sha3", "T3")            # an old confirmation
+    assert not pub.get_signal_publication("r").get("finalized_commit_sha")  # does not cover a new version
+    pub.write_publication_ack("r", "final3")
+    assert pub.get_signal_publication("r")["finalized_commit_sha"] == "final3"
+
+
+@pytest.mark.parametrize("name", ["signal.yml", "execute.yml"])
+def test_backup_job_uses_the_newest_commit_not_the_one_it_was_queued_with(name):
+    wf = yaml.safe_load((ROOT / ".github/workflows" / name).read_text())
+    checkout = next(s for s in next(iter(wf["jobs"].values()))["steps"] if "checkout" in s.get("uses", ""))
+    assert checkout["with"]["ref"] == "${{ github.ref_name }}"
