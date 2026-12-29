@@ -1143,23 +1143,12 @@ class TestExecutionTiming:
         nyse_open_et = datetime(2026, 1, 15, 9, 30, tzinfo=ET_EST)
         assert execute_et > nyse_open_et, "14:40 UTC must be after 09:30 ET in EST"
 
-    def test_holiday_gives_graceful_skip_not_exception(self):
-        """is_trading_session() returning False → graceful return, not CalendarUnavailableError.
-
-        Source check: run_execute must separate the holiday check from CalendarUnavailableError.
-        """
-        with open("stock_bot.py") as f:
-            src = f.read()
-        fn_start = src.find("def run_execute(")
-        fn_end = src.find("\ndef ", fn_start + 10)
-        fn_body = src[fn_start:fn_end]
-        # Non-trading day (holiday/weekend) must produce graceful skip, not an exception
-        assert "SKIPPED_NON_TRADING_SESSION" in fn_body, (
-            "run_execute must log SKIPPED_NON_TRADING_SESSION on holiday"
-        )
-        assert "if not trading_today" in fn_body, (
-            "run_execute must guard on 'if not trading_today' to return gracefully"
-        )
+    def test_holiday_never_becomes_a_session_of_its_own(self):
+        """On a holiday the run belongs to the last real session, and raises nothing."""
+        if "anthropic" not in sys.modules:
+            sys.modules["anthropic"] = MagicMock()
+        import stock_bot as sb
+        assert sb.session_to_execute(pd.Timestamp("2026-11-26T16:00:00Z")) == "2026-11-25"
 
     def test_calendar_unavailable_error_propagates(self):
         """CalendarUnavailableError from is_trading_session → fail-closed (raised in run_execute)."""

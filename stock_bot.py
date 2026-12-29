@@ -1,3 +1,4 @@
+import dataclasses
 import json
 import os
 import time
@@ -13,7 +14,9 @@ from modules.exchange_calendar import (
     CalendarUnavailableError,
     intended_execution_session,
     last_completed_session,
+    is_trading_session,
     session_close_utc,
+    session_open_utc,
 )
 from modules.orders import (
     CANCELLED, EXECUTED, EXPIRED, FAILED_PRICE, FAILED_RECONCILIATION, PENDING_PRICE, SETTLING, TERMINAL,  # noqa: F401
@@ -331,6 +334,64 @@ def pause_unexplained_moves(execution_prices, valuation_prices, session_date):
 
 
 # ============================================================
+# SESSIONS AND ALERTS
+# ============================================================
+
+def signal_needed():
+    """False when a published signal for the last closed session already exists."""
+    path = f"{SIGNALS_DIR}/{last_completed_session()}_signal.json"
+    return load_json(path, {}).get("publication_status") != "published"
+
+
+def run_check_signal():
+    """Tell signal.yml whether a scheduled (backup) run has anything to do."""
+    needed = os.environ.get("GITHUB_EVENT_NAME") != "schedule" or signal_needed()
+    print(f"Nytt signal nødvendig: {needed}")
+    if os.environ.get("GITHUB_OUTPUT"):
+        with open(os.environ["GITHUB_OUTPUT"], "a") as f:
+            f.write(f"needed={'true' if needed else 'false'}\n")
+
+
+def session_to_execute(now=None):
+    """Today's session once it has opened, otherwise the last session that closed.
+
+    A job delayed past midnight or to the next morning thereby does the day it missed.
+    """
+    now = now if now is not None else pd.Timestamp.now(tz="UTC")
+    today = now.tz_convert("America/New_York").strftime("%Y-%m-%d")
+    if is_trading_session(today) and now >= session_open_utc(today):
+        return today
+    return last_completed_session(now)
+
+
+def signal_made_after_open(signal, session_date):
+    """Such a signal knows more than was known at the opening price it would trade at."""
+    return pd.Timestamp(signal["created_at_utc"]) >= session_open_utc(session_date)
+
+
+def already_executed(performance_df, session_date):
+    rows = performance_df[performance_df["date"].astype(str) == session_date]
+    return set(STRATEGIES) <= set(rows["strategy"])
+
+
+def upsert_performance(performance_df, row):
+    """One row per session and strategy: a second run the same day replaces the first."""
+    same = (performance_df["date"].astype(str) == row["date"]) & (performance_df["strategy"] == row["strategy"])
+    return pd.concat([performance_df[~same], pd.DataFrame([row])], ignore_index=True)
+
+
+def report_ai_failure(sentiment_scores):
+    """Alert when at least half of the AI assessments failed and silently became neutral."""
+    failed = [d for d in sentiment_scores.values() if d.get("source") == "fallback"]
+    total = len(sentiment_scores)
+    if total and len(failed) / total >= 0.5:
+        reason = next((d["error"] for d in failed if d.get("error")), "ukjent årsak")
+        send_telegram(f"⚠️ AI-VURDERINGEN FEILET for {len(failed)} av {total} aksjer og ble satt til "
+                      f"nøytral. Årsak: {reason}")
+    return {"requested": total, "failed": len(failed)}
+
+
+# ============================================================
 # SIGNAL MODE
 # ============================================================
 
@@ -360,6 +421,7 @@ def run_signal():
         market_data, freshness = download_session_data(universe, _signal_date)
     except StalePriceDataError as exc:
         send_telegram(f"⚠️ INGEN NYTT SIGNAL for {_signal_date}: {exc}. Ingen nye kjøp før kursene er på plass.")
+        exc.alerted = True
         raise
     market_data, quality_report = run_data_quality_checks(market_data)
     quality_report["stale_tickers"] = freshness["stale_tickers"]
@@ -436,6 +498,7 @@ def run_signal():
 
     earnings_data = fetch_earnings_bulk(sentiment_tickers)
     sentiment_scores, sentiment_cost = fetch_sentiment_bulk(sentiment_tickers)
+    ai_status = report_ai_failure(sentiment_scores)
 
     # Layer 3: Opus earnings deep-dive for tickers with earnings within 14 days
     deep_earnings, earnings_ai_cost = fetch_deep_earnings_analysis(earnings_data)
@@ -635,6 +698,7 @@ def run_signal():
             for t, d in sentiment_scores.items()
         },
         "quality_report": quality_report,
+        "ai_status": ai_status,
         "signal_ai_cost_usd": round(signal_ai_cost, 6),
         "quality_filtered_count": filtered_count,
     }
@@ -1473,30 +1537,29 @@ def run_execute():
         signal_load_error = str(exc)
         print(f"Signal ikke tilgjengelig: {exc}")
 
-    # Determine session_date via NYSE calendar.
-    # CalendarUnavailableError = calendar cannot be validated (fail-closed, alert + raise).
-    # is_trading_session() returning False = known holiday/weekend (graceful SKIPPED exit).
-    from modules.exchange_calendar import CalendarUnavailableError, is_trading_session  # noqa: PLC0415
+    # Which session this run belongs to. CalendarUnavailableError = fail-closed, alert + raise.
     ny_date = now_ny().strftime("%Y-%m-%d")
     try:
-        trading_today = is_trading_session(ny_date)
+        session_date = session_to_execute()
     except CalendarUnavailableError as exc:
         send_telegram(f"⚠️ KRITISK: NYSE-kalender utilgjengelig — execute avbrutt: {exc}")
+        exc.alerted = True
         raise
-
-    if not trading_today:
-        print(
-            f"{ny_date} er ikke en NYSE-handelsdag (helligdag/helg) "
-            "— ingen kjøring (SKIPPED_NON_TRADING_SESSION)"
-        )
-        return
-
-    session_date = ny_date
+    if session_date != ny_date:
+        if already_executed(load_performance(), session_date):
+            print(f"{session_date} er allerede kjørt, og {ny_date} har ikke åpnet — ingen kjøring")
+            return
+        print(f"Forsinket kjøring: tar igjen {session_date}")
 
     if signal is not None:
         print(f"Bruker signal: {signal_path}")
         from modules.signal_validator import validate_signal  # noqa: PLC0415
         signal_validation = validate_signal(signal, signal_path, session_date)
+        if signal_validation.is_valid and signal_made_after_open(signal, session_date):
+            signal_validation = dataclasses.replace(
+                signal_validation, is_valid=False, failure_mode="late_signal",
+                reason="Signalet ble laget etter at børsen åpnet, og kan ikke handle til åpningskurs",
+                allow_new_buys=False, allow_pyramid=False)
         print(f"Signal-validering: {signal_validation.failure_mode} — {signal_validation.reason}")
         if not signal_validation.is_valid or not signal_validation.allow_new_buys:
             from modules.reporting import build_stale_signal_message  # noqa: PLC0415
@@ -1569,6 +1632,7 @@ def run_execute():
         trades_df = apply_corporate_actions(trades_df, session_date)
     except CorporateActionDataError as exc:
         send_telegram(f"⚠️ KJØRING AVBRUTT {session_date}: {exc}")
+        exc.alerted = True
         raise
 
     # --- MOO execution model: collect all tickers + yesterday's closes ---
@@ -1698,9 +1762,7 @@ def run_execute():
             "spy_return_pct": round(spy_ret * 100, 2) if spy_ret is not None else None,
             "qqq_return_pct": round(qqq_ret * 100, 2) if qqq_ret is not None else None,
         }
-        performance_df = pd.concat(
-            [performance_df, pd.DataFrame([performance_row])], ignore_index=True
-        )
+        performance_df = upsert_performance(performance_df, performance_row)
 
     save_csv(trades_df, TRADES_FILE)
     save_csv(performance_df, PERFORMANCE_FILE)
@@ -1748,7 +1810,8 @@ def run_execute():
         signal_validation=signal_validation,
     )
 
-    send_telegram(message)
+    if send_telegram(message) is False:
+        raise RuntimeError("Dagsrapporten ble ikke levert på Telegram. Porteføljene er lagret.")
 
 
 # ============================================================
@@ -1764,8 +1827,19 @@ def main():
     print(f"Oslo time: {now_oslo().isoformat()}")
     print(f"New York time: {now_ny().isoformat()}")
 
+    try:
+        _run_mode(mode)
+    except Exception as exc:
+        if not getattr(exc, "alerted", False):
+            send_telegram(f"⚠️ KJØRINGEN STOPPET ({mode}): {type(exc).__name__}: {str(exc)[:500]}")
+        raise
+
+
+def _run_mode(mode):
     if mode == "signal":
         run_signal()
+    elif mode == "check_signal":
+        run_check_signal()
     elif mode == "finalize_signal":
         run_finalize_signal()
     elif mode == "ack_publication":
