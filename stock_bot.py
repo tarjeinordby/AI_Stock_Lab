@@ -1,5 +1,6 @@
 import json
 import os
+import time
 import warnings
 
 import pandas as pd
@@ -12,6 +13,7 @@ from modules.exchange_calendar import (
     CalendarUnavailableError,
     intended_execution_session,
     last_completed_session,
+    session_close_utc,
 )
 from modules.orders import (
     CANCELLED, EXECUTED, EXPIRED, FAILED_PRICE, FAILED_RECONCILIATION, PENDING_PRICE, SETTLING, TERMINAL,  # noqa: F401
@@ -26,7 +28,17 @@ from modules.orders import (
     save_order,
 )
 from modules.versioning import PORTFOLIO_VERSION
-from modules.market_data import compute_premarket_moves, download_daily_data, get_price_cached, get_vix, prefetch_execution_prices, prefetch_open_prices, run_data_quality_checks
+from modules.market_data import (
+    StalePriceDataError,
+    compute_premarket_moves,
+    download_session_data,
+    get_price_cached,
+    get_vix,
+    prefetch_execution_prices,
+    prefetch_open_prices,
+    run_data_quality_checks,
+    seconds_until_final,
+)
 from modules.macro import get_macro_status
 from modules.portfolio import (
     build_target_weights,
@@ -331,8 +343,17 @@ def run_signal():
     _signal_date = last_completed_session()
 
     universe = build_universe()
-    market_data = download_daily_data(universe)
+    wait = seconds_until_final(session_close_utc(_signal_date))
+    if wait:
+        print(f"Venter {wait // 60} min til sluttkursene er endelige...")
+        time.sleep(wait)
+    try:
+        market_data, freshness = download_session_data(universe, _signal_date)
+    except StalePriceDataError as exc:
+        send_telegram(f"⚠️ INGEN NYTT SIGNAL for {_signal_date}: {exc}. Ingen nye kjøp før kursene er på plass.")
+        raise
     market_data, quality_report = run_data_quality_checks(market_data)
+    quality_report["stale_tickers"] = freshness["stale_tickers"]
 
     # Benchmark analysis
     spy_data, qqq_data = None, None
@@ -516,7 +537,7 @@ def run_signal():
             observed_min_data_timestamp=input_manifest.get("observed_min_data_timestamp"),
             observed_max_data_timestamp=input_manifest.get("observed_max_data_timestamp"),
             valid_ticker_count=input_manifest.get("valid_ticker_count", 0),
-            stale_ticker_count=input_manifest.get("stale_ticker_count", 0),
+            stale_ticker_count=len(freshness["stale_tickers"]),
             excluded_ticker_count=input_manifest.get("excluded_ticker_count", 0),
         )
         write_signal_run(run_record, year_month)
@@ -581,7 +602,7 @@ def run_signal():
         "data_cutoff_at": input_manifest["canonical_data_cutoff"],
         # --- Data quality counts ---
         "valid_ticker_count": input_manifest.get("valid_ticker_count", 0),
-        "stale_ticker_count": input_manifest.get("stale_ticker_count", 0),
+        "stale_ticker_count": len(freshness["stale_tickers"]),
         "excluded_ticker_count": input_manifest.get("excluded_ticker_count", 0),
         "missing_ticker_count": 0,
         # --- Publication fields: set to draft; populated by run_finalize_signal() ---

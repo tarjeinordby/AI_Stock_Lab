@@ -1,3 +1,5 @@
+import time
+
 import pandas as pd
 import yfinance as yf
 
@@ -8,6 +10,14 @@ SUSPICIOUS_DAILY_MOVE = 0.15    # flag if >15% single-day change
 SPLIT_DAILY_DROP = 0.40         # >40% drop = possible split
 MAX_ZERO_VOLUME_DAYS = 3        # exclude if 0 volume for 3+ consecutive days
 _SPLIT_RATIOS = [2, 3, 4, 5, 10]
+
+
+FINAL_PRICE_DELAY_MINUTES = 20  # Yahoo quotes lag; the bar is not final right at the close
+MIN_FRESH_SHARE = 0.80          # below this share of tickers with the session's bar: stop
+
+
+class StalePriceDataError(RuntimeError):
+    """Raised when the price source does not have the session the signal is about."""
 
 
 def _detect_split_ratio(pct_drop):
@@ -161,6 +171,56 @@ def download_daily_data(tickers, chunk_size=80):
             print(f"Nedlastingsfeil chunk {chunk_num}: {e}")
     print(f"Prisdata hentet for {len(all_data)}/{len(tickers)} tickere")
     return all_data
+
+
+def seconds_until_final(close_utc, now_utc=None):
+    """Seconds left until the closing prices for a session can be treated as final."""
+    now = now_utc if now_utc is not None else pd.Timestamp.now(tz="UTC")
+    ready = close_utc + pd.Timedelta(minutes=FINAL_PRICE_DELAY_MINUTES)
+    return max(0, int((ready - now).total_seconds()))
+
+
+def align_to_session(market_data, session_date, expected_count=None):
+    """
+    Keep only data that ends exactly on session_date.
+
+    Bars after the session (a trading day still in progress) are cut away. Tickers whose
+    last bar is older are left out and listed, never analysed with old prices. Raises
+    StalePriceDataError when SPY/QQQ or more than 20% of the tickers lack the session.
+    """
+    session = pd.Timestamp(session_date)
+    kept, stale = {}, []
+    for ticker, df in market_data.items():
+        dates = pd.DatetimeIndex(df.index).tz_localize(None).normalize()
+        df = df[dates <= session]
+        if df.empty or dates[dates <= session][-1] != session:
+            stale.append(ticker)
+        else:
+            kept[ticker] = df
+
+    missing_benchmarks = [t for t in ("SPY", "QQQ") if t not in kept]
+    total = max(len(market_data), expected_count or 0)
+    share = len(kept) / total if total else 0.0
+    if missing_benchmarks or share < MIN_FRESH_SHARE:
+        raise StalePriceDataError(
+            f"Kurser for {session_date} er ikke klare: {len(kept)} av {total} aksjer har dem"
+            + (f", mangler {'/'.join(missing_benchmarks)}" if missing_benchmarks else "")
+        )
+    if stale:
+        print(f"⚠️ {len(stale)} aksjer uten kurs for {session_date}, holdt utenfor: {', '.join(sorted(stale)[:20])}")
+    return kept, {"session": session_date, "stale_tickers": sorted(stale)}
+
+
+def download_session_data(tickers, session_date, attempts=4, wait_seconds=600, sleep_fn=time.sleep):
+    """Download daily data, retrying while the source has not published session_date yet."""
+    for attempt in range(1, attempts + 1):
+        try:
+            return align_to_session(download_daily_data(tickers), session_date, expected_count=len(tickers))
+        except StalePriceDataError as exc:
+            print(f"Forsøk {attempt}/{attempts}: {exc}")
+            if attempt == attempts:
+                raise
+            sleep_fn(wait_seconds)
 
 
 def get_latest_price(ticker, fallback_price=None):
