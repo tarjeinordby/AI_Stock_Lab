@@ -27,6 +27,8 @@ concurrency:
 
 jobs:
   shadow-collection:
+    # STOPPET 30. desember 2026 sammen med den gamle boten. Fjern linjen under for å starte igjen.
+    if: github.event_name != 'schedule'
     runs-on: ubuntu-latest
 
     env:
