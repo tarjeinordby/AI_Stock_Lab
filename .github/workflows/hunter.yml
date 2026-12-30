@@ -1,0 +1,80 @@
+name: Jegerboten
+
+# Gjør ingenting før enabled er satt til true i hunter/config.yml.
+on:
+  schedule:
+    # Etter stengetid. De to neste er reserver og gjør bare noe hvis dagen ikke er ferdig.
+    - cron: "30 22 * * 1-5"
+    - cron: "0 6 * * 2-6"
+    - cron: "0 11 * * 2-6"
+    # Nyhetssjekk tre ganger per børsdag
+    - cron: "15 13 * * 1-5"
+    - cron: "15 17 * * 1-5"
+    - cron: "15 20 * * 1-5"
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "start = prøvekjøring, start --real = målingen starter på nytt"
+        required: true
+        default: daily
+        type: choice
+        options: [daily, news, check, resume, start, "start --real"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: jegerboten
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    env:
+      MODE: ${{ inputs.mode || (contains(fromJSON('["15 13 * * 1-5","15 17 * * 1-5","15 20 * * 1-5"]'), github.event.schedule) && 'news' || 'daily') }}
+      HUNTER_LAST_ATTEMPT: ${{ (github.event.schedule == '30 22 * * 1-5' || github.event.schedule == '0 6 * * 2-6') && 'false' || 'true' }}
+      TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+      TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+      X_BEARER_TOKEN: ${{ secrets.X_BEARER_TOKEN }}
+      SEC_USER_AGENT: ${{ secrets.SEC_USER_AGENT }}
+
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+
+      - id: on
+        run: |
+          if grep -q '^enabled: true' hunter/config.yml; then
+            echo "yes=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "Jegerboten er ikke slått på."
+          fi
+
+      - uses: actions/setup-python@v5
+        if: steps.on.outputs.yes == 'true'
+        with:
+          python-version: "3.12"
+
+      - if: steps.on.outputs.yes == 'true'
+        run: pip install -r requirements.txt
+
+      - if: steps.on.outputs.yes == 'true'
+        run: python -m hunter.bot $MODE
+
+      - name: Lagre
+        if: always() && steps.on.outputs.yes == 'true'
+        run: |
+          [ -d data_hunter ] || exit 0
+          git config user.name "github-actions"
+          git config user.email "github-actions@github.com"
+          git add data_hunter
+          git diff --cached --quiet && exit 0
+          git commit -m "Jegerboten: $MODE $(date -u +%Y-%m-%d)"
+          for attempt in 1 2 3 4; do
+            git push origin "HEAD:$GITHUB_REF_NAME" && exit 0
+            git pull --rebase origin "$GITHUB_REF_NAME"
+          done
+          exit 1
