@@ -9,7 +9,7 @@ from unittest.mock import MagicMock
 import pandas as pd
 import pytest
 
-from hunter import ai, common, news, prices, sec, xapi
+from hunter import ai, common, news, prices, sec, universe, xapi
 
 CFG = {"model": "claude-opus-5-6", "monthly_cap_usd": 21}
 RULES = common.config()["universe"]
@@ -99,11 +99,50 @@ def test_requirements(change, price, value, sector, sic, word):
     assert (fails == []) if word is None else any(word in f for f in fails)
 
 
-def test_report_text_skips_the_table_of_contents():
-    text = ("Item 1A. Risk Factors 12 Item 2. Properties 20 " + "x " * 50
-            + "Item 1A. Risk Factors We depend on one customer for most sales. " + "y " * 60 + "Item 2. Properties none")
+TOC = "Item 2 \u2013 Management\u2019s Discussion and Analysis36Item 3 \u2013 Quantitative and Qualitative52Item 1A \u2013 Risk Factors54Item 6 \u2013 Exhibits55"
+MDA = "Sales fell in Europe. See Item 1A, \u201cRisk Factors,\u201d in our report. This Item 2, \u201cManagement\u2019s Discussion\u201d counts. " * 30
+
+
+@pytest.mark.parametrize("mda, risk", [
+    ("Table of ContentsITEM 2 \u2014 MANAGEMENT\u2019S DISCUSSION AND ANALYSIS ", "ITEM 1A \u2014 RISK FACTORS "),
+    ("27Item 2:MANAGEMENT\u2019S DISCUSSION AND ANALYSIS ", "10Item 1A. RISK FACTORS"),
+    ("Item 7.MANAGEMENT'S DISCUSSION AND ANALYSIS ", "Item 1A.Risk Factors: "),
+    ("THE BUCKLE, INC.MANAGEMENT'S DISCUSSION AND ANALYSIS OFFINANCIAL CONDITION ", "Item 1A. Risk Factors "),
+])
+def test_report_text_finds_the_sections_whatever_the_heading_looks_like(mda, risk):
+    text = (TOC + " BALANCE SHEET " + "1 " * 3000 + mda + MDA + "Item 3. Quantitative and Qualitative none "
+            + risk + "We depend on one customer. " + "Item 2. Unregistered Sales none")
     got, complete = sec.relevant_text(text)
-    assert "one customer" in got and complete and "none" not in got
+    assert got.count("Sales fell") == 30 and got.count("one customer") == 1 and complete and "BALANCE" not in got
+
+
+@pytest.mark.parametrize("number", ["6.", "(6)", "Note 6 \u2013", "NOTE 6."])
+def test_report_text_follows_the_reference_to_the_note_about_lawsuits(number):
+    text = ("Total debt, see Note 6 \u2013 Contingencies. " + number + " Commitments and Contingencies A patent case may cost $20 million. 7. Leases none "
+            + "Item 2. Management's Discussion and Analysis " + MDA
+            + "Item 1. Legal Proceedings See \u201cContingencies\u201d in Note 6, Commitments and Contingencies, above. Item 6. Exhibits")
+    got = sec.relevant_text(text)[0]
+    assert "patent case" in got and "Total debt" not in got
+
+
+def test_report_without_known_sections_is_marked_incomplete():
+    got, complete = sec.relevant_text("Something else entirely. " * 200)
+    assert got and not complete
+
+
+def test_a_company_with_figures_older_than_its_newest_report_is_left_out(monkeypatch):
+    days = pd.bdate_range("2026-06-01", "2026-12-29")
+    df = pd.DataFrame({"open": 20.0, "close": 20.0, "volume": 1e6, "dividend": 0.0, "split": 0.0, "later_splits": 1.0}, index=days)
+    monkeypatch.setattr(prices, "fetch_ready", lambda *a, **k: {t: df for t in ("OLD", "OK")})
+    monkeypatch.setattr(sec, "company_facts", lambda cik: cik)
+    monkeypatch.setattr(sec, "key_figures", lambda cik, s: {**fig(), "period_end": {1: "2026-07-31", 2: "2026-10-31"}[cik],
+                                                           "shares_date": "2026-11-30"})
+    row = {"form": ["10-Q", "10-Q"], "filingDate": ["2026-12-30", "2026-12-08"], "reportDate": ["2027-01-31", "2026-10-31"],
+           "accessionNumber": ["2", "1"], "primaryDocument": ["", ""], "items": ["", ""], "acceptanceDateTime": ["", ""]}
+    monkeypatch.setattr(sec, "submissions", lambda cik: {"filings": {"recent": row}})
+    got = universe.examine({t: {"name": t, "sector": "Industrials", "cik": n} for t, n in (("OLD", 1), ("OK", 2))},
+                           "2026-12-29", RULES)
+    assert got["OLD"]["fails"] == ["tallene er eldre enn siste rapport"] and got["OK"]["fails"] == []
 
 
 def test_texts_need_a_contact_address(monkeypatch):

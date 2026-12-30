@@ -84,6 +84,16 @@ def examine(companies, session, rules, min_share=0.80):
         res["figures"] = fig
         res["market_cap"] = res["price"] * fig["shares"] if fig["shares"] else None
         res["fails"] = sec.check_requirements(fig, res["price"], res["daily_value"], c["sector"], sic, rules)
+        if not res["fails"]:
+            # the SEC's data can lack a report that is already filed, for example the one after a large acquisition
+            try:
+                newest = sec.newest_report(sec.submissions(c["cik"]), session)
+            except sec.SecError:
+                unreachable.append(t)
+                res["fails"].append("SEC svarte ikke")
+                continue
+            if newest and (date.fromisoformat(newest) - date.fromisoformat(fig["period_end"])).days > 10:
+                res["fails"].append("tallene er eldre enn siste rapport")
     if len(unreachable) > MAX_UNREACHABLE * max(len(companies), 10):
         raise sec.SecError(f"SEC svarte ikke for {len(unreachable)} av {len(companies)} selskaper")
     return out

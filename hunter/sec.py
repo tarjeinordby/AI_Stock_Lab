@@ -68,6 +68,12 @@ def filings(sub, forms, since=None):
     return [r for r in rows if r["form"] in forms and (not since or r["filingDate"] >= since)]
 
 
+def newest_report(sub, as_of):
+    """The balance date of the newest annual or quarterly report filed by the date, or None."""
+    dates = [r["reportDate"] for r in filings(sub, ("10-K", "10-Q")) if r["reportDate"] and r["filingDate"] <= as_of]
+    return max(dates, default=None)
+
+
 # ---------------------------------------------------------------- key figures
 
 OPERATING = ["OperatingIncomeLoss"]
@@ -304,26 +310,59 @@ def _archive(cik, filing, document=None):
 
 
 # Section and the most characters read from it. About 13,000 tokens in all, to keep the cost down.
-SECTIONS = [(r"management.s\s+discussion\s+and\s+analysis", 30_000), (r"risk\s+factors", 14_000),
-            (r"legal\s+proceedings", 6_000)]
+SECTIONS = [("management", 30_000), ("risk factors", 14_000), ("legal proceedings", 6_000)]
+_TITLES = (r"(?:condensed |consolidated |unaudited |interim )*financial statements|management.{0,3}s discussion|"
+           r"quantitative and qualitative|controls and procedures|legal proceedings|risk factors|unregistered sales|"
+           r"issuer purchases|defaults upon|mine safety|other information|exhibits|business|properties|"
+           r"unresolved staff|cybersecurity|market for|\[?reserved|selected financial|changes in and disagreements|"
+           r"disclosure regarding|directors|executive compensation|security ownership|certain relationships|principal account")
+# "Item 2.", "ITEM 2 -", "Item 2:" and "...10Item 1A." are all in use, so the title decides
+_HEADING = re.compile(r"items? ?\d+[abc]? ?[*.:\-\u2013\u2014]* ?(" + _TITLES + ")", re.I)
+_REFERENCE = re.compile(r"([\"\u201c\u2018'(]|\b(see|in|under|to|this|of|and|also|with|our|the)|part i+ ?[,\u2014\u2013-]) ?$", re.I)
+_PLAIN_HEADING = re.compile(r"MANAGEMENT.{0,3}S DISCUSSION AND ANALYSIS")
+SHORT = 1_500      # a shorter section only refers to another place
+
+
+def _headings(text):
+    return [(m.start(), m.group(1).lower()) for m in _HEADING.finditer(text)
+            if not _REFERENCE.search(text[max(0, m.start() - 12):m.start()])]
+
+
+def _section(text, headings, title):
+    """The longest section with the title. The table of contents gives a very short one."""
+    ends = [h[0] for h in headings[1:]] + [len(text)]
+    return max((text[start:end] for (start, name), end in zip(headings, ends) if name.startswith(title)),
+               key=len, default="")
+
+
+def _legal_note(text, section):
+    """Lawsuits are often described in a note that the section only names."""
+    ref = re.search(r"\bnote (\d{1,2}|[A-Z])\b", section, re.I)
+    if not ref:
+        return ""
+    hits = [m.start() for m in re.finditer(rf"(?:\bnote |\()?\b{ref.group(1)} ?[.:\-\u2013\u2014)]+ ?(?=[^.]{{0,40}}"
+                                           r"(?:contingenc|legal|litigation|commitments))", text, re.I)]
+    hits = [h for h in hits if not _REFERENCE.search(text[max(0, h - 12):h])]
+    return text[hits[0]:] if hits else ""       # later mentions refer back to the note
 
 
 def relevant_text(text):
     """The sections about results, risk and lawsuits. Returns (text, complete)."""
-    parts, complete = [], True
-    for pattern, limit in SECTIONS:
-        hits = [m.start() for m in re.finditer(r"item\s+\d+a?\.?\s*[:\-–—.]?\s*" + pattern, text, re.I)]
-        best = ""
-        for start in hits:                     # the table of contents gives a very short section
-            nxt = re.search(r"\bitem\s+\d+[a-c]?\.", text[start + 40:], re.I)
-            section = text[start:start + 40 + nxt.start()] if nxt else text[start:]
-            best = max(best, section, key=len)
+    headings, parts, complete = _headings(text), [], True
+    for title, limit in SECTIONS:
+        best = _section(text, headings, title)
+        if title == "management" and len(best) < SHORT:
+            starts = [m.start() for m in _PLAIN_HEADING.finditer(text)]      # a heading without "Item"
+            spans = [text[i:min((h[0] for h in headings if h[0] > i), default=len(text))] for i in starts]
+            best = max(spans, key=len, default="")
+            if len(best) < SHORT:                                     # not found: the start of the report instead
+                best, limit, complete = text, limit * 2 // 3, False
+        if title == "legal proceedings" and len(best) < SHORT:
+            note = _legal_note(text, best)
+            best = best + "\n" + note[:limit - len(best) - 1] if note else best
         if best:
             parts.append(best[:limit])
             complete = complete and len(best) <= limit
-    if not parts:
-        limit = sum(n for _, n in SECTIONS)
-        return text[:limit], len(text) <= limit
     return "\n\n".join(parts), complete
 
 
