@@ -135,7 +135,7 @@ NOTE = obj(summary=STR, changes=arr(STR), risks=arr(STR), one_offs=STR, dilution
            ripple_effects=STR, evidence=arr(obj(claim=STR, section=STR)))
 
 
-def read_report(c, filing, text, complete, previous, cfg):
+def read_report(c, filing, text, gaps, previous, cfg):
     prompt = (
         f"Les {filing['form']} fra {c['name']} ({c['ticker']}), levert {filing['filingDate']}. Finn det som betyr mest "
         "for verdien de neste årene: endret risiko, rettssaker, engangsposter, nye aksjer som vanner ut eierne, "
@@ -144,7 +144,7 @@ def read_report(c, filing, text, complete, previous, cfg):
            else "Det finnes ikke noe tidligere notat, så la changes bare gjelde det rapporten selv sier er endret. ")
         + "I evidence knytter du de viktigste påstandene til delen av rapporten de står i. Høyst fem punkter per liste, "
           "og høyst to setninger per punkt."
-        + ("" if complete else " Teksten er kuttet på slutten. Si det i summary.")
+        + (" Mangler i teksten du får: " + "; ".join(gaps) + ". Si det i summary, og ikke gjett på det som mangler." if gaps else "")
         + "\n\nNøkkeltall i millioner dollar:\n" + data(_figures(c))
         + ("\n\nNotat fra forrige rapport:\n" + data(previous) if previous else "")
         + "\n\nRapporten:\n" + data(text))

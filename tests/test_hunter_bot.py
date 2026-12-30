@@ -78,7 +78,7 @@ def test_reports_are_read_once_and_old_notes_are_used_when_the_money_is_spent(wo
     filing, read = {"accessionNumber": "1", "form": "10-Q", "filingDate": "2027-01-01"}, []
     monkeypatch.setattr(sec, "submissions", lambda c: None)
     monkeypatch.setattr(sec, "filings", lambda *a: [dict(filing)])
-    monkeypatch.setattr(sec, "report_text", lambda *a: ("x", True))
+    monkeypatch.setattr(sec, "report_text", lambda *a: ("x", []))
     monkeypatch.setattr(ai, "read_report", lambda c, *a: read.append(c["ticker"]) or {"summary": "s"})
     monkeypatch.setattr(ai, "score", lambda cs, notes, c: notes)
     cs = [{"ticker": t, "cik": 1} for t in ("A", "B", "C", "D")]

@@ -96,7 +96,7 @@ FLOWS = {
 DEBT = [["LongTermDebt", "ShortTermBorrowings"], ["LongTermDebtNoncurrent", "LongTermDebtCurrent", "ShortTermBorrowings"],
         ["LongTermDebtNoncurrent", "DebtCurrent"], ["DebtInstrumentCarryingAmount"], ["DebtLongtermAndShorttermCombinedAmount"],
         ["LongTermDebtAndCapitalLeaseObligations", "LongTermDebtAndCapitalLeaseObligationsCurrent"],
-        ["ConvertibleNotesPayable"], ["ConvertibleDebtNoncurrent", "ConvertibleDebtCurrent"], ["SeniorNotes"],
+        ["ConvertibleNotesPayable"], ["ConvertibleLongTermNotesPayable", "ConvertibleNotesPayableCurrent"], ["ConvertibleDebtNoncurrent", "ConvertibleDebtCurrent"], ["SeniorNotes"],
         ["LongTermLineOfCredit"], ["LineOfCredit"], ["SeniorLongTermNotes"], ["NotesPayable"]]
 MAX_AGE = 200   # days since the last balance date
 
@@ -311,59 +311,108 @@ def _archive(cik, filing, document=None):
 
 # Section and the most characters read from it. About 13,000 tokens in all, to keep the cost down.
 SECTIONS = [("management", 30_000), ("risk factors", 14_000), ("legal proceedings", 6_000)]
+NAMES = {"management": "ledelsens gjennomgang", "risk factors": "delen om risiko", "legal proceedings": "delen om rettssaker"}
 _TITLES = (r"(?:condensed |consolidated |unaudited |interim )*financial statements|management.{0,3}s discussion|"
            r"quantitative and qualitative|controls and procedures|legal proceedings|risk factors|unregistered sales|"
            r"issuer purchases|defaults upon|mine safety|other information|exhibits|business|properties|"
            r"unresolved staff|cybersecurity|market for|\[?reserved|selected financial|changes in and disagreements|"
            r"disclosure regarding|directors|executive compensation|security ownership|certain relationships|principal account")
-# "Item 2.", "ITEM 2 -", "Item 2:" and "...10Item 1A." are all in use, so the title decides
-_HEADING = re.compile(r"items? ?\d+[abc]? ?[*.:\-\u2013\u2014]* ?(" + _TITLES + ")", re.I)
-_REFERENCE = re.compile(r"([\"\u201c\u2018'(]|\b(see|in|under|to|this|of|and|also|with|our|the)|part i+ ?[,\u2014\u2013-]) ?$", re.I)
-_PLAIN_HEADING = re.compile(r"MANAGEMENT.{0,3}S DISCUSSION AND ANALYSIS")
-SHORT = 1_500      # a shorter section only refers to another place
+# "Item 2.", "ITEM 2 -", "Item 2. -" and "...10Item 1A." are all in use, so the title decides
+_HEADING = re.compile(r"items? ?\d+[abc]?[ *.:\-\u2013\u2014]*(" + _TITLES + ")", re.I)
+_REFERENCE = re.compile(r"((?<![.,;])\"|[\u201c\u2018'(]|\b(see|in|under|to|this|of|and|also|with|our|the)|part [i1]+ ?[,\u2014\u2013-]"
+                        r"|[\"\u201c\u2018'(]part [i1]+[.:]?) ?$", re.I)
+# a heading without "Item": in capitals, or else with the full title
+_PLAIN_HEADINGS = [re.compile(r"MANAGEMENT.{0,3}S DISCUSSION AND ANALYSIS"),
+                   re.compile(r"Management.{0,3}s Discussion and Analysis of Financial Condition")]
+_LEGAL_HEADING = re.compile(r"(?:Commitments,? (?:and )?[Cc]ontingen|Contingenc|Legal (?:[Pp]roceeding|[Mm]atter|[Cc]ontingenc|and )|Litigation|Lawsuits|"
+                            r"COMMITMENTS,? (?:AND )?CONTINGEN|CONTINGENC|LEGAL |LITIGATION)")
+_LEGAL_WORDS = re.compile(r"lawsuit|litigation|plaintiff|defendant|complaint|court|alleg|class action|settlement|arbitrat|claims|"
+                          r"legal (?:proceeding|matter|action)", re.I)
+_MENTION_BEFORE = re.compile(r"((?-i:(?:^|[^A-Za-z])[a-z]+,? )|\b(?:see|in|to|of|and|refer to) (?:foot)?note \(?\w{1,2}\)?[ ,.:\u2013\u2014-]*)$", re.I)
+_MENTION_AFTER = re.compile(r"(?-i:[a-z]*|[A-Z]*)( ?\(| ?[\u2013-] ?see|, (?:to|of|in)\b| reform| accrual| settlement| expense| cost| to (?:the|our)|(?:stock|share)?holders|equity)", re.I)
+SHORT = 1_500           # a shorter section only refers to another place
+SHORT_MANAGEMENT = 8_000
+
+
+def _is_reference(text, start, end):
+    return bool(_REFERENCE.search(text[max(0, start - 20):start])) or text[end:end + 1] in ("\u201d", '"')
 
 
 def _headings(text):
-    return [(m.start(), m.group(1).lower()) for m in _HEADING.finditer(text)
-            if not _REFERENCE.search(text[max(0, m.start() - 12):m.start()])]
+    out = []
+    for m in _HEADING.finditer(text):
+        title = m.group(1).lower()
+        # some reports repeat the heading at the top of every page
+        if not _is_reference(text, m.start(), m.end()) and not (out and out[-1][1][:10] == title[:10]):
+            out.append((m.start(), title))
+    return out
 
 
-def _section(text, headings, title):
-    """The longest section with the title. The table of contents gives a very short one."""
+def _spans(text, headings, title):
     ends = [h[0] for h in headings[1:]] + [len(text)]
-    return max((text[start:end] for (start, name), end in zip(headings, ends) if name.startswith(title)),
-               key=len, default="")
+    return [(start, end) for (start, name), end in zip(headings, ends) if name.startswith(title)]
 
 
-def _legal_note(text, section):
-    """Lawsuits are often described in a note that the section only names."""
-    ref = re.search(r"\bnote (\d{1,2}|[A-Z])\b", section, re.I)
-    if not ref:
-        return ""
-    hits = [m.start() for m in re.finditer(rf"(?:\bnote |\()?\b{ref.group(1)} ?[.:\-\u2013\u2014)]+ ?(?=[^.]{{0,40}}"
-                                           r"(?:contingenc|legal|litigation|commitments))", text, re.I)]
-    hits = [h for h in hits if not _REFERENCE.search(text[max(0, h - 12):h])]
-    return text[hits[0]:] if hits else ""       # later mentions refer back to the note
+def _longest(text, spans):
+    """The table of contents gives a very short section, so the longest one is right."""
+    start, end = max(spans, key=lambda s: s[1] - s[0], default=(0, 0))
+    return text[start:end]
+
+
+def _plain_management(text, headings):
+    for pattern in _PLAIN_HEADINGS:
+        starts = [m.start() for m in pattern.finditer(text) if not _is_reference(text, m.start(), m.end())]
+        stops = sorted(starts + [h[0] for h in headings]) + [len(text)]
+        best = _longest(text, [(i, min(e for e in stops if e > i)) for i in starts])
+        if len(best) >= SHORT:
+            return best
+    return ""
+
+
+def _legal_note(text, headings, limit):
+    """Lawsuits are often described in a note to the accounts. The place after a fitting heading
+    with the most words about lawsuits, outside the sections that only mention them. With equal
+    places the last one is best, since it has less about other matters in front."""
+    outside = [s for t in ("management", "risk factors", "legal proceedings", "business") for s in _spans(text, headings, t)]
+    best, most = "", 1
+    for m in _LEGAL_HEADING.finditer(text):
+        if (_is_reference(text, m.start(), m.end()) or _MENTION_BEFORE.search(text[max(0, m.start() - 30):m.start()])
+                or _MENTION_AFTER.match(text, m.end()) or any(a <= m.start() < b for a, b in outside)):
+            continue
+        words = len(_LEGAL_WORDS.findall(text, m.start(), m.start() + limit))
+        if words >= most:
+            best, most = text[m.start():m.start() + limit], words
+    return best
 
 
 def relevant_text(text):
-    """The sections about results, risk and lawsuits. Returns (text, complete)."""
-    headings, parts, complete = _headings(text), [], True
+    """(text, gaps): the sections about results, risk and lawsuits, and what is cut or was not found."""
+    headings, parts, gaps = _headings(text), [], []
     for title, limit in SECTIONS:
-        best = _section(text, headings, title)
-        if title == "management" and len(best) < SHORT:
-            starts = [m.start() for m in _PLAIN_HEADING.finditer(text)]      # a heading without "Item"
-            spans = [text[i:min((h[0] for h in headings if h[0] > i), default=len(text))] for i in starts]
-            best = max(spans, key=len, default="")
-            if len(best) < SHORT:                                     # not found: the start of the report instead
-                best, limit, complete = text, limit * 2 // 3, False
+        name = NAMES[title]
+        best = _longest(text, _spans(text, headings, title))
+        if title == "management":
+            if len(best) < SHORT:
+                best = _plain_management(text, headings)
+            if not best:
+                gaps.append(f"{name} ble ikke funnet, så du får begynnelsen av rapporten i stedet")
+                parts.append(text[:limit * 2 // 3])
+                continue
+            if len(best) < SHORT_MANAGEMENT:
+                gaps.append(f"{name} er uvanlig kort og kan være ufullstendig")
         if title == "legal proceedings" and len(best) < SHORT:
-            note = _legal_note(text, best)
-            best = best + "\n" + note[:limit - len(best) - 1] if note else best
+            best = (best + "\n" + _legal_note(text, headings, limit - len(best) - 1)).strip()
+        if not best:
+            gaps.append(f"{name} ble ikke funnet")
+        elif len(best) > limit:
+            gaps.append(f"{name} er kuttet på slutten")
         if best:
             parts.append(best[:limit])
-            complete = complete and len(best) <= limit
-    return "\n\n".join(parts), complete
+    return "\n\n".join(parts), gaps
+
+
+def clean(text):
+    return re.sub(r"\s+", " ", re.sub("[\u200b\u2060\ufeff\u00ad]", "", text).replace("\u2011", "-").replace("\u2010", "-"))
 
 
 def report_text(cik, filing):
@@ -372,7 +421,7 @@ def report_text(cik, filing):
     tree = html.fromstring(_get(_archive(cik, filing)).content)
     for bad in tree.xpath("//script|//style|//*[contains(@style,'display:none')]"):
         bad.drop_tree()
-    return relevant_text(re.sub(r"\s+", " ", tree.text_content()))
+    return relevant_text(clean(tree.text_content()))
 
 
 def insider_purchases(cik, sub, since):

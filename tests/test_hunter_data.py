@@ -100,34 +100,51 @@ def test_requirements(change, price, value, sector, sic, word):
 
 
 TOC = "Item 2 \u2013 Management\u2019s Discussion and Analysis36Item 3 \u2013 Quantitative and Qualitative52Item 1A \u2013 Risk Factors54Item 6 \u2013 Exhibits55"
-MDA = "Sales fell in Europe. See Item 1A, \u201cRisk Factors,\u201d in our report. This Item 2, \u201cManagement\u2019s Discussion\u201d counts. " * 30
+MDA = "Sales fell in Europe. See Item 1A, \u201cRisk Factors,\u201d in our report. This Item 2, \u201cManagement\u2019s Discussion\u201d counts. " * 80
 
 
 @pytest.mark.parametrize("mda, risk", [
     ("Table of ContentsITEM 2 \u2014 MANAGEMENT\u2019S DISCUSSION AND ANALYSIS ", "ITEM 1A \u2014 RISK FACTORS "),
     ("27Item 2:MANAGEMENT\u2019S DISCUSSION AND ANALYSIS ", "10Item 1A. RISK FACTORS"),
     ("Item 7.MANAGEMENT'S DISCUSSION AND ANALYSIS ", "Item 1A.Risk Factors: "),
+    ("Item 2. Management's Discussion and Analysis ", 'See "Note 18."Item 1A. Risk Factors '),
+    ("Item 2. \u2013 Management's Discussion and Analysis ", "Item 1A. \u2013 Risk Factors "),
     ("THE BUCKLE, INC.MANAGEMENT'S DISCUSSION AND ANALYSIS OFFINANCIAL CONDITION ", "Item 1A. Risk Factors "),
+    ("Part I \u2013 Financial InformationManagement's Discussion and Analysis of Financial Condition ", "Item 1A. Risk Factors "),
 ])
 def test_report_text_finds_the_sections_whatever_the_heading_looks_like(mda, risk):
     text = (TOC + " BALANCE SHEET " + "1 " * 3000 + mda + MDA + "Item 3. Quantitative and Qualitative none "
-            + risk + "We depend on one customer. " + "Item 2. Unregistered Sales none")
-    got, complete = sec.relevant_text(text)
-    assert got.count("Sales fell") == 30 and got.count("one customer") == 1 and complete and "BALANCE" not in got
+            + risk + "We depend on one customer. " + "Item 2. Unregistered Sales none Item 1. Legal Proceedings None. Item 6. Exhibits")
+    got, gaps = sec.relevant_text(text)
+    assert got.count("Sales fell") == 80 and got.count("one customer") == 1 and gaps == [] and "BALANCE" not in got
 
 
-@pytest.mark.parametrize("number", ["6.", "(6)", "Note 6 \u2013", "NOTE 6."])
-def test_report_text_follows_the_reference_to_the_note_about_lawsuits(number):
-    text = ("Total debt, see Note 6 \u2013 Contingencies. " + number + " Commitments and Contingencies A patent case may cost $20 million. 7. Leases none "
-            + "Item 2. Management's Discussion and Analysis " + MDA
-            + "Item 1. Legal Proceedings See \u201cContingencies\u201d in Note 6, Commitments and Contingencies, above. Item 6. Exhibits")
+@pytest.mark.parametrize("between", [
+    "12Item 2. Management's Discussion and Analysis (Continued) ",                 # repeated on every page
+    "as included in \u201cPART 1, ITEM 1. Financial Statements\u201d of this report. ",
+    'please see "Part I. Item 1A. Risk Factors" and the rest. ',
+])
+def test_report_text_is_not_ended_by_a_repeated_heading_or_a_reference(between):
+    text = "Item 2. Management's Discussion and Analysis " + MDA + between + MDA + "Item 3. Quantitative and Qualitative none"
+    assert sec.relevant_text(text)[0].count("Sales fell") == 160
+
+
+@pytest.mark.parametrize("heading", ["6. Commitments and Contingencies ", "(6) COMMITMENTS AND CONTINGENCIES", "NOTE 6 CONTINGENCIES",
+                                     "Note 6\u2014Commitments and contingenciesLegal proceedings", "NOTE F - LITIGATION "])
+def test_report_text_includes_the_note_about_lawsuits(heading):
+    text = ("Total debt 5 Commitments and contingencies (Note 6) See Note 6 \u2013 Contingencies. Purchase plans. " + heading
+            + "A patent lawsuit in the district court may cost $20 million. 7. Leases none Item 2. Management's Discussion and Analysis "
+            + MDA + "Litigation may hurt the court case. Item 1. Legal Proceedings See \u201cContingencies\u201d in Note 6, Commitments "
+            "and Contingencies, above. Item 6. Exhibits")
     got = sec.relevant_text(text)[0]
-    assert "patent case" in got and "Total debt" not in got
+    assert "patent lawsuit" in got and "Total debt" not in got and "Purchase plans" not in got
 
 
-def test_report_without_known_sections_is_marked_incomplete():
-    got, complete = sec.relevant_text("Something else entirely. " * 200)
-    assert got and not complete
+def test_what_is_missing_from_the_report_is_listed():
+    text, gaps = sec.relevant_text("Something else entirely. " * 200)
+    assert text and [g.split(" ble ")[0] for g in gaps] == list(sec.NAMES.values())
+    short = sec.relevant_text("Item 2. Management's Discussion and Analysis " + MDA[:3000] + "Item 1A. Risk Factors " + "x" * 15_000)[1]
+    assert "uvanlig kort" in short[0] and "kuttet" in short[1] and "rettssaker ble ikke funnet" in short[2]
 
 
 def test_a_company_with_figures_older_than_its_newest_report_is_left_out(monkeypatch):
@@ -143,6 +160,11 @@ def test_a_company_with_figures_older_than_its_newest_report_is_left_out(monkeyp
     got = universe.examine({t: {"name": t, "sector": "Industrials", "cik": n} for t, n in (("OLD", 1), ("OK", 2))},
                            "2026-12-29", RULES)
     assert got["OLD"]["fails"] == ["tallene er eldre enn siste rapport"] and got["OK"]["fails"] == []
+
+    # most of the last checks fail: stop and try again later, instead of a month with few candidates
+    monkeypatch.setattr(sec, "submissions", MagicMock(side_effect=sec.SecError("nede")))
+    with pytest.raises(sec.SecError, match="2 av 2"):
+        universe.examine({t: {"name": t, "sector": "Industrials", "cik": n} for t, n in (("OLD", 1), ("OK", 2))}, "2026-12-29", RULES)
 
 
 def test_texts_need_a_contact_address(monkeypatch):

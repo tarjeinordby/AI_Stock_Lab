@@ -354,9 +354,9 @@ def score_candidates(cfg, companies):
             if old and old["filing"] == f["accessionNumber"]:
                 continue
             common.check_budget("ai", 0.40, cap)
-            text, complete = sec.report_text(c["cik"], f)
-            note = ai.read_report(c, f, text, complete, old and old["note"], cfg["ai"])
-            notes[t] = {"filing": f["accessionNumber"], "form": f["form"], "filed": f["filingDate"], "note": note}
+            text, gaps = sec.report_text(c["cik"], f)
+            note = ai.read_report(c, f, text, gaps, old and old["note"], cfg["ai"])
+            notes[t] = {"filing": f["accessionNumber"], "form": f["form"], "filed": f["filingDate"], "gaps": gaps, "note": note}
             common.save("notes.json", notes)
         except (sec.SecError, common.BudgetError) as exc:
             unread.append(f"{t} ({exc})")
