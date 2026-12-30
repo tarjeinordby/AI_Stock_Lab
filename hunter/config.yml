@@ -1,5 +1,5 @@
 # Rules for jegerboten. Changing a rule restarts the measurement (see README.md).
-enabled: false          # nothing runs until this is true
+enabled: true           # started 2026-12-30
 ai_enabled: false       # false = trial with random picks also in the main bot
 start_cash: 10000
 cost_per_trade: 0.0025

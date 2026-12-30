@@ -1,6 +1,6 @@
 name: Jegerboten
 
-# Gjør ingenting før enabled er satt til true i hunter/config.yml.
+# Kjører bare når enabled er true i hunter/config.yml.
 on:
   schedule:
     # Etter stengetid. De to neste er reserver og gjør bare noe hvis dagen ikke er ferdig.

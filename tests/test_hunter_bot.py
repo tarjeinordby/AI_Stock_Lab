@@ -268,8 +268,9 @@ def test_start_needs_a_clear_choice_and_keeps_the_trial(world, cfg, tmp_path):
     assert list((tmp_path / "archive").glob("*/trades.jsonl"))
 
 
-def test_nothing_runs_until_it_is_switched_on(monkeypatch):
-    assert common.config()["enabled"] is False
+def test_nothing_runs_when_it_is_switched_off(monkeypatch):
+    assert common.config()["ai_enabled"] is False       # the trial buys at random
+    monkeypatch.setattr(common, "config", lambda: {"enabled": False})
     monkeypatch.setattr(bot, "run_daily", lambda c: pytest.fail("skulle ikke kjørt"))
     bot.main(["daily"])
 

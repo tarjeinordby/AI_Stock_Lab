@@ -28,6 +28,8 @@ concurrency:
 
 jobs:
   execute:
+    # STOPPET 30. desember 2026: jegerboten har tatt over. Fjern linjen under for å starte igjen.
+    if: github.event_name != 'schedule'
     runs-on: ubuntu-latest
 
     env:

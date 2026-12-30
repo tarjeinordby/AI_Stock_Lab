@@ -2,7 +2,7 @@
 
 Kjøper aksjer med lekepenger og måler om AI-valg slår tilfeldige valg.
 
-**Avslått** til `enabled: true` i `config.yml`. AI er i tillegg avslått til `ai_enabled: true`. Alle regler og grenser står i den filen.
+**Startet** 30. desember 2026 som prøvekjøring med tilfeldige valg. `enabled: false` i `config.yml` stopper boten. AI er avslått til `ai_enabled: true`. Alle regler og grenser står i den filen.
 
 ## Hvordan den virker
 
