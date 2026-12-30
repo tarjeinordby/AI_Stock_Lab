@@ -1,0 +1,7147 @@
+{
+ "A": {
+  "cik": 1090872,
+  "market_cap": 52118136096.34827,
+  "sector": "Health Care"
+ },
+ "AA": {
+  "cik": 1675149,
+  "market_cap": 9426363958.868362,
+  "sector": "Materials"
+ },
+ "AAL": {
+  "cik": 6201,
+  "market_cap": 8064066392.333775,
+  "sector": "Industrials"
+ },
+ "AAMI": {
+  "cik": 1748824,
+  "market_cap": 2884237018.2644653,
+  "sector": "Financials"
+ },
+ "AAON": {
+  "cik": 824142,
+  "market_cap": 6991173616.637726,
+  "sector": "Industrials"
+ },
+ "AAP": {
+  "cik": 1158449,
+  "market_cap": 2232383944.7021484,
+  "sector": "Consumer Discretionary"
+ },
+ "AAPL": {
+  "cik": 320193,
+  "market_cap": 4990351210102.6,
+  "sector": "Information Technology"
+ },
+ "AAT": {
+  "cik": 1500217,
+  "market_cap": 1214541788.861761,
+  "sector": "Real Estate"
+ },
+ "ABBV": {
+  "cik": 1551152,
+  "market_cap": 521517530026.38324,
+  "sector": "Health Care"
+ },
+ "ABCB": {
+  "cik": 351569,
+  "market_cap": 4637872013.339058,
+  "sector": "Financials"
+ },
+ "ABG": {
+  "cik": 1144980,
+  "market_cap": 3713185405.105591,
+  "sector": "Consumer Discretionary"
+ },
+ "ABM": {
+  "cik": 771497,
+  "market_cap": 3161031514.3185425,
+  "sector": "Industrials"
+ },
+ "ABNB": {
+  "cik": 1559720,
+  "market_cap": 109271997070.3125,
+  "sector": "Consumer Discretionary"
+ },
+ "ABT": {
+  "cik": 1800,
+  "market_cap": 185283118288.99295,
+  "sector": "Health Care"
+ },
+ "ACAD": {
+  "cik": 1070494,
+  "market_cap": 3173140031.406433,
+  "sector": "Health Care"
+ },
+ "ACGL": {
+  "cik": 947484,
+  "market_cap": 33717914898.934692,
+  "sector": "Financials"
+ },
+ "ACHC": {
+  "cik": 1520697,
+  "market_cap": 3431400329.1644096,
+  "sector": "Health Care"
+ },
+ "ACI": {
+  "cik": 1646972,
+  "market_cap": 5090619673.280159,
+  "sector": "Consumer Staples"
+ },
+ "ACIW": {
+  "cik": 935036,
+  "market_cap": 4416575330.341675,
+  "sector": "Information Technology"
+ },
+ "ACLS": {
+  "cik": 1113232,
+  "market_cap": 2937967723.1253433,
+  "sector": "Information Technology"
+ },
+ "ACM": {
+  "cik": 868857,
+  "market_cap": 10434902992.737968,
+  "sector": "Industrials"
+ },
+ "ACMR": {
+  "cik": 1680062,
+  "market_cap": 2586924190.457527,
+  "sector": "Information Technology"
+ },
+ "ACN": {
+  "cik": 1467373,
+  "market_cap": 138785169213.99234,
+  "sector": "Information Technology"
+ },
+ "ACT": {
+  "cik": 1823529,
+  "market_cap": 5639833193.070946,
+  "sector": "Financials"
+ },
+ "ADAM": {
+  "cik": 1273685,
+  "market_cap": 419917077.5121317,
+  "sector": "Real Estate"
+ },
+ "ADBE": {
+  "cik": 796343,
+  "market_cap": 79789889862.06055,
+  "sector": "Information Technology"
+ },
+ "ADC": {
+  "cik": 917251,
+  "market_cap": 9613165101.182632,
+  "sector": "Real Estate"
+ },
+ "ADEA": {
+  "cik": 1803696,
+  "market_cap": 1939158013.0884933,
+  "sector": "Information Technology"
+ },
+ "ADI": {
+  "cik": 6281,
+  "market_cap": 173107075828.77527,
+  "sector": "Information Technology"
+ },
+ "ADIG": {
+  "cik": 2105139,
+  "market_cap": 788142338.6522436,
+  "sector": "Information Technology"
+ },
+ "ADM": {
+  "cik": 7084,
+  "market_cap": 29778263698.20099,
+  "sector": "Consumer Staples"
+ },
+ "ADMA": {
+  "cik": 1368514,
+  "market_cap": 3003908418.5969267,
+  "sector": "Health Care"
+ },
+ "ADNT": {
+  "cik": 1670541,
+  "market_cap": 1091197433.2521667,
+  "sector": "Consumer Discretionary"
+ },
+ "ADP": {
+  "cik": 8670,
+  "market_cap": 126859885284.91113,
+  "sector": "Industrials"
+ },
+ "ADSK": {
+  "cik": 769397,
+  "market_cap": 45797438476.5625,
+  "sector": "Information Technology"
+ },
+ "ADUS": {
+  "cik": 1468328,
+  "market_cap": 2201526313.832184,
+  "sector": "Health Care"
+ },
+ "AEE": {
+  "cik": 1002910,
+  "market_cap": 30253430131.33658,
+  "sector": "Utilities"
+ },
+ "AEIS": {
+  "cik": 927003,
+  "market_cap": 8821025591.817535,
+  "sector": "Information Technology"
+ },
+ "AEO": {
+  "cik": 919012,
+  "market_cap": 3266269320.405407,
+  "sector": "Consumer Discretionary"
+ },
+ "AESI": {
+  "cik": 1984060,
+  "market_cap": 754051959.630897,
+  "sector": "Energy"
+ },
+ "AFG": {
+  "cik": 1042046,
+  "market_cap": 12231572497.956131,
+  "sector": "Financials"
+ },
+ "AFL": {
+  "cik": 4977,
+  "market_cap": 58012462520.22629,
+  "sector": "Financials"
+ },
+ "AGCO": {
+  "cik": 880266,
+  "market_cap": 6855091889.44725,
+  "sector": "Industrials"
+ },
+ "AGNC": {
+  "cik": 1423689,
+  "market_cap": 10381515496.38171,
+  "sector": "Financials"
+ },
+ "AGNT": {
+  "cik": 1495932,
+  "market_cap": 388725046.3208127,
+  "sector": "Real Estate"
+ },
+ "AGO": {
+  "cik": 1273813,
+  "market_cap": 2879378706.4966736,
+  "sector": "Financials"
+ },
+ "AGX": {
+  "cik": 100591,
+  "market_cap": 5012392010.669617,
+  "sector": "Industrials"
+ },
+ "AGYS": {
+  "cik": 78749,
+  "market_cap": 3015705160.902977,
+  "sector": "Information Technology"
+ },
+ "AHCO": {
+  "cik": 1725255,
+  "market_cap": 1064897740.4401436,
+  "sector": "Health Care"
+ },
+ "AHR": {
+  "cik": 1632970,
+  "market_cap": 15226009965.16333,
+  "sector": "Real Estate"
+ },
+ "AIG": {
+  "cik": 5272,
+  "market_cap": 40241227134.29491,
+  "sector": "Financials"
+ },
+ "AIN": {
+  "cik": 819793,
+  "market_cap": 1744895960.9985352,
+  "sector": "Industrials"
+ },
+ "AIR": {
+  "cik": 1750,
+  "market_cap": 4348209758.2463,
+  "sector": "Industrials"
+ },
+ "AIT": {
+  "cik": 109563,
+  "market_cap": 10674789704.158142,
+  "sector": "Industrials"
+ },
+ "AIZ": {
+  "cik": 1267238,
+  "market_cap": 15018872242.901825,
+  "sector": "Financials"
+ },
+ "AJG": {
+  "cik": 354190,
+  "market_cap": 73935500244.14062,
+  "sector": "Financials"
+ },
+ "AKAM": {
+  "cik": 1086222,
+  "market_cap": 17595959350.0,
+  "sector": "Information Technology"
+ },
+ "AKR": {
+  "cik": 899629,
+  "market_cap": 2775267416.9587555,
+  "sector": "Real Estate"
+ },
+ "ALB": {
+  "cik": 915913,
+  "market_cap": 9630783848.917496,
+  "sector": "Materials"
+ },
+ "ALG": {
+  "cik": 897077,
+  "market_cap": 1713796243.0791016,
+  "sector": "Industrials"
+ },
+ "ALGM": {
+  "cik": 866291,
+  "market_cap": 6038331136.945709,
+  "sector": "Information Technology"
+ },
+ "ALGN": {
+  "cik": 1097149,
+  "market_cap": 10303796891.277405,
+  "sector": "Health Care"
+ },
+ "ALGT": {
+  "cik": 1362468,
+  "market_cap": 2253138170.3850174,
+  "sector": "Industrials"
+ },
+ "ALHC": {
+  "cik": 1832466,
+  "market_cap": 1458600662.2737436,
+  "sector": "Health Care"
+ },
+ "ALK": {
+  "cik": 766421,
+  "market_cap": 4071228012.316864,
+  "sector": "Industrials"
+ },
+ "ALKS": {
+  "cik": 1520262,
+  "market_cap": 11218587089.37973,
+  "sector": "Health Care"
+ },
+ "ALL": {
+  "cik": 899051,
+  "market_cap": 65509777154.541016,
+  "sector": "Financials"
+ },
+ "ALLE": {
+  "cik": 1579241,
+  "market_cap": 15481415429.857178,
+  "sector": "Industrials"
+ },
+ "ALLY": {
+  "cik": 40729,
+  "market_cap": 11277664900.109066,
+  "sector": "Financials"
+ },
+ "ALRM": {
+  "cik": 1459200,
+  "market_cap": 3165631024.1858215,
+  "sector": "Financials"
+ },
+ "ALSN": {
+  "cik": 1411207,
+  "market_cap": 10309451873.081818,
+  "sector": "Industrials"
+ },
+ "ALV": {
+  "cik": 1034670,
+  "market_cap": 8552234923.428307,
+  "sector": "Consumer Discretionary"
+ },
+ "AM": {
+  "cik": 1623925,
+  "market_cap": 10127098492.25998,
+  "sector": "Energy"
+ },
+ "AMAT": {
+  "cik": 6951,
+  "market_cap": 234595507986.7836,
+  "sector": "Information Technology"
+ },
+ "AMCR": {
+  "cik": 1748790,
+  "market_cap": 19076382393.36811,
+  "sector": "Materials"
+ },
+ "AMD": {
+  "cik": 2488,
+  "market_cap": 782239634385.0464,
+  "sector": "Information Technology"
+ },
+ "AME": {
+  "cik": 1037868,
+  "market_cap": 55396350456.43518,
+  "sector": "Industrials"
+ },
+ "AMG": {
+  "cik": 1004434,
+  "market_cap": 9501515233.838959,
+  "sector": "Financials"
+ },
+ "AMGN": {
+  "cik": 318154,
+  "market_cap": 257793005038.22296,
+  "sector": "Health Care"
+ },
+ "AMH": {
+  "cik": 1562401,
+  "market_cap": 12167678035.354202,
+  "sector": "Real Estate"
+ },
+ "AMKR": {
+  "cik": 1047127,
+  "market_cap": 7493780058.640749,
+  "sector": "Information Technology"
+ },
+ "AMN": {
+  "cik": 1142750,
+  "market_cap": 1219744621.156723,
+  "sector": "Health Care"
+ },
+ "AMP": {
+  "cik": 820027,
+  "market_cap": 41624843589.87027,
+  "sector": "Financials"
+ },
+ "AMPH": {
+  "cik": 1297184,
+  "market_cap": 1277005513.5387077,
+  "sector": "Health Care"
+ },
+ "AMR": {
+  "cik": 1704715,
+  "market_cap": 1917286982.1351013,
+  "sector": "Materials"
+ },
+ "AMRX": {
+  "cik": 1723128,
+  "market_cap": 7790508766.014252,
+  "sector": "Health Care"
+ },
+ "AMSF": {
+  "cik": 1018979,
+  "market_cap": 327293112.7120857,
+  "sector": "Financials"
+ },
+ "AMT": {
+  "cik": 1053507,
+  "market_cap": 93165460280.89119,
+  "sector": "Real Estate"
+ },
+ "AMTM": {
+  "cik": 2011286,
+  "market_cap": 5929678237.451534,
+  "sector": "Industrials"
+ },
+ "AMZN": {
+  "cik": 1018724,
+  "market_cap": 2962691658863.886,
+  "sector": "Consumer Discretionary"
+ },
+ "AN": {
+  "cik": 350698,
+  "market_cap": 5719938322.552734,
+  "sector": "Consumer Discretionary"
+ },
+ "ANDE": {
+  "cik": 821026,
+  "market_cap": 1420222389.8015404,
+  "sector": "Consumer Staples"
+ },
+ "ANET": {
+  "cik": 1596532,
+  "market_cap": 294018992943.4392,
+  "sector": "Information Technology"
+ },
+ "ANF": {
+  "cik": 1018840,
+  "market_cap": 7904256133.841995,
+  "sector": "Consumer Discretionary"
+ },
+ "ANIP": {
+  "cik": 1023024,
+  "market_cap": 1689827473.8616943,
+  "sector": "Health Care"
+ },
+ "AON": {
+  "cik": 315293,
+  "market_cap": 70234630524.99072,
+  "sector": "Financials"
+ },
+ "AORT": {
+  "cik": 784199,
+  "market_cap": 1000678234.8870926,
+  "sector": "Health Care"
+ },
+ "AOS": {
+  "cik": 91142,
+  "market_cap": 8498723567.208435,
+  "sector": "Industrials"
+ },
+ "AOSL": {
+  "cik": 1387467,
+  "market_cap": 731486446.5591431,
+  "sector": "Information Technology"
+ },
+ "APA": {
+  "cik": 1841666,
+  "market_cap": 14474441580.479202,
+  "sector": "Energy"
+ },
+ "APAM": {
+  "cik": 1517302,
+  "market_cap": 2109956201.982605,
+  "sector": "Financials"
+ },
+ "APD": {
+  "cik": 2969,
+  "market_cap": 66155532642.68524,
+  "sector": "Materials"
+ },
+ "APG": {
+  "cik": 1796209,
+  "market_cap": 19906348768.933613,
+  "sector": "Industrials"
+ },
+ "APH": {
+  "cik": 820313,
+  "market_cap": 193540685133.4116,
+  "sector": "Information Technology"
+ },
+ "APLE": {
+  "cik": 1418121,
+  "market_cap": 4474144829.132004,
+  "sector": "Real Estate"
+ },
+ "APO": {
+  "cik": 1858681,
+  "market_cap": 68938909769.14008,
+  "sector": "Financials"
+ },
+ "APOG": {
+  "cik": 6845,
+  "market_cap": 903316735.2047539,
+  "sector": "Industrials"
+ },
+ "APP": {
+  "cik": 1751008,
+  "market_cap": 166373317082.33643,
+  "sector": "Communication Services"
+ },
+ "APPF": {
+  "cik": 1433195,
+  "market_cap": 7384265345.214844,
+  "sector": "Information Technology"
+ },
+ "APTV": {
+  "cik": 1521332,
+  "market_cap": 7566836382.338646,
+  "sector": "Consumer Discretionary"
+ },
+ "AR": {
+  "cik": 1433270,
+  "market_cap": 10304412565.673828,
+  "sector": "Energy"
+ },
+ "ARCB": {
+  "cik": 894405,
+  "market_cap": 2826305825.888977,
+  "sector": "Industrials"
+ },
+ "ARLO": {
+  "cik": 1736946,
+  "market_cap": 1577482638.853979,
+  "sector": "Information Technology"
+ },
+ "ARMK": {
+  "cik": 1584509,
+  "market_cap": 16053178676.619473,
+  "sector": "Consumer Discretionary"
+ },
+ "AROC": {
+  "cik": 1389050,
+  "market_cap": 4985315410.713806,
+  "sector": "Energy"
+ },
+ "ARR": {
+  "cik": 1428205,
+  "market_cap": 1751301984.3079948,
+  "sector": "Real Estate"
+ },
+ "ARW": {
+  "cik": 7536,
+  "market_cap": 8741899239.247131,
+  "sector": "Information Technology"
+ },
+ "ARWR": {
+  "cik": 879407,
+  "market_cap": 6174954457.862091,
+  "sector": "Health Care"
+ },
+ "ASB": {
+  "cik": 7789,
+  "market_cap": 4785637597.519352,
+  "sector": "Financials"
+ },
+ "ASH": {
+  "cik": 1674862,
+  "market_cap": 3290873657.273941,
+  "sector": "Materials"
+ },
+ "ASO": {
+  "cik": 1817358,
+  "market_cap": 3541737426.681961,
+  "sector": "Consumer Discretionary"
+ },
+ "ASTE": {
+  "cik": 792987,
+  "market_cap": 842233328.419342,
+  "sector": "Industrials"
+ },
+ "ASTH": {
+  "cik": 1083446,
+  "market_cap": 1662283927.8564835,
+  "sector": "Health Care"
+ },
+ "ATEN": {
+  "cik": 1580808,
+  "market_cap": 3407317156.1151505,
+  "sector": "Information Technology"
+ },
+ "ATI": {
+  "cik": 1018963,
+  "market_cap": 30227341631.847977,
+  "sector": "Industrials"
+ },
+ "ATMU": {
+  "cik": 1921963,
+  "market_cap": 4273794658.525799,
+  "sector": "Industrials"
+ },
+ "ATO": {
+  "cik": 731802,
+  "market_cap": 28326461220.354935,
+  "sector": "Utilities"
+ },
+ "ATR": {
+  "cik": 896622,
+  "market_cap": 8587305197.979126,
+  "sector": "Materials"
+ },
+ "AUB": {
+  "cik": 883948,
+  "market_cap": 4572399278.840836,
+  "sector": "Financials"
+ },
+ "AVA": {
+  "cik": 104918,
+  "market_cap": 3066325076.8009033,
+  "sector": "Utilities"
+ },
+ "AVAV": {
+  "cik": 1368622,
+  "market_cap": 6516352043.353409,
+  "sector": "Industrials"
+ },
+ "AVGO": {
+  "cik": 1730168,
+  "market_cap": 1903926941626.2734,
+  "sector": "Information Technology"
+ },
+ "AVNT": {
+  "cik": 1122976,
+  "market_cap": 3769836415.2393036,
+  "sector": "Materials"
+ },
+ "AVPT": {
+  "cik": 1777921,
+  "market_cap": 4079689296.9875793,
+  "sector": "Information Technology"
+ },
+ "AVT": {
+  "cik": 8858,
+  "market_cap": 6262187760.480499,
+  "sector": "Information Technology"
+ },
+ "AVTR": {
+  "cik": 1722482,
+  "market_cap": 9574710893.516972,
+  "sector": "Health Care"
+ },
+ "AVY": {
+  "cik": 8818,
+  "market_cap": 13334564383.298859,
+  "sector": "Materials"
+ },
+ "AWI": {
+  "cik": 7431,
+  "market_cap": 7462749217.076614,
+  "sector": "Industrials"
+ },
+ "AWK": {
+  "cik": 1410636,
+  "market_cap": 30656144897.21768,
+  "sector": "Utilities"
+ },
+ "AWR": {
+  "cik": 1056903,
+  "market_cap": 3472477218.0516663,
+  "sector": "Utilities"
+ },
+ "AX": {
+  "cik": 1299709,
+  "market_cap": 4561503842.020721,
+  "sector": "Financials"
+ },
+ "AXON": {
+  "cik": 1069183,
+  "market_cap": 34985936454.180664,
+  "sector": "Industrials"
+ },
+ "AXP": {
+  "cik": 4962,
+  "market_cap": 205095030402.94067,
+  "sector": "Financials"
+ },
+ "AXTA": {
+  "cik": 1616862,
+  "market_cap": 8103747503.062759,
+  "sector": "Materials"
+ },
+ "AYI": {
+  "cik": 1144215,
+  "market_cap": 9380814902.652924,
+  "sector": "Industrials"
+ },
+ "AZO": {
+  "cik": 866787,
+  "market_cap": 48975789695.99121,
+  "sector": "Consumer Discretionary"
+ },
+ "AZTA": {
+  "cik": 933974,
+  "market_cap": 2113852671.9976807,
+  "sector": "Health Care"
+ },
+ "AZZ": {
+  "cik": 8947,
+  "market_cap": 3753214179.1017075,
+  "sector": "Industrials"
+ },
+ "BA": {
+  "cik": 12927,
+  "market_cap": 127481417978.41553,
+  "sector": "Industrials"
+ },
+ "BAC": {
+  "cik": 70858,
+  "market_cap": 325620853517.14496,
+  "sector": "Financials"
+ },
+ "BAH": {
+  "cik": 1443646,
+  "market_cap": 12884990519.930695,
+  "sector": "Industrials"
+ },
+ "BALL": {
+  "cik": 9389,
+  "market_cap": 17119373843.558578,
+  "sector": "Materials"
+ },
+ "BANC": {
+  "cik": 1169770,
+  "market_cap": 2289096025.401787,
+  "sector": "Financials"
+ },
+ "BANF": {
+  "cik": 760498,
+  "market_cap": 3317415392.977417,
+  "sector": "Financials"
+ },
+ "BANR": {
+  "cik": 946673,
+  "market_cap": 2207295684.2187653,
+  "sector": "Financials"
+ },
+ "BAX": {
+  "cik": 10456,
+  "market_cap": 13394144271.555725,
+  "sector": "Health Care"
+ },
+ "BBT": {
+  "cik": 1108134,
+  "market_cap": 2280013033.110962,
+  "sector": "Financials"
+ },
+ "BBWI": {
+  "cik": 701985,
+  "market_cap": 2670634246.5,
+  "sector": "Consumer Discretionary"
+ },
+ "BBY": {
+  "cik": 764478,
+  "market_cap": 19848912983.215683,
+  "sector": "Consumer Discretionary"
+ },
+ "BC": {
+  "cik": 14930,
+  "market_cap": 4609103388.168846,
+  "sector": "Consumer Discretionary"
+ },
+ "BCC": {
+  "cik": 1328581,
+  "market_cap": 1932946488.6028976,
+  "sector": "Industrials"
+ },
+ "BCO": {
+  "cik": 78890,
+  "market_cap": 5507310726.889084,
+  "sector": "Industrials"
+ },
+ "BCPC": {
+  "cik": 9326,
+  "market_cap": 5050369870.575928,
+  "sector": "Materials"
+ },
+ "BDC": {
+  "cik": 913142,
+  "market_cap": 4014790373.57238,
+  "sector": "Information Technology"
+ },
+ "BDX": {
+  "cik": 10795,
+  "market_cap": 58121738774.081955,
+  "sector": "Health Care"
+ },
+ "BE": {
+  "cik": 1664703,
+  "market_cap": 61647374599.2993,
+  "sector": "Industrials"
+ },
+ "BEN": {
+  "cik": 38777,
+  "market_cap": 16096317469.695566,
+  "sector": "Financials"
+ },
+ "BF-B": {
+  "cik": 14693,
+  "market_cap": 12647118930.37033,
+  "sector": "Consumer Staples"
+ },
+ "BFAM": {
+  "cik": 1437578,
+  "market_cap": 2248924074.4356537,
+  "sector": "Consumer Discretionary"
+ },
+ "BFH": {
+  "cik": 1101215,
+  "market_cap": 3231261023.303665,
+  "sector": "Financials"
+ },
+ "BG": {
+  "cik": 1996862,
+  "market_cap": 16968217095.938965,
+  "sector": "Consumer Staples"
+ },
+ "BGC": {
+  "cik": 1094831,
+  "market_cap": 5111551579.35524,
+  "sector": "Financials"
+ },
+ "BHE": {
+  "cik": 863436,
+  "market_cap": 2124461309.9735794,
+  "sector": "Information Technology"
+ },
+ "BHF": {
+  "cik": 1685040,
+  "market_cap": 1629322151.4321632,
+  "sector": "Financials"
+ },
+ "BIIB": {
+  "cik": 875045,
+  "market_cap": 45213770887.23157,
+  "sector": "Health Care"
+ },
+ "BILL": {
+  "cik": 1786352,
+  "market_cap": 5298124743.03759,
+  "sector": "Information Technology"
+ },
+ "BIO": {
+  "cik": 12208,
+  "market_cap": 9405280721.40503,
+  "sector": "Health Care"
+ },
+ "BJ": {
+  "cik": 1531152,
+  "market_cap": 11791422111.98774,
+  "sector": "Consumer Staples"
+ },
+ "BJRI": {
+  "cik": 1013488,
+  "market_cap": 1472984563.123146,
+  "sector": "Consumer Discretionary"
+ },
+ "BKE": {
+  "cik": 885245,
+  "market_cap": 2038343436.3596802,
+  "sector": "Consumer Discretionary"
+ },
+ "BKNG": {
+  "cik": 1075531,
+  "market_cap": 110952792347.5069,
+  "sector": "Consumer Discretionary"
+ },
+ "BKR": {
+  "cik": 1701605,
+  "market_cap": 48799875557.093,
+  "sector": "Energy"
+ },
+ "BKU": {
+  "cik": 1504008,
+  "market_cap": 2613772268.495224,
+  "sector": "Financials"
+ },
+ "BL": {
+  "cik": 1666134,
+  "market_cap": 1484831244.0,
+  "sector": "Information Technology"
+ },
+ "BLK": {
+  "cik": 2012383,
+  "market_cap": 187583408349.60938,
+  "sector": "Financials"
+ },
+ "BLKB": {
+  "cik": 1280058,
+  "market_cap": 2115356436.3441467,
+  "sector": "Information Technology"
+ },
+ "BMI": {
+  "cik": 9092,
+  "market_cap": 4533622880.307739,
+  "sector": "Information Technology"
+ },
+ "BMRN": {
+  "cik": 1048477,
+  "market_cap": 12439076053.923767,
+  "sector": "Health Care"
+ },
+ "BMY": {
+  "cik": 14272,
+  "market_cap": 115306881414.80725,
+  "sector": "Health Care"
+ },
+ "BNL": {
+  "cik": 1424182,
+  "market_cap": 3519069253.2227726,
+  "sector": "Real Estate"
+ },
+ "BNY": {
+  "cik": 1390777,
+  "market_cap": 95443919357.37213,
+  "sector": "Financials"
+ },
+ "BOH": {
+  "cik": 46195,
+  "market_cap": 2279208050.919525,
+  "sector": "Financials"
+ },
+ "BOOT": {
+  "cik": 1610250,
+  "market_cap": 3872630419.0,
+  "sector": "Consumer Discretionary"
+ },
+ "BOX": {
+  "cik": 1372612,
+  "market_cap": 6306682015.737942,
+  "sector": "Information Technology"
+ },
+ "BR": {
+  "cik": 1383312,
+  "market_cap": 22401820826.02173,
+  "sector": "Industrials"
+ },
+ "BRC": {
+  "cik": 746598,
+  "market_cap": 3777502529.144287,
+  "sector": "Industrials"
+ },
+ "BRKR": {
+  "cik": 1109354,
+  "market_cap": 8757250000.0,
+  "sector": "Health Care"
+ },
+ "BRO": {
+  "cik": 79282,
+  "market_cap": 24621485580.137444,
+  "sector": "Financials"
+ },
+ "BROS": {
+  "cik": 1866581,
+  "market_cap": 4344447119.293213,
+  "sector": "Consumer Discretionary"
+ },
+ "BRX": {
+  "cik": 1581068,
+  "market_cap": 9193894306.410004,
+  "sector": "Real Estate"
+ },
+ "BSX": {
+  "cik": 885725,
+  "market_cap": 66690260511.327324,
+  "sector": "Health Care"
+ },
+ "BSY": {
+  "cik": 1031308,
+  "market_cap": 11663543099.0,
+  "sector": "Information Technology"
+ },
+ "BTSG": {
+  "cik": 1865782,
+  "market_cap": 13757795952.229431,
+  "sector": "Health Care"
+ },
+ "BTU": {
+  "cik": 1064728,
+  "market_cap": 2073519027.9006958,
+  "sector": "Energy"
+ },
+ "BURL": {
+  "cik": 1579298,
+  "market_cap": 13743639496.586655,
+  "sector": "Consumer Discretionary"
+ },
+ "BWA": {
+  "cik": 908255,
+  "market_cap": 9956361462.501526,
+  "sector": "Consumer Discretionary"
+ },
+ "BWXT": {
+  "cik": 1486957,
+  "market_cap": 12751478498.719254,
+  "sector": "Industrials"
+ },
+ "BX": {
+  "cik": 1393818,
+  "market_cap": 86573553041.97543,
+  "sector": "Financials"
+ },
+ "BXMT": {
+  "cik": 1061630,
+  "market_cap": 1807608538.4574308,
+  "sector": "Financials"
+ },
+ "BXP": {
+  "cik": 1037540,
+  "market_cap": 10149685066.19516,
+  "sector": "Real Estate"
+ },
+ "BYD": {
+  "cik": 906553,
+  "market_cap": 5524700189.905678,
+  "sector": "Consumer Discretionary"
+ },
+ "CACC": {
+  "cik": 885550,
+  "market_cap": 4594603373.323517,
+  "sector": "Financials"
+ },
+ "CACI": {
+  "cik": 16058,
+  "market_cap": 15800832955.493774,
+  "sector": "Industrials"
+ },
+ "CAG": {
+  "cik": 23217,
+  "market_cap": 6573956807.631649,
+  "sector": "Consumer Staples"
+ },
+ "CAH": {
+  "cik": 721371,
+  "market_cap": 65203651786.246185,
+  "sector": "Health Care"
+ },
+ "CAKE": {
+  "cik": 887596,
+  "market_cap": 4737261175.898689,
+  "sector": "Consumer Discretionary"
+ },
+ "CALM": {
+  "cik": 16160,
+  "market_cap": 3006762287.1045303,
+  "sector": "Consumer Staples"
+ },
+ "CALX": {
+  "cik": 1406666,
+  "market_cap": 2274940649.702465,
+  "sector": "Information Technology"
+ },
+ "CALY": {
+  "cik": 837465,
+  "market_cap": 3007772946.3948727,
+  "sector": "Consumer Discretionary"
+ },
+ "CAR": {
+  "cik": 723612,
+  "market_cap": 4958956766.295486,
+  "sector": "Industrials"
+ },
+ "CARG": {
+  "cik": 1494259,
+  "market_cap": 3025739951.1410065,
+  "sector": "Communication Services"
+ },
+ "CARR": {
+  "cik": 1783180,
+  "market_cap": 41341634210.44928,
+  "sector": "Industrials"
+ },
+ "CART": {
+  "cik": 1579091,
+  "market_cap": 13300977142.258682,
+  "sector": "Consumer Staples"
+ },
+ "CASH": {
+  "cik": 907471,
+  "market_cap": 1315093464.3510132,
+  "sector": "Financials"
+ },
+ "CASY": {
+  "cik": 726958,
+  "market_cap": 28688983886.050415,
+  "sector": "Consumer Staples"
+ },
+ "CAT": {
+  "cik": 18230,
+  "market_cap": 267234997616.0,
+  "sector": "Industrials"
+ },
+ "CATY": {
+  "cik": 861842,
+  "market_cap": 3570476269.4511642,
+  "sector": "Financials"
+ },
+ "CAVA": {
+  "cik": 1639438,
+  "market_cap": 6314221009.613388,
+  "sector": "Consumer Discretionary"
+ },
+ "CB": {
+  "cik": 896159,
+  "market_cap": 139497126284.2265,
+  "sector": "Financials"
+ },
+ "CBOE": {
+  "cik": 1374310,
+  "market_cap": 39631925860.025024,
+  "sector": "Financials"
+ },
+ "CBRE": {
+  "cik": 1138118,
+  "market_cap": 40220668504.635864,
+  "sector": "Real Estate"
+ },
+ "CBRL": {
+  "cik": 1067294,
+  "market_cap": 1417392995.4561844,
+  "sector": "Consumer Discretionary"
+ },
+ "CBSH": {
+  "cik": 22356,
+  "market_cap": 6371465254.051838,
+  "sector": "Financials"
+ },
+ "CBT": {
+  "cik": 16040,
+  "market_cap": 3247479429.613415,
+  "sector": "Materials"
+ },
+ "CBU": {
+  "cik": 723188,
+  "market_cap": 2795481904.1728973,
+  "sector": "Financials"
+ },
+ "CC": {
+  "cik": 1627223,
+  "market_cap": 1643836631.36487,
+  "sector": "Materials"
+ },
+ "CCI": {
+  "cik": 1051470,
+  "market_cap": 38710280003.5321,
+  "sector": "Real Estate"
+ },
+ "CCK": {
+  "cik": 1219601,
+  "market_cap": 13211453240.98838,
+  "sector": "Materials"
+ },
+ "CCL": {
+  "cik": 815097,
+  "market_cap": 40136612863.57806,
+  "sector": "Consumer Discretionary"
+ },
+ "CCOI": {
+  "cik": 1158324,
+  "market_cap": 149003303.92486453,
+  "sector": "Communication Services"
+ },
+ "CCS": {
+  "cik": 1576940,
+  "market_cap": 1211450732.3917694,
+  "sector": "Consumer Discretionary"
+ },
+ "CDE": {
+  "cik": 215466,
+  "market_cap": 11884737531.19757,
+  "sector": "Materials"
+ },
+ "CDNS": {
+  "cik": 813672,
+  "market_cap": 76557225565.58228,
+  "sector": "Information Technology"
+ },
+ "CDP": {
+  "cik": 860546,
+  "market_cap": 3606716894.8683434,
+  "sector": "Real Estate"
+ },
+ "CDW": {
+  "cik": 1402057,
+  "market_cap": 23526557385.5,
+  "sector": "Information Technology"
+ },
+ "CE": {
+  "cik": 1306830,
+  "market_cap": 4896070333.707764,
+  "sector": "Materials"
+ },
+ "CEG": {
+  "cik": 1868275,
+  "market_cap": 98787986007.80475,
+  "sector": "Utilities"
+ },
+ "CELH": {
+  "cik": 1341766,
+  "market_cap": 8330997274.25,
+  "sector": "Consumer Staples"
+ },
+ "CENTA": {
+  "cik": 887733,
+  "market_cap": 1930396626.3599396,
+  "sector": "Consumer Staples"
+ },
+ "CENX": {
+  "cik": 949157,
+  "market_cap": 2725285479.3233013,
+  "sector": "Materials"
+ },
+ "CERT": {
+  "cik": 1827090,
+  "market_cap": 1656621293.3483791,
+  "sector": "Health Care"
+ },
+ "CF": {
+  "cik": 1324404,
+  "market_cap": 16471680755.38694,
+  "sector": "Materials"
+ },
+ "CFFN": {
+  "cik": 1490906,
+  "market_cap": 850079260.5328889,
+  "sector": "Financials"
+ },
+ "CFG": {
+  "cik": 759944,
+  "market_cap": 23370122866.75,
+  "sector": "Financials"
+ },
+ "CFR": {
+  "cik": 39263,
+  "market_cap": 8003255790.2217865,
+  "sector": "Financials"
+ },
+ "CG": {
+  "cik": 1527166,
+  "market_cap": 13147933205.33104,
+  "sector": "Financials"
+ },
+ "CGNX": {
+  "cik": 851205,
+  "market_cap": 8248841442.016983,
+  "sector": "Information Technology"
+ },
+ "CHCO": {
+  "cik": 726854,
+  "market_cap": 1738398350.0,
+  "sector": "Financials"
+ },
+ "CHD": {
+  "cik": 313927,
+  "market_cap": 25725132843.26114,
+  "sector": "Consumer Staples"
+ },
+ "CHDN": {
+  "cik": 20212,
+  "market_cap": 6573100472.541412,
+  "sector": "Consumer Discretionary"
+ },
+ "CHE": {
+  "cik": 19584,
+  "market_cap": 6576957098.437958,
+  "sector": "Health Care"
+ },
+ "CHEF": {
+  "cik": 1517175,
+  "market_cap": 5157307279.865875,
+  "sector": "Consumer Staples"
+ },
+ "CHH": {
+  "cik": 1046311,
+  "market_cap": 5273817520.459488,
+  "sector": "Consumer Discretionary"
+ },
+ "CHRD": {
+  "cik": 1486159,
+  "market_cap": 6796280282.160667,
+  "sector": "Energy"
+ },
+ "CHRW": {
+  "cik": 1043277,
+  "market_cap": 16980811761.756699,
+  "sector": "Industrials"
+ },
+ "CHTR": {
+  "cik": 1091667,
+  "market_cap": 25164561504.784225,
+  "sector": "Communication Services"
+ },
+ "CHWY": {
+  "cik": 1766502,
+  "market_cap": 10677105093.955994,
+  "sector": "Consumer Discretionary"
+ },
+ "CI": {
+  "cik": 1739940,
+  "market_cap": 70197080642.108,
+  "sector": "Health Care"
+ },
+ "CIEN": {
+  "cik": 936395,
+  "market_cap": 37562627904.51172,
+  "sector": "Information Technology"
+ },
+ "CINF": {
+  "cik": 20286,
+  "market_cap": 27811465117.9942,
+  "sector": "Financials"
+ },
+ "CL": {
+  "cik": 21665,
+  "market_cap": 76153387571.30489,
+  "sector": "Consumer Staples"
+ },
+ "CLF": {
+  "cik": 764065,
+  "market_cap": 7879778619.88698,
+  "sector": "Materials"
+ },
+ "CLH": {
+  "cik": 822818,
+  "market_cap": 15319072828.012665,
+  "sector": "Industrials"
+ },
+ "CLSK": {
+  "cik": 827876,
+  "market_cap": 1328599674.6558547,
+  "sector": "Information Technology"
+ },
+ "CLX": {
+  "cik": 21076,
+  "market_cap": 12628404300.241241,
+  "sector": "Consumer Staples"
+ },
+ "CMC": {
+  "cik": 22444,
+  "market_cap": 6682256594.085758,
+  "sector": "Materials"
+ },
+ "CMCSA": {
+  "cik": 1166691,
+  "market_cap": 98568330820.08362,
+  "sector": "Communication Services"
+ },
+ "CME": {
+  "cik": 1156375,
+  "market_cap": 116847087202.0874,
+  "sector": "Financials"
+ },
+ "CMG": {
+  "cik": 1058090,
+  "market_cap": 47132966376.78146,
+  "sector": "Consumer Discretionary"
+ },
+ "CMI": {
+  "cik": 26172,
+  "market_cap": 62182643910.025635,
+  "sector": "Industrials"
+ },
+ "CMS": {
+  "cik": 811156,
+  "market_cap": 22166768509.40918,
+  "sector": "Utilities"
+ },
+ "CNC": {
+  "cik": 1071739,
+  "market_cap": 32268532391.082764,
+  "sector": "Health Care"
+ },
+ "CNH": {
+  "cik": 1567094,
+  "market_cap": 14874380684.152708,
+  "sector": "Industrials"
+ },
+ "CNM": {
+  "cik": 1856525,
+  "market_cap": 7331434034.368324,
+  "sector": "Industrials"
+ },
+ "CNMD": {
+  "cik": 816956,
+  "market_cap": 1234155600.8823738,
+  "sector": "Health Care"
+ },
+ "CNO": {
+  "cik": 1224608,
+  "market_cap": 4768436609.49403,
+  "sector": "Financials"
+ },
+ "CNR": {
+  "cik": 1710366,
+  "market_cap": 3951222214.9781036,
+  "sector": "Energy"
+ },
+ "CNS": {
+  "cik": 1284812,
+  "market_cap": 3264447622.1243286,
+  "sector": "Financials"
+ },
+ "CNX": {
+  "cik": 1070412,
+  "market_cap": 4898708381.363274,
+  "sector": "Energy"
+ },
+ "CNXC": {
+  "cik": 1803599,
+  "market_cap": 1859438557.8479004,
+  "sector": "Industrials"
+ },
+ "CNXN": {
+  "cik": 1050377,
+  "market_cap": 2128903763.4949493,
+  "sector": "Information Technology"
+ },
+ "COCO": {
+  "cik": 1482981,
+  "market_cap": 3180168947.4082375,
+  "sector": "Consumer Staples"
+ },
+ "COF": {
+  "cik": 927628,
+  "market_cap": 102007993187.1801,
+  "sector": "Financials"
+ },
+ "COHR": {
+  "cik": 820318,
+  "market_cap": 48885141044.72984,
+  "sector": "Information Technology"
+ },
+ "COHU": {
+  "cik": 21535,
+  "market_cap": 1810986412.5,
+  "sector": "Information Technology"
+ },
+ "COIN": {
+  "cik": 1679788,
+  "market_cap": 25445937202.774048,
+  "sector": "Financials"
+ },
+ "COLB": {
+  "cik": 887343,
+  "market_cap": 7106884264.187874,
+  "sector": "Financials"
+ },
+ "COLL": {
+  "cik": 1267565,
+  "market_cap": 810136294.1965332,
+  "sector": "Health Care"
+ },
+ "COLM": {
+  "cik": 1050797,
+  "market_cap": 3387784072.3986816,
+  "sector": "Consumer Discretionary"
+ },
+ "CON": {
+  "cik": 2014596,
+  "market_cap": 5805898827.819702,
+  "sector": "Health Care"
+ },
+ "COO": {
+  "cik": 711404,
+  "market_cap": 10870515706.819897,
+  "sector": "Health Care"
+ },
+ "COP": {
+  "cik": 1163165,
+  "market_cap": 165006677668.3598,
+  "sector": "Energy"
+ },
+ "COR": {
+  "cik": 1140859,
+  "market_cap": 69823688871.69751,
+  "sector": "Health Care"
+ },
+ "CORT": {
+  "cik": 1088856,
+  "market_cap": 8660232914.575523,
+  "sector": "Health Care"
+ },
+ "COST": {
+  "cik": 909832,
+  "market_cap": 468992849500.12646,
+  "sector": "Consumer Staples"
+ },
+ "COTY": {
+  "cik": 1024305,
+  "market_cap": 3181648458.8334303,
+  "sector": "Consumer Staples"
+ },
+ "CPAY": {
+  "cik": 1175454,
+  "market_cap": 29998308366.566345,
+  "sector": "Financials"
+ },
+ "CPB": {
+  "cik": 16732,
+  "market_cap": 6332218875.758896,
+  "sector": "Consumer Staples"
+ },
+ "CPF": {
+  "cik": 701347,
+  "market_cap": 829209730.6223984,
+  "sector": "Financials"
+ },
+ "CPK": {
+  "cik": 19745,
+  "market_cap": 3263934024.0,
+  "sector": "Utilities"
+ },
+ "CPRT": {
+  "cik": 900075,
+  "market_cap": 29735426712.696686,
+  "sector": "Industrials"
+ },
+ "CPT": {
+  "cik": 906345,
+  "market_cap": 10099032023.286942,
+  "sector": "Real Estate"
+ },
+ "CR": {
+  "cik": 1944013,
+  "market_cap": 13330542919.0,
+  "sector": "Industrials"
+ },
+ "CRBG": {
+  "cik": 1889539,
+  "market_cap": 14232927669.623314,
+  "sector": "Financials"
+ },
+ "CRC": {
+  "cik": 1609253,
+  "market_cap": 3638727800.5785217,
+  "sector": "Energy"
+ },
+ "CRGY": {
+  "cik": 1866175,
+  "market_cap": 4376651349.841,
+  "sector": "Energy"
+ },
+ "CRH": {
+  "cik": 849395,
+  "market_cap": 58586872037.557686,
+  "sector": "Materials"
+ },
+ "CRI": {
+  "cik": 1060822,
+  "market_cap": 1276532108.592987,
+  "sector": "Consumer Discretionary"
+ },
+ "CRK": {
+  "cik": 23194,
+  "market_cap": 3033028992.429056,
+  "sector": "Energy"
+ },
+ "CRL": {
+  "cik": 1100682,
+  "market_cap": 17325997074.43698,
+  "sector": "Health Care"
+ },
+ "CRM": {
+  "cik": 1108524,
+  "market_cap": 124406834655.76172,
+  "sector": "Information Technology"
+ },
+ "CROX": {
+  "cik": 1334036,
+  "market_cap": 6446315802.861557,
+  "sector": "Consumer Discretionary"
+ },
+ "CRS": {
+  "cik": 17843,
+  "market_cap": 16001160867.87378,
+  "sector": "Industrials"
+ },
+ "CRSR": {
+  "cik": 1743759,
+  "market_cap": 1237824641.8147373,
+  "sector": "Information Technology"
+ },
+ "CRUS": {
+  "cik": 772406,
+  "market_cap": 5351195405.423309,
+  "sector": "Information Technology"
+ },
+ "CRVL": {
+  "cik": 874866,
+  "market_cap": 4296494343.708862,
+  "sector": "Health Care"
+ },
+ "CRWD": {
+  "cik": 1535527,
+  "market_cap": 271180867602.93958,
+  "sector": "Information Technology"
+ },
+ "CSCO": {
+  "cik": 858877,
+  "market_cap": 532033370399.40295,
+  "sector": "Information Technology"
+ },
+ "CSGP": {
+  "cik": 1057352,
+  "market_cap": 12830537144.352783,
+  "sector": "Real Estate"
+ },
+ "CSL": {
+  "cik": 790051,
+  "market_cap": 15576552410.561218,
+  "sector": "Industrials"
+ },
+ "CSR": {
+  "cik": 798359,
+  "market_cap": 998837321.084553,
+  "sector": "Real Estate"
+ },
+ "CSW": {
+  "cik": 1624794,
+  "market_cap": 4581351091.678711,
+  "sector": "Industrials"
+ },
+ "CSX": {
+  "cik": 277948,
+  "market_cap": 92409554236.26172,
+  "sector": "Industrials"
+ },
+ "CTAS": {
+  "cik": 723254,
+  "market_cap": 92049950967.52484,
+  "sector": "Industrials"
+ },
+ "CTRE": {
+  "cik": 1590717,
+  "market_cap": 10110498194.270306,
+  "sector": "Real Estate"
+ },
+ "CTS": {
+  "cik": 26058,
+  "market_cap": 1749183393.6187325,
+  "sector": "Information Technology"
+ },
+ "CTSH": {
+  "cik": 1058290,
+  "market_cap": 27452138331.03857,
+  "sector": "Information Technology"
+ },
+ "CTVA": {
+  "cik": 1755672,
+  "market_cap": 5138386972.718239,
+  "sector": "Materials"
+ },
+ "CUBI": {
+  "cik": 1488813,
+  "market_cap": 2399708028.1664276,
+  "sector": "Financials"
+ },
+ "CURB": {
+  "cik": 2027317,
+  "market_cap": 3585656443.6053753,
+  "sector": "Real Estate"
+ },
+ "CUZ": {
+  "cik": 25232,
+  "market_cap": 4929789353.480324,
+  "sector": "Real Estate"
+ },
+ "CVBF": {
+  "cik": 354647,
+  "market_cap": 3384087575.556885,
+  "sector": "Financials"
+ },
+ "CVCO": {
+  "cik": 278166,
+  "market_cap": 5008830636.843201,
+  "sector": "Consumer Discretionary"
+ },
+ "CVI": {
+  "cik": 1376139,
+  "market_cap": 2635912236.751116,
+  "sector": "Energy"
+ },
+ "CVLT": {
+  "cik": 1169561,
+  "market_cap": 7708750321.306808,
+  "sector": "Information Technology"
+ },
+ "CVNA": {
+  "cik": 1690820,
+  "market_cap": 59026469340.919495,
+  "sector": "Consumer Discretionary"
+ },
+ "CVS": {
+  "cik": 64803,
+  "market_cap": 102856929192.39093,
+  "sector": "Health Care"
+ },
+ "CVSA": {
+  "cik": 730464,
+  "market_cap": 3871907719.778694,
+  "sector": "Consumer Discretionary"
+ },
+ "CVX": {
+  "cik": 93410,
+  "market_cap": 422821176905.9656,
+  "sector": "Energy"
+ },
+ "CW": {
+  "cik": 26324,
+  "market_cap": 18341431124.432983,
+  "sector": "Industrials"
+ },
+ "CWK": {
+  "cik": 1628369,
+  "market_cap": 3244320993.6383057,
+  "sector": "Real Estate"
+ },
+ "CWST": {
+  "cik": 911177,
+  "market_cap": 6244884155.2734375,
+  "sector": "Industrials"
+ },
+ "CWT": {
+  "cik": 1035201,
+  "market_cap": 3027525479.1926193,
+  "sector": "Utilities"
+ },
+ "CXM": {
+  "cik": 1569345,
+  "market_cap": 1409394867.430687,
+  "sector": "Information Technology"
+ },
+ "CXT": {
+  "cik": 25445,
+  "market_cap": 3112118158.177414,
+  "sector": "Information Technology"
+ },
+ "CXW": {
+  "cik": 1070985,
+  "market_cap": 2806862632.192795,
+  "sector": "Industrials"
+ },
+ "CYTK": {
+  "cik": 1061983,
+  "market_cap": 6952630227.1539955,
+  "sector": "Health Care"
+ },
+ "CZR": {
+  "cik": 1590895,
+  "market_cap": 6087718487.001732,
+  "sector": "Consumer Discretionary"
+ },
+ "DAL": {
+  "cik": 27904,
+  "market_cap": 54698834871.64215,
+  "sector": "Industrials"
+ },
+ "DAN": {
+  "cik": 26780,
+  "market_cap": 2169976128.25,
+  "sector": "Consumer Discretionary"
+ },
+ "DAR": {
+  "cik": 916540,
+  "market_cap": 7512801561.903362,
+  "sector": "Consumer Staples"
+ },
+ "DASH": {
+  "cik": 1792789,
+  "market_cap": 76859567553.1311,
+  "sector": "Consumer Discretionary"
+ },
+ "DAVE": {
+  "cik": 1841408,
+  "market_cap": 3041017922.25,
+  "sector": "Financials"
+ },
+ "DBD": {
+  "cik": 28823,
+  "market_cap": 1729693214.0,
+  "sector": "Information Technology"
+ },
+ "DBX": {
+  "cik": 1467623,
+  "market_cap": 8197740280.151367,
+  "sector": "Information Technology"
+ },
+ "DCH": {
+  "cik": 1062231,
+  "market_cap": 998057601.2751455,
+  "sector": "Consumer Discretionary"
+ },
+ "DCI": {
+  "cik": 29644,
+  "market_cap": 10116369973.88498,
+  "sector": "Industrials"
+ },
+ "DCOM": {
+  "cik": 846617,
+  "market_cap": 1477621500.7455978,
+  "sector": "Financials"
+ },
+ "DD": {
+  "cik": 1666700,
+  "market_cap": 20293350947.429443,
+  "sector": "Industrials"
+ },
+ "DDOG": {
+  "cik": 1561550,
+  "market_cap": 72430637026.71814,
+  "sector": "Information Technology"
+ },
+ "DE": {
+  "cik": 315189,
+  "market_cap": 171505036694.57593,
+  "sector": "Industrials"
+ },
+ "DEA": {
+  "cik": 1622194,
+  "market_cap": 997539682.7496471,
+  "sector": "Real Estate"
+ },
+ "DECK": {
+  "cik": 910521,
+  "market_cap": 9902880561.408875,
+  "sector": "Consumer Discretionary"
+ },
+ "DEI": {
+  "cik": 1364250,
+  "market_cap": 1658402653.4979362,
+  "sector": "Real Estate"
+ },
+ "DELL": {
+  "cik": 1571996,
+  "market_cap": 232166995239.2578,
+  "sector": "Information Technology"
+ },
+ "DFH": {
+  "cik": 1825088,
+  "market_cap": 593837412.8072262,
+  "sector": "Consumer Discretionary"
+ },
+ "DFIN": {
+  "cik": 1669811,
+  "market_cap": 1429046663.6320114,
+  "sector": "Financials"
+ },
+ "DG": {
+  "cik": 29534,
+  "market_cap": 31441435658.61789,
+  "sector": "Consumer Staples"
+ },
+ "DGII": {
+  "cik": 854775,
+  "market_cap": 2245279286.85363,
+  "sector": "Information Technology"
+ },
+ "DGX": {
+  "cik": 1022079,
+  "market_cap": 30069312573.028748,
+  "sector": "Health Care"
+ },
+ "DHI": {
+  "cik": 882184,
+  "market_cap": 34915871309.4283,
+  "sector": "Consumer Discretionary"
+ },
+ "DHR": {
+  "cik": 313616,
+  "market_cap": 168622260586.3864,
+  "sector": "Health Care"
+ },
+ "DINO": {
+  "cik": 1915657,
+  "market_cap": 15423404760.0,
+  "sector": "Energy"
+ },
+ "DIOD": {
+  "cik": 29002,
+  "market_cap": 3701724543.0,
+  "sector": "Information Technology"
+ },
+ "DIS": {
+  "cik": 1744489,
+  "market_cap": 231438020014.0,
+  "sector": "Communication Services"
+ },
+ "DKS": {
+  "cik": 1089063,
+  "market_cap": 11033110364.341736,
+  "sector": "Consumer Discretionary"
+ },
+ "DLB": {
+  "cik": 1308547,
+  "market_cap": 4700968689.170837,
+  "sector": "Information Technology"
+ },
+ "DLTR": {
+  "cik": 935703,
+  "market_cap": 28099875534.763733,
+  "sector": "Consumer Staples"
+ },
+ "DLX": {
+  "cik": 27996,
+  "market_cap": 1018585663.9848003,
+  "sector": "Industrials"
+ },
+ "DMC": {
+  "cik": 1047340,
+  "market_cap": 1244226824.1833496,
+  "sector": "Consumer Staples"
+ },
+ "DNOW": {
+  "cik": 1599617,
+  "market_cap": 2440900935.483118,
+  "sector": "Industrials"
+ },
+ "DOC": {
+  "cik": 765880,
+  "market_cap": 14321824044.68808,
+  "sector": "Real Estate"
+ },
+ "DOCN": {
+  "cik": 1582961,
+  "market_cap": 9519983070.20977,
+  "sector": "Information Technology"
+ },
+ "DOCS": {
+  "cik": 1516513,
+  "market_cap": 5735408336.734772,
+  "sector": "Health Care"
+ },
+ "DOCU": {
+  "cik": 1261333,
+  "market_cap": 14997777872.394348,
+  "sector": "Information Technology"
+ },
+ "DORM": {
+  "cik": 868780,
+  "market_cap": 3903535315.217285,
+  "sector": "Consumer Discretionary"
+ },
+ "DOV": {
+  "cik": 29905,
+  "market_cap": 26195863548.742752,
+  "sector": "Industrials"
+ },
+ "DOW": {
+  "cik": 1751788,
+  "market_cap": 19486900991.66781,
+  "sector": "Materials"
+ },
+ "DPZ": {
+  "cik": 1286681,
+  "market_cap": 12566950951.713135,
+  "sector": "Consumer Discretionary"
+ },
+ "DRH": {
+  "cik": 1298946,
+  "market_cap": 2924544063.712967,
+  "sector": "Real Estate"
+ },
+ "DRI": {
+  "cik": 940944,
+  "market_cap": 27989371305.57715,
+  "sector": "Consumer Discretionary"
+ },
+ "DT": {
+  "cik": 1773383,
+  "market_cap": 15282644041.9538,
+  "sector": "Information Technology"
+ },
+ "DTM": {
+  "cik": 1842022,
+  "market_cap": 13022252690.062988,
+  "sector": "Energy"
+ },
+ "DUOL": {
+  "cik": 1562088,
+  "market_cap": 8477285417.480469,
+  "sector": "Consumer Discretionary"
+ },
+ "DVA": {
+  "cik": 927066,
+  "market_cap": 10240748846.435547,
+  "sector": "Health Care"
+ },
+ "DVN": {
+  "cik": 1090012,
+  "market_cap": 50284194139.85378,
+  "sector": "Energy"
+ },
+ "DXC": {
+  "cik": 1688568,
+  "market_cap": 2293192382.5,
+  "sector": "Information Technology"
+ },
+ "DXCM": {
+  "cik": 1093557,
+  "market_cap": 30630458199.5197,
+  "sector": "Health Care"
+ },
+ "DXPE": {
+  "cik": 1020710,
+  "market_cap": 2476821229.553467,
+  "sector": "Industrials"
+ },
+ "DY": {
+  "cik": 67215,
+  "market_cap": 5257200302.583618,
+  "sector": "Industrials"
+ },
+ "EAT": {
+  "cik": 703351,
+  "market_cap": 9196307517.52478,
+  "sector": "Consumer Discretionary"
+ },
+ "EBAY": {
+  "cik": 1065088,
+  "market_cap": 43399540267.944336,
+  "sector": "Consumer Discretionary"
+ },
+ "EBC": {
+  "cik": 1810546,
+  "market_cap": 4120587510.2110004,
+  "sector": "Financials"
+ },
+ "ECG": {
+  "cik": 2015845,
+  "market_cap": 4717817711.23291,
+  "sector": "Industrials"
+ },
+ "ECHO": {
+  "cik": 1415404,
+  "market_cap": 35767981250.175476,
+  "sector": "Communication Services"
+ },
+ "ECL": {
+  "cik": 31462,
+  "market_cap": 86022271940.77469,
+  "sector": "Materials"
+ },
+ "ECPG": {
+  "cik": 1084961,
+  "market_cap": 2027999927.1132202,
+  "sector": "Financials"
+ },
+ "ED": {
+  "cik": 1047862,
+  "market_cap": 43749246609.45068,
+  "sector": "Utilities"
+ },
+ "EEFT": {
+  "cik": 1029199,
+  "market_cap": 2545925979.2147064,
+  "sector": "Financials"
+ },
+ "EFC": {
+  "cik": 1411342,
+  "market_cap": 1510809654.1614532,
+  "sector": "Financials"
+ },
+ "EFOR": {
+  "cik": 890564,
+  "market_cap": 1536728974.9145508,
+  "sector": "Information Technology"
+ },
+ "EFX": {
+  "cik": 33185,
+  "market_cap": 20211206436.12323,
+  "sector": "Industrials"
+ },
+ "EG": {
+  "cik": 1095073,
+  "market_cap": 15070201565.27649,
+  "sector": "Financials"
+ },
+ "EGBN": {
+  "cik": 1050441,
+  "market_cap": 900145580.6784668,
+  "sector": "Financials"
+ },
+ "EGP": {
+  "cik": 49600,
+  "market_cap": 10870544158.535614,
+  "sector": "Real Estate"
+ },
+ "EHC": {
+  "cik": 785161,
+  "market_cap": 12442074427.849503,
+  "sector": "Health Care"
+ },
+ "EIG": {
+  "cik": 1379041,
+  "market_cap": 698166346.4940376,
+  "sector": "Financials"
+ },
+ "EIX": {
+  "cik": 827052,
+  "market_cap": 24980385682.753555,
+  "sector": "Utilities"
+ },
+ "EL": {
+  "cik": 1001250,
+  "market_cap": 37473996223.44971,
+  "sector": "Consumer Staples"
+ },
+ "ELAN": {
+  "cik": 1739104,
+  "market_cap": 12885542130.46401,
+  "sector": "Health Care"
+ },
+ "ELF": {
+  "cik": 1600033,
+  "market_cap": 5883415524.591705,
+  "sector": "Consumer Staples"
+ },
+ "ELS": {
+  "cik": 895417,
+  "market_cap": 12306555278.323853,
+  "sector": "Real Estate"
+ },
+ "ELV": {
+  "cik": 1156039,
+  "market_cap": 85324795374.86111,
+  "sector": "Health Care"
+ },
+ "EME": {
+  "cik": 105634,
+  "market_cap": 30127710626.299316,
+  "sector": "Industrials"
+ },
+ "EMN": {
+  "cik": 915389,
+  "market_cap": 6495666200.958435,
+  "sector": "Materials"
+ },
+ "EMR": {
+  "cik": 32604,
+  "market_cap": 90491568325.80566,
+  "sector": "Industrials"
+ },
+ "ENOV": {
+  "cik": 1420800,
+  "market_cap": 1636801694.639408,
+  "sector": "Health Care"
+ },
+ "ENPH": {
+  "cik": 1463101,
+  "market_cap": 2926791918.2825603,
+  "sector": "Information Technology"
+ },
+ "ENR": {
+  "cik": 1632790,
+  "market_cap": 1866331064.553957,
+  "sector": "Consumer Staples"
+ },
+ "ENS": {
+  "cik": 1289308,
+  "market_cap": 4566133111.108337,
+  "sector": "Industrials"
+ },
+ "ENSG": {
+  "cik": 1125376,
+  "market_cap": 11676300857.631683,
+  "sector": "Health Care"
+ },
+ "ENTG": {
+  "cik": 1101302,
+  "market_cap": 21951248559.570312,
+  "sector": "Information Technology"
+ },
+ "ENVA": {
+  "cik": 1529864,
+  "market_cap": 4155278170.0739746,
+  "sector": "Financials"
+ },
+ "EOG": {
+  "cik": 821189,
+  "market_cap": 78000767924.39062,
+  "sector": "Energy"
+ },
+ "EPAC": {
+  "cik": 6955,
+  "market_cap": 1730027760.82901,
+  "sector": "Industrials"
+ },
+ "EPAM": {
+  "cik": 1352010,
+  "market_cap": 8106587713.937378,
+  "sector": "Information Technology"
+ },
+ "EPC": {
+  "cik": 1096752,
+  "market_cap": 1187711360.647831,
+  "sector": "Consumer Staples"
+ },
+ "EPR": {
+  "cik": 1045450,
+  "market_cap": 4608024892.772041,
+  "sector": "Real Estate"
+ },
+ "EPRT": {
+  "cik": 1728951,
+  "market_cap": 6370357904.285662,
+  "sector": "Real Estate"
+ },
+ "EQH": {
+  "cik": 1333986,
+  "market_cap": 13507206310.367287,
+  "sector": "Financials"
+ },
+ "EQIX": {
+  "cik": 1101239,
+  "market_cap": 106116467745.8628,
+  "sector": "Real Estate"
+ },
+ "EQT": {
+  "cik": 33213,
+  "market_cap": 29826176510.902405,
+  "sector": "Energy"
+ },
+ "ES": {
+  "cik": 72741,
+  "market_cap": 26472701251.31195,
+  "sector": "Utilities"
+ },
+ "ESAB": {
+  "cik": 1877322,
+  "market_cap": 4848502390.181465,
+  "sector": "Industrials"
+ },
+ "ESE": {
+  "cik": 866706,
+  "market_cap": 6806587153.30101,
+  "sector": "Industrials"
+ },
+ "ESI": {
+  "cik": 1590714,
+  "market_cap": 7668680914.853119,
+  "sector": "Materials"
+ },
+ "ESNT": {
+  "cik": 1448893,
+  "market_cap": 5705863908.833847,
+  "sector": "Financials"
+ },
+ "ESS": {
+  "cik": 920522,
+  "market_cap": 17973311886.098053,
+  "sector": "Real Estate"
+ },
+ "ETN": {
+  "cik": 1551182,
+  "market_cap": 129432661422.72949,
+  "sector": "Industrials"
+ },
+ "ETSY": {
+  "cik": 1370637,
+  "market_cap": 6448200535.879486,
+  "sector": "Consumer Discretionary"
+ },
+ "EVR": {
+  "cik": 1360901,
+  "market_cap": 11419450000.0,
+  "sector": "Financials"
+ },
+ "EVTC": {
+  "cik": 1559865,
+  "market_cap": 1769861531.2663765,
+  "sector": "Financials"
+ },
+ "EW": {
+  "cik": 1099800,
+  "market_cap": 60547501754.76074,
+  "sector": "Health Care"
+ },
+ "EWBC": {
+  "cik": 1069157,
+  "market_cap": 15709958395.799057,
+  "sector": "Financials"
+ },
+ "EXE": {
+  "cik": 895126,
+  "market_cap": 19428132748.103302,
+  "sector": "Energy"
+ },
+ "EXEL": {
+  "cik": 939767,
+  "market_cap": 16434133405.918922,
+  "sector": "Health Care"
+ },
+ "EXLS": {
+  "cik": 1297989,
+  "market_cap": 6910647817.832413,
+  "sector": "Industrials"
+ },
+ "EXP": {
+  "cik": 918646,
+  "market_cap": 5172635756.60321,
+  "sector": "Materials"
+ },
+ "EXPD": {
+  "cik": 746515,
+  "market_cap": 26405714575.50029,
+  "sector": "Industrials"
+ },
+ "EXPE": {
+  "cik": 1324424,
+  "market_cap": 28661647649.536133,
+  "sector": "Consumer Discretionary"
+ },
+ "EXPO": {
+  "cik": 851520,
+  "market_cap": 4455189437.664856,
+  "sector": "Industrials"
+ },
+ "EXR": {
+  "cik": 1289490,
+  "market_cap": 33182277840.632675,
+  "sector": "Real Estate"
+ },
+ "EXTR": {
+  "cik": 1078271,
+  "market_cap": 4541828679.393005,
+  "sector": "Information Technology"
+ },
+ "EYE": {
+  "cik": 1710155,
+  "market_cap": 1448925686.9476604,
+  "sector": "Consumer Discretionary"
+ },
+ "EZPW": {
+  "cik": 876523,
+  "market_cap": 1834392827.2247314,
+  "sector": "Financials"
+ },
+ "F": {
+  "cik": 37996,
+  "market_cap": 50968921863.55591,
+  "sector": "Consumer Discretionary"
+ },
+ "FA": {
+  "cik": 1210677,
+  "market_cap": 3644909692.9988403,
+  "sector": "Industrials"
+ },
+ "FAF": {
+  "cik": 1472787,
+  "market_cap": 6060656062.316895,
+  "sector": "Financials"
+ },
+ "FANG": {
+  "cik": 1539838,
+  "market_cap": 49314997408.74472,
+  "sector": "Energy"
+ },
+ "FAST": {
+  "cik": 815556,
+  "market_cap": 60118599721.84314,
+  "sector": "Industrials"
+ },
+ "FBIN": {
+  "cik": 1519751,
+  "market_cap": 5355099741.589752,
+  "sector": "Industrials"
+ },
+ "FBK": {
+  "cik": 1649749,
+  "market_cap": 2182071377.1843452,
+  "sector": "Financials"
+ },
+ "FBNC": {
+  "cik": 811589,
+  "market_cap": 2265366080.296173,
+  "sector": "Financials"
+ },
+ "FBP": {
+  "cik": 1057706,
+  "market_cap": 3193589825.5213776,
+  "sector": "Financials"
+ },
+ "FBRT": {
+  "cik": 1562528,
+  "market_cap": 497170933.14011335,
+  "sector": "Real Estate"
+ },
+ "FCF": {
+  "cik": 712537,
+  "market_cap": 1729190450.3899956,
+  "sector": "Financials"
+ },
+ "FCFS": {
+  "cik": 840489,
+  "market_cap": 7439724340.723114,
+  "sector": "Financials"
+ },
+ "FCN": {
+  "cik": 887936,
+  "market_cap": 5581112380.590729,
+  "sector": "Industrials"
+ },
+ "FCPT": {
+  "cik": 1650132,
+  "market_cap": 2516714423.074997,
+  "sector": "Real Estate"
+ },
+ "FCX": {
+  "cik": 831259,
+  "market_cap": 72851703103.0416,
+  "sector": "Materials"
+ },
+ "FDS": {
+  "cik": 1013237,
+  "market_cap": 10927844072.34314,
+  "sector": "Financials"
+ },
+ "FDX": {
+  "cik": 1048911,
+  "market_cap": 73817294643.84576,
+  "sector": "Industrials"
+ },
+ "FDXF": {
+  "cik": 2082247,
+  "market_cap": 18385134730.469193,
+  "sector": "Industrials"
+ },
+ "FELE": {
+  "cik": 38725,
+  "market_cap": 4460773853.121735,
+  "sector": "Industrials"
+ },
+ "FERG": {
+  "cik": 2011641,
+  "market_cap": 46824232554.568634,
+  "sector": "Industrials"
+ },
+ "FFBC": {
+  "cik": 708955,
+  "market_cap": 2783198866.8601227,
+  "sector": "Financials"
+ },
+ "FFIN": {
+  "cik": 36029,
+  "market_cap": 3594770010.1684723,
+  "sector": "Financials"
+ },
+ "FFIV": {
+  "cik": 1048695,
+  "market_cap": 26018085116.802063,
+  "sector": "Information Technology"
+ },
+ "FG": {
+  "cik": 1934850,
+  "market_cap": 2553412290.0,
+  "sector": "Financials"
+ },
+ "FHB": {
+  "cik": 36377,
+  "market_cap": 2574777389.752899,
+  "sector": "Financials"
+ },
+ "FHI": {
+  "cik": 1056288,
+  "market_cap": 4315791578.681946,
+  "sector": "Financials"
+ },
+ "FHN": {
+  "cik": 36966,
+  "market_cap": 9582078306.120281,
+  "sector": "Financials"
+ },
+ "FIBK": {
+  "cik": 860413,
+  "market_cap": 2882047541.8529034,
+  "sector": "Financials"
+ },
+ "FICO": {
+  "cik": 814547,
+  "market_cap": 13463997983.485596,
+  "sector": "Information Technology"
+ },
+ "FIS": {
+  "cik": 1136893,
+  "market_cap": 12860982981.072586,
+  "sector": "Financials"
+ },
+ "FISV": {
+  "cik": 798354,
+  "market_cap": 26714115534.095764,
+  "sector": "Financials"
+ },
+ "FITB": {
+  "cik": 35527,
+  "market_cap": 42525570941.86861,
+  "sector": "Financials"
+ },
+ "FIVE": {
+  "cik": 1177609,
+  "market_cap": 8892024682.471222,
+  "sector": "Consumer Discretionary"
+ },
+ "FIVN": {
+  "cik": 1288847,
+  "market_cap": 2048170284.6496277,
+  "sector": "Information Technology"
+ },
+ "FIX": {
+  "cik": 1035983,
+  "market_cap": 41413163057.203125,
+  "sector": "Industrials"
+ },
+ "FIZZ": {
+  "cik": 69891,
+  "market_cap": 3193218008.358246,
+  "sector": "Consumer Staples"
+ },
+ "FLEX": {
+  "cik": 866374,
+  "market_cap": 32287179436.05902,
+  "sector": "Information Technology"
+ },
+ "FLG": {
+  "cik": 910073,
+  "market_cap": 3779166328.5832615,
+  "sector": "Financials"
+ },
+ "FLO": {
+  "cik": 1128928,
+  "market_cap": 1090098547.5840735,
+  "sector": "Consumer Staples"
+ },
+ "FLR": {
+  "cik": 1124198,
+  "market_cap": 6637380826.325073,
+  "sector": "Industrials"
+ },
+ "FLS": {
+  "cik": 30625,
+  "market_cap": 10707506380.305176,
+  "sector": "Industrials"
+ },
+ "FMC": {
+  "cik": 37785,
+  "market_cap": 507120379.2564795,
+  "sector": "Materials"
+ },
+ "FN": {
+  "cik": 1408710,
+  "market_cap": 12160028758.204834,
+  "sector": "Information Technology"
+ },
+ "FNB": {
+  "cik": 37808,
+  "market_cap": 5297699852.935236,
+  "sector": "Financials"
+ },
+ "FND": {
+  "cik": 1507079,
+  "market_cap": 4566500927.0539055,
+  "sector": "Consumer Discretionary"
+ },
+ "FNF": {
+  "cik": 1331875,
+  "market_cap": 11639569101.029778,
+  "sector": "Financials"
+ },
+ "FORM": {
+  "cik": 1039399,
+  "market_cap": 5630127496.736145,
+  "sector": "Information Technology"
+ },
+ "FOUR": {
+  "cik": 1794669,
+  "market_cap": 3131907488.37323,
+  "sector": "Financials"
+ },
+ "FOX": {
+  "cik": 1754301,
+  "market_cap": 28359280914.30664,
+  "sector": "Communication Services"
+ },
+ "FOXA": {
+  "cik": 1754301,
+  "market_cap": 31779000000.0,
+  "sector": "Communication Services"
+ },
+ "FOXF": {
+  "cik": 1424929,
+  "market_cap": 686801203.3935585,
+  "sector": "Consumer Discretionary"
+ },
+ "FR": {
+  "cik": 921825,
+  "market_cap": 7530143231.654869,
+  "sector": "Real Estate"
+ },
+ "FRPT": {
+  "cik": 1611647,
+  "market_cap": 2978385754.4248123,
+  "sector": "Consumer Staples"
+ },
+ "FRSH": {
+  "cik": 1544522,
+  "market_cap": 2950821250.0,
+  "sector": "Information Technology"
+ },
+ "FSLR": {
+  "cik": 1274494,
+  "market_cap": 16079180845.612885,
+  "sector": "Information Technology"
+ },
+ "FSS": {
+  "cik": 277509,
+  "market_cap": 7469024969.638947,
+  "sector": "Industrials"
+ },
+ "FTDR": {
+  "cik": 1727263,
+  "market_cap": 5911965215.33548,
+  "sector": "Consumer Discretionary"
+ },
+ "FTI": {
+  "cik": 1681459,
+  "market_cap": 24469282582.44252,
+  "sector": "Energy"
+ },
+ "FTNT": {
+  "cik": 1262039,
+  "market_cap": 152826969189.52887,
+  "sector": "Information Technology"
+ },
+ "FTRE": {
+  "cik": 1965040,
+  "market_cap": 2263889911.6516113,
+  "sector": "Health Care"
+ },
+ "FTV": {
+  "cik": 1659166,
+  "market_cap": 19337960669.655518,
+  "sector": "Industrials"
+ },
+ "FUL": {
+  "cik": 39368,
+  "market_cap": 2514358099.2079697,
+  "sector": "Materials"
+ },
+ "FULT": {
+  "cik": 700564,
+  "market_cap": 3800627628.359518,
+  "sector": "Financials"
+ },
+ "FUN": {
+  "cik": 1999001,
+  "market_cap": 961712278.3719006,
+  "sector": "Consumer Discretionary"
+ },
+ "G": {
+  "cik": 1398659,
+  "market_cap": 7252634637.902298,
+  "sector": "Industrials"
+ },
+ "GAP": {
+  "cik": 39911,
+  "market_cap": 6648936094.52865,
+  "sector": "Consumer Discretionary"
+ },
+ "GATX": {
+  "cik": 40211,
+  "market_cap": 6308175000.0,
+  "sector": "Industrials"
+ },
+ "GBCI": {
+  "cik": 868671,
+  "market_cap": 5159452474.466362,
+  "sector": "Financials"
+ },
+ "GBX": {
+  "cik": 923120,
+  "market_cap": 1022333780.8299675,
+  "sector": "Industrials"
+ },
+ "GD": {
+  "cik": 40533,
+  "market_cap": 102812014893.09293,
+  "sector": "Industrials"
+ },
+ "GDDY": {
+  "cik": 1609711,
+  "market_cap": 12779927658.289085,
+  "sector": "Information Technology"
+ },
+ "GE": {
+  "cik": 40545,
+  "market_cap": 366292256698.2859,
+  "sector": "Industrials"
+ },
+ "GEHC": {
+  "cik": 1932393,
+  "market_cap": 36152940552.81545,
+  "sector": "Health Care"
+ },
+ "GEN": {
+  "cik": 849399,
+  "market_cap": 19773892832.720947,
+  "sector": "Information Technology"
+ },
+ "GEO": {
+  "cik": 923796,
+  "market_cap": 4489977539.383972,
+  "sector": "Industrials"
+ },
+ "GEV": {
+  "cik": 1996810,
+  "market_cap": 214200496927.4818,
+  "sector": "Industrials"
+ },
+ "GFF": {
+  "cik": 50725,
+  "market_cap": 4267916086.2279053,
+  "sector": "Industrials"
+ },
+ "GGG": {
+  "cik": 42888,
+  "market_cap": 11359370893.215637,
+  "sector": "Industrials"
+ },
+ "GHC": {
+  "cik": 104889,
+  "market_cap": 4837498955.200195,
+  "sector": "Consumer Discretionary"
+ },
+ "GIII": {
+  "cik": 821002,
+  "market_cap": 1088179989.3642426,
+  "sector": "Consumer Discretionary"
+ },
+ "GILD": {
+  "cik": 882095,
+  "market_cap": 205759771919.4174,
+  "sector": "Health Care"
+ },
+ "GIS": {
+  "cik": 40704,
+  "market_cap": 16570895331.96674,
+  "sector": "Consumer Staples"
+ },
+ "GKOS": {
+  "cik": 1192448,
+  "market_cap": 16336560286.161804,
+  "sector": "Health Care"
+ },
+ "GL": {
+  "cik": 320335,
+  "market_cap": 10785619148.009521,
+  "sector": "Financials"
+ },
+ "GLPI": {
+  "cik": 1575965,
+  "market_cap": 10950351366.474533,
+  "sector": "Real Estate"
+ },
+ "GLW": {
+  "cik": 24741,
+  "market_cap": 91230994291.00507,
+  "sector": "Information Technology"
+ },
+ "GM": {
+  "cik": 1467858,
+  "market_cap": 76442451029.1377,
+  "sector": "Consumer Discretionary"
+ },
+ "GME": {
+  "cik": 1326380,
+  "market_cap": 10658125676.887436,
+  "sector": "Consumer Discretionary"
+ },
+ "GMED": {
+  "cik": 1237831,
+  "market_cap": 10573125727.5,
+  "sector": "Health Care"
+ },
+ "GNL": {
+  "cik": 1526113,
+  "market_cap": 1354866696.5986633,
+  "sector": "Real Estate"
+ },
+ "GNRC": {
+  "cik": 1474735,
+  "market_cap": 14101905892.90393,
+  "sector": "Industrials"
+ },
+ "GNTX": {
+  "cik": 355811,
+  "market_cap": 4094210838.69619,
+  "sector": "Consumer Discretionary"
+ },
+ "GNW": {
+  "cik": 1276520,
+  "market_cap": 2614738551.425705,
+  "sector": "Financials"
+ },
+ "GO": {
+  "cik": 1771515,
+  "market_cap": 1077923929.9714622,
+  "sector": "Consumer Staples"
+ },
+ "GOLF": {
+  "cik": 1672013,
+  "market_cap": 4788611076.907471,
+  "sector": "Consumer Discretionary"
+ },
+ "GOOG": {
+  "cik": 1652044,
+  "market_cap": 3472287000000.0,
+  "sector": "Communication Services"
+ },
+ "GOOGL": {
+  "cik": 1652044,
+  "market_cap": 3519118049560.547,
+  "sector": "Communication Services"
+ },
+ "GPC": {
+  "cik": 40987,
+  "market_cap": 16298362874.331848,
+  "sector": "Consumer Discretionary"
+ },
+ "GPI": {
+  "cik": 1031203,
+  "market_cap": 3123504232.6882324,
+  "sector": "Consumer Discretionary"
+ },
+ "GPK": {
+  "cik": 1408075,
+  "market_cap": 3123750020.674694,
+  "sector": "Materials"
+ },
+ "GPN": {
+  "cik": 1123360,
+  "market_cap": 23589635941.87912,
+  "sector": "Financials"
+ },
+ "GPOR": {
+  "cik": 874499,
+  "market_cap": 2605710482.5253906,
+  "sector": "Energy"
+ },
+ "GRBK": {
+  "cik": 1373670,
+  "market_cap": 2046959597.4620895,
+  "sector": "Consumer Discretionary"
+ },
+ "GRMN": {
+  "cik": 1121788,
+  "market_cap": 55058829614.55377,
+  "sector": "Consumer Discretionary"
+ },
+ "GS": {
+  "cik": 886982,
+  "market_cap": 234676144012.088,
+  "sector": "Financials"
+ },
+ "GSHD": {
+  "cik": 1726978,
+  "market_cap": 908981062.3168945,
+  "sector": "Financials"
+ },
+ "GT": {
+  "cik": 42582,
+  "market_cap": 849459794.3306437,
+  "sector": "Consumer Discretionary"
+ },
+ "GTES": {
+  "cik": 1718512,
+  "market_cap": 5806296667.562885,
+  "sector": "Industrials"
+ },
+ "GTM": {
+  "cik": 1794515,
+  "market_cap": 742408557.7345536,
+  "sector": "Communication Services"
+ },
+ "GTY": {
+  "cik": 1052752,
+  "market_cap": 1905642114.320938,
+  "sector": "Real Estate"
+ },
+ "GVA": {
+  "cik": 861459,
+  "market_cap": 5958913409.920013,
+  "sector": "Industrials"
+ },
+ "GWRE": {
+  "cik": 1528396,
+  "market_cap": 10713977642.784943,
+  "sector": "Information Technology"
+ },
+ "GWW": {
+  "cik": 277135,
+  "market_cap": 67088885757.22705,
+  "sector": "Industrials"
+ },
+ "GXO": {
+  "cik": 1852244,
+  "market_cap": 6622379263.316883,
+  "sector": "Industrials"
+ },
+ "H": {
+  "cik": 1468174,
+  "market_cap": 17457264352.356567,
+  "sector": "Consumer Discretionary"
+ },
+ "HAE": {
+  "cik": 313143,
+  "market_cap": 6240005076.742218,
+  "sector": "Health Care"
+ },
+ "HAFC": {
+  "cik": 1109242,
+  "market_cap": 812938246.9514847,
+  "sector": "Financials"
+ },
+ "HAL": {
+  "cik": 45012,
+  "market_cap": 26071022678.46839,
+  "sector": "Energy"
+ },
+ "HALO": {
+  "cik": 1159036,
+  "market_cap": 11762411491.241455,
+  "sector": "Health Care"
+ },
+ "HAS": {
+  "cik": 46080,
+  "market_cap": 14877183976.074074,
+  "sector": "Consumer Discretionary"
+ },
+ "HASI": {
+  "cik": 1561894,
+  "market_cap": 4805347124.852875,
+  "sector": "Financials"
+ },
+ "HAYW": {
+  "cik": 1834622,
+  "market_cap": 3180033446.756716,
+  "sector": "Industrials"
+ },
+ "HBAN": {
+  "cik": 49196,
+  "market_cap": 27086803807.749855,
+  "sector": "Financials"
+ },
+ "HCA": {
+  "cik": 860730,
+  "market_cap": 107021898094.94019,
+  "sector": "Health Care"
+ },
+ "HCC": {
+  "cik": 1691303,
+  "market_cap": 4684601223.095673,
+  "sector": "Materials"
+ },
+ "HCI": {
+  "cik": 1400810,
+  "market_cap": 2226583699.1433105,
+  "sector": "Financials"
+ },
+ "HCSG": {
+  "cik": 731012,
+  "market_cap": 1796388625.3227692,
+  "sector": "Industrials"
+ },
+ "HD": {
+  "cik": 354950,
+  "market_cap": 329650453701.9437,
+  "sector": "Consumer Discretionary"
+ },
+ "HE": {
+  "cik": 354707,
+  "market_cap": 1324823803.858101,
+  "sector": "Utilities"
+ },
+ "HFWA": {
+  "cik": 1046025,
+  "market_cap": 968164262.266159,
+  "sector": "Financials"
+ },
+ "HGV": {
+  "cik": 1674168,
+  "market_cap": 2957844531.024067,
+  "sector": "Consumer Discretionary"
+ },
+ "HHH": {
+  "cik": 1981792,
+  "market_cap": 4385543699.871033,
+  "sector": "Real Estate"
+ },
+ "HIG": {
+  "cik": 874766,
+  "market_cap": 34646079062.45526,
+  "sector": "Financials"
+ },
+ "HII": {
+  "cik": 1501585,
+  "market_cap": 12745890588.031006,
+  "sector": "Industrials"
+ },
+ "HIMS": {
+  "cik": 1773751,
+  "market_cap": 2914738671.644804,
+  "sector": "Health Care"
+ },
+ "HL": {
+  "cik": 719413,
+  "market_cap": 7597801838.948984,
+  "sector": "Materials"
+ },
+ "HLI": {
+  "cik": 1302215,
+  "market_cap": 8547100000.0,
+  "sector": "Financials"
+ },
+ "HLIT": {
+  "cik": 851310,
+  "market_cap": 1213113758.7110968,
+  "sector": "Information Technology"
+ },
+ "HLT": {
+  "cik": 1585689,
+  "market_cap": 79703283103.26767,
+  "sector": "Consumer Discretionary"
+ },
+ "HMN": {
+  "cik": 850141,
+  "market_cap": 1893846069.089363,
+  "sector": "Financials"
+ },
+ "HNI": {
+  "cik": 48287,
+  "market_cap": 3679434811.9919662,
+  "sector": "Industrials"
+ },
+ "HOG": {
+  "cik": 793952,
+  "market_cap": 3044919313.974476,
+  "sector": "Consumer Discretionary"
+ },
+ "HOMB": {
+  "cik": 1331520,
+  "market_cap": 5092408939.031847,
+  "sector": "Financials"
+ },
+ "HON": {
+  "cik": 773840,
+  "market_cap": 74953732456.83679,
+  "sector": "Industrials"
+ },
+ "HONA": {
+  "cik": 2089271,
+  "market_cap": 54824313077.46948,
+  "sector": "Industrials"
+ },
+ "HOOD": {
+  "cik": 1783879,
+  "market_cap": 65799909721.37451,
+  "sector": "Financials"
+ },
+ "HOPE": {
+  "cik": 1128361,
+  "market_cap": 1364460039.3487778,
+  "sector": "Financials"
+ },
+ "HP": {
+  "cik": 46765,
+  "market_cap": 3609818614.035187,
+  "sector": "Energy"
+ },
+ "HPE": {
+  "cik": 1645590,
+  "market_cap": 64496620888.74081,
+  "sector": "Information Technology"
+ },
+ "HPQ": {
+  "cik": 47217,
+  "market_cap": 28948388620.288857,
+  "sector": "Information Technology"
+ },
+ "HQY": {
+  "cik": 1428336,
+  "market_cap": 8291449123.30616,
+  "sector": "Health Care"
+ },
+ "HR": {
+  "cik": 1360604,
+  "market_cap": 7075483927.157274,
+  "sector": "Real Estate"
+ },
+ "HRB": {
+  "cik": 12659,
+  "market_cap": 5897041727.288887,
+  "sector": "Consumer Discretionary"
+ },
+ "HRL": {
+  "cik": 48465,
+  "market_cap": 10363613735.754013,
+  "sector": "Consumer Staples"
+ },
+ "HRMY": {
+  "cik": 1802665,
+  "market_cap": 2361847135.4635925,
+  "sector": "Health Care"
+ },
+ "HSIC": {
+  "cik": 1000228,
+  "market_cap": 9421200305.730545,
+  "sector": "Health Care"
+ },
+ "HST": {
+  "cik": 1070750,
+  "market_cap": 16752066263.082592,
+  "sector": "Real Estate"
+ },
+ "HSTM": {
+  "cik": 1095565,
+  "market_cap": 772869793.8473396,
+  "sector": "Health Care"
+ },
+ "HTH": {
+  "cik": 1265131,
+  "market_cap": 1760459434.0,
+  "sector": "Financials"
+ },
+ "HTLD": {
+  "cik": 799233,
+  "market_cap": 770376214.2048969,
+  "sector": "Industrials"
+ },
+ "HTO": {
+  "cik": 766829,
+  "market_cap": 2666725046.933964,
+  "sector": "Utilities"
+ },
+ "HUBB": {
+  "cik": 48898,
+  "market_cap": 23534309253.074646,
+  "sector": "Industrials"
+ },
+ "HUBS": {
+  "cik": 1404655,
+  "market_cap": 7780625324.208923,
+  "sector": "Information Technology"
+ },
+ "HUM": {
+  "cik": 49071,
+  "market_cap": 53504795669.6167,
+  "sector": "Health Care"
+ },
+ "HURN": {
+  "cik": 1289848,
+  "market_cap": 2854737578.681946,
+  "sector": "Industrials"
+ },
+ "HWC": {
+  "cik": 750577,
+  "market_cap": 4045932201.344925,
+  "sector": "Financials"
+ },
+ "HWKN": {
+  "cik": 46250,
+  "market_cap": 2796324532.594208,
+  "sector": "Materials"
+ },
+ "HWM": {
+  "cik": 4281,
+  "market_cap": 98687403075.1619,
+  "sector": "Industrials"
+ },
+ "HXL": {
+  "cik": 717605,
+  "market_cap": 6170463497.896744,
+  "sector": "Industrials"
+ },
+ "IART": {
+  "cik": 917520,
+  "market_cap": 1058093303.278717,
+  "sector": "Health Care"
+ },
+ "IBKR": {
+  "cik": 1381197,
+  "market_cap": 36813858734.44748,
+  "sector": "Financials"
+ },
+ "IBM": {
+  "cik": 51143,
+  "market_cap": 268896329460.24536,
+  "sector": "Information Technology"
+ },
+ "IBOC": {
+  "cik": 315709,
+  "market_cap": 3645001643.4308777,
+  "sector": "Financials"
+ },
+ "IBP": {
+  "cik": 1580905,
+  "market_cap": 5315431161.159973,
+  "sector": "Consumer Discretionary"
+ },
+ "ICE": {
+  "cik": 1571949,
+  "market_cap": 101879890213.10052,
+  "sector": "Financials"
+ },
+ "ICHR": {
+  "cik": 1652535,
+  "market_cap": 1025457425.1421356,
+  "sector": "Information Technology"
+ },
+ "ICUI": {
+  "cik": 883984,
+  "market_cap": 4208199120.355423,
+  "sector": "Health Care"
+ },
+ "IDA": {
+  "cik": 1057877,
+  "market_cap": 8117036105.707977,
+  "sector": "Utilities"
+ },
+ "IDCC": {
+  "cik": 1405495,
+  "market_cap": 6731382519.708252,
+  "sector": "Information Technology"
+ },
+ "IDXX": {
+  "cik": 874716,
+  "market_cap": 57454883751.25,
+  "sector": "Health Care"
+ },
+ "IESC": {
+  "cik": 1048268,
+  "market_cap": 6893588771.040619,
+  "sector": "Industrials"
+ },
+ "IEX": {
+  "cik": 832101,
+  "market_cap": 17020483137.384064,
+  "sector": "Industrials"
+ },
+ "IFF": {
+  "cik": 51253,
+  "market_cap": 19858532836.523132,
+  "sector": "Materials"
+ },
+ "IIPR": {
+  "cik": 1677576,
+  "market_cap": 1239332158.58527,
+  "sector": "Real Estate"
+ },
+ "ILMN": {
+  "cik": 1110803,
+  "market_cap": 35462446984.86328,
+  "sector": "Health Care"
+ },
+ "INCY": {
+  "cik": 879169,
+  "market_cap": 23340859094.35318,
+  "sector": "Health Care"
+ },
+ "INDB": {
+  "cik": 776901,
+  "market_cap": 3220349537.6614532,
+  "sector": "Financials"
+ },
+ "INGM": {
+  "cik": 1897762,
+  "market_cap": 6227465394.734177,
+  "sector": "Information Technology"
+ },
+ "INGR": {
+  "cik": 1046257,
+  "market_cap": 5425244464.75676,
+  "sector": "Consumer Staples"
+ },
+ "INSP": {
+  "cik": 1609550,
+  "market_cap": 1582708724.480484,
+  "sector": "Health Care"
+ },
+ "INSW": {
+  "cik": 1679049,
+  "market_cap": 6043492663.357254,
+  "sector": "Energy"
+ },
+ "INTC": {
+  "cik": 50863,
+  "market_cap": 305612500000.0,
+  "sector": "Information Technology"
+ },
+ "INTU": {
+  "cik": 896878,
+  "market_cap": 73356569361.41968,
+  "sector": "Information Technology"
+ },
+ "INVA": {
+  "cik": 1080014,
+  "market_cap": 1307899149.6845684,
+  "sector": "Health Care"
+ },
+ "INVH": {
+  "cik": 1687229,
+  "market_cap": 15861535322.293938,
+  "sector": "Real Estate"
+ },
+ "INVX": {
+  "cik": 1042893,
+  "market_cap": 1531857816.5440445,
+  "sector": "Energy"
+ },
+ "IOSP": {
+  "cik": 1054905,
+  "market_cap": 1877420200.967865,
+  "sector": "Materials"
+ },
+ "IP": {
+  "cik": 51434,
+  "market_cap": 18124047893.2157,
+  "sector": "Materials"
+ },
+ "IPAR": {
+  "cik": 822663,
+  "market_cap": 3933627488.645958,
+  "sector": "Consumer Staples"
+ },
+ "IPGP": {
+  "cik": 1111928,
+  "market_cap": 2717120230.965271,
+  "sector": "Information Technology"
+ },
+ "IQV": {
+  "cik": 1478242,
+  "market_cap": 45535887597.65625,
+  "sector": "Health Care"
+ },
+ "IR": {
+  "cik": 1699150,
+  "market_cap": 32664721379.131714,
+  "sector": "Industrials"
+ },
+ "IRM": {
+  "cik": 1020569,
+  "market_cap": 34084099196.973267,
+  "sector": "Real Estate"
+ },
+ "IRT": {
+  "cik": 1466085,
+  "market_cap": 3677209111.1008644,
+  "sector": "Real Estate"
+ },
+ "ISRG": {
+  "cik": 1035267,
+  "market_cap": 149919938212.62744,
+  "sector": "Health Care"
+ },
+ "IT": {
+  "cik": 749251,
+  "market_cap": 11159722036.420807,
+  "sector": "Information Technology"
+ },
+ "ITRI": {
+  "cik": 780571,
+  "market_cap": 4399201162.551407,
+  "sector": "Information Technology"
+ },
+ "ITT": {
+  "cik": 216228,
+  "market_cap": 20441963836.66992,
+  "sector": "Industrials"
+ },
+ "ITW": {
+  "cik": 49826,
+  "market_cap": 80013670428.4668,
+  "sector": "Industrials"
+ },
+ "IVT": {
+  "cik": 1307748,
+  "market_cap": 2400955961.881386,
+  "sector": "Real Estate"
+ },
+ "IVZ": {
+  "cik": 914208,
+  "market_cap": 12333181765.546223,
+  "sector": "Financials"
+ },
+ "J": {
+  "cik": 52988,
+  "market_cap": 16875685670.062637,
+  "sector": "Industrials"
+ },
+ "JAZZ": {
+  "cik": 1232524,
+  "market_cap": 15330912944.61267,
+  "sector": "Health Care"
+ },
+ "JBGS": {
+  "cik": 1689796,
+  "market_cap": 732688366.5733337,
+  "sector": "Real Estate"
+ },
+ "JBHT": {
+  "cik": 728535,
+  "market_cap": 21152260550.397156,
+  "sector": "Industrials"
+ },
+ "JBL": {
+  "cik": 898293,
+  "market_cap": 30482501478.088684,
+  "sector": "Information Technology"
+ },
+ "JBLU": {
+  "cik": 1158463,
+  "market_cap": 1256581645.0303383,
+  "sector": "Industrials"
+ },
+ "JBSS": {
+  "cik": 880117,
+  "market_cap": 684165759.3692551,
+  "sector": "Consumer Staples"
+ },
+ "JBTM": {
+  "cik": 1433660,
+  "market_cap": 6657490692.147217,
+  "sector": "Industrials"
+ },
+ "JCI": {
+  "cik": 833444,
+  "market_cap": 84928262644.0,
+  "sector": "Industrials"
+ },
+ "JHX": {
+  "cik": 1159152,
+  "market_cap": 14186549217.09636,
+  "sector": "Materials"
+ },
+ "JJSF": {
+  "cik": 785956,
+  "market_cap": 1676346975.2536469,
+  "sector": "Consumer Staples"
+ },
+ "JKHY": {
+  "cik": 779152,
+  "market_cap": 10918302887.26567,
+  "sector": "Financials"
+ },
+ "JLL": {
+  "cik": 1037976,
+  "market_cap": 16485667030.995544,
+  "sector": "Real Estate"
+ },
+ "JNJ": {
+  "cik": 200406,
+  "market_cap": 625419177720.6884,
+  "sector": "Health Care"
+ },
+ "JOE": {
+  "cik": 745308,
+  "market_cap": 3557674044.31493,
+  "sector": "Real Estate"
+ },
+ "JPM": {
+  "cik": 19617,
+  "market_cap": 826399129589.1316,
+  "sector": "Financials"
+ },
+ "JXN": {
+  "cik": 1822993,
+  "market_cap": 7476577333.47966,
+  "sector": "Financials"
+ },
+ "KAI": {
+  "cik": 886346,
+  "market_cap": 3186508720.2372437,
+  "sector": "Industrials"
+ },
+ "KALU": {
+  "cik": 811596,
+  "market_cap": 1750091812.4087677,
+  "sector": "Materials"
+ },
+ "KBH": {
+  "cik": 795266,
+  "market_cap": 2426256067.0233154,
+  "sector": "Consumer Discretionary"
+ },
+ "KD": {
+  "cik": 1867072,
+  "market_cap": 3807636451.7261734,
+  "sector": "Information Technology"
+ },
+ "KDP": {
+  "cik": 1418135,
+  "market_cap": 45591769725.0,
+  "sector": "Consumer Staples"
+ },
+ "KEX": {
+  "cik": 56047,
+  "market_cap": 6686679809.5703125,
+  "sector": "Industrials"
+ },
+ "KEY": {
+  "cik": 91576,
+  "market_cap": 19134354300.493492,
+  "sector": "Financials"
+ },
+ "KEYS": {
+  "cik": 1601046,
+  "market_cap": 51510171072.08618,
+  "sector": "Information Technology"
+ },
+ "KFY": {
+  "cik": 56679,
+  "market_cap": 3750139063.468872,
+  "sector": "Industrials"
+ },
+ "KGS": {
+  "cik": 1767042,
+  "market_cap": 4785016897.344875,
+  "sector": "Energy"
+ },
+ "KHC": {
+  "cik": 1637459,
+  "market_cap": 29169544506.888153,
+  "sector": "Consumer Staples"
+ },
+ "KIM": {
+  "cik": 879101,
+  "market_cap": 16890476616.848671,
+  "sector": "Real Estate"
+ },
+ "KKR": {
+  "cik": 1404912,
+  "market_cap": 83200934846.65565,
+  "sector": "Financials"
+ },
+ "KLAC": {
+  "cik": 319201,
+  "market_cap": 181672042768.8681,
+  "sector": "Information Technology"
+ },
+ "KLIC": {
+  "cik": 56978,
+  "market_cap": 2933403322.6140747,
+  "sector": "Information Technology"
+ },
+ "KMB": {
+  "cik": 55785,
+  "market_cap": 33750391082.803528,
+  "sector": "Consumer Staples"
+ },
+ "KMI": {
+  "cik": 1506307,
+  "market_cap": 75965085909.67633,
+  "sector": "Energy"
+ },
+ "KMPR": {
+  "cik": 860748,
+  "market_cap": 1782450818.5,
+  "sector": "Financials"
+ },
+ "KMT": {
+  "cik": 55242,
+  "market_cap": 1930536478.2380314,
+  "sector": "Industrials"
+ },
+ "KMX": {
+  "cik": 1170010,
+  "market_cap": 8561146250.403156,
+  "sector": "Consumer Discretionary"
+ },
+ "KN": {
+  "cik": 1587523,
+  "market_cap": 2887291426.168762,
+  "sector": "Information Technology"
+ },
+ "KNF": {
+  "cik": 1955520,
+  "market_cap": 2986323560.845642,
+  "sector": "Materials"
+ },
+ "KNSL": {
+  "cik": 1669162,
+  "market_cap": 9206117553.401642,
+  "sector": "Financials"
+ },
+ "KNTK": {
+  "cik": 1692787,
+  "market_cap": 4470542137.145996,
+  "sector": "Energy"
+ },
+ "KNX": {
+  "cik": 1492691,
+  "market_cap": 9667325930.648804,
+  "sector": "Industrials"
+ },
+ "KO": {
+  "cik": 21344,
+  "market_cap": 407390137996.1359,
+  "sector": "Consumer Staples"
+ },
+ "KOP": {
+  "cik": 1315257,
+  "market_cap": 580245285.0845776,
+  "sector": "Materials"
+ },
+ "KR": {
+  "cik": 56873,
+  "market_cap": 39905032790.02313,
+  "sector": "Consumer Staples"
+ },
+ "KRG": {
+  "cik": 1286043,
+  "market_cap": 4844245282.237047,
+  "sector": "Real Estate"
+ },
+ "KRMN": {
+  "cik": 2040127,
+  "market_cap": 4907723045.455688,
+  "sector": "Industrials"
+ },
+ "KRYS": {
+  "cik": 1711279,
+  "market_cap": 10456170776.06836,
+  "sector": "Health Care"
+ },
+ "KSS": {
+  "cik": 885639,
+  "market_cap": 2539989880.9923096,
+  "sector": "Consumer Discretionary"
+ },
+ "KTB": {
+  "cik": 1760965,
+  "market_cap": 3876359233.528824,
+  "sector": "Consumer Discretionary"
+ },
+ "KTOS": {
+  "cik": 1069258,
+  "market_cap": 6052993569.482574,
+  "sector": "Industrials"
+ },
+ "KWR": {
+  "cik": 81362,
+  "market_cap": 2379367297.4685974,
+  "sector": "Materials"
+ },
+ "L": {
+  "cik": 60086,
+  "market_cap": 21472274983.114243,
+  "sector": "Financials"
+ },
+ "LAD": {
+  "cik": 1023128,
+  "market_cap": 6228590995.464111,
+  "sector": "Consumer Discretionary"
+ },
+ "LAMR": {
+  "cik": 1090425,
+  "market_cap": 15553757765.367737,
+  "sector": "Real Estate"
+ },
+ "LAUR": {
+  "cik": 912766,
+  "market_cap": 4430745897.3072815,
+  "sector": "Consumer Discretionary"
+ },
+ "LAZ": {
+  "cik": 1311370,
+  "market_cap": 3788612112.0128326,
+  "sector": "Financials"
+ },
+ "LBRT": {
+  "cik": 1694028,
+  "market_cap": 2210828750.0,
+  "sector": "Energy"
+ },
+ "LCII": {
+  "cik": 763744,
+  "market_cap": 2418078957.2416306,
+  "sector": "Consumer Discretionary"
+ },
+ "LDOS": {
+  "cik": 1336920,
+  "market_cap": 17046318490.592422,
+  "sector": "Industrials"
+ },
+ "LEA": {
+  "cik": 842162,
+  "market_cap": 4881853697.7704315,
+  "sector": "Consumer Discretionary"
+ },
+ "LECO": {
+  "cik": 59527,
+  "market_cap": 14250322991.148315,
+  "sector": "Industrials"
+ },
+ "LEN": {
+  "cik": 920760,
+  "market_cap": 15252257320.632935,
+  "sector": "Consumer Discretionary"
+ },
+ "LEU": {
+  "cik": 1065059,
+  "market_cap": 1737755446.4263916,
+  "sector": "Energy"
+ },
+ "LFST": {
+  "cik": 1845257,
+  "market_cap": 5588803570.284374,
+  "sector": "Health Care"
+ },
+ "LFUS": {
+  "cik": 889331,
+  "market_cap": 9979783594.000946,
+  "sector": "Information Technology"
+ },
+ "LGIH": {
+  "cik": 1580670,
+  "market_cap": 767689149.4785233,
+  "sector": "Consumer Discretionary"
+ },
+ "LGND": {
+  "cik": 886163,
+  "market_cap": 5743057017.44751,
+  "sector": "Health Care"
+ },
+ "LH": {
+  "cik": 920148,
+  "market_cap": 31184048693.847656,
+  "sector": "Health Care"
+ },
+ "LHX": {
+  "cik": 202058,
+  "market_cap": 50989208042.83255,
+  "sector": "Industrials"
+ },
+ "LIF": {
+  "cik": 1581760,
+  "market_cap": 3204808606.374359,
+  "sector": "Information Technology"
+ },
+ "LII": {
+  "cik": 1069202,
+  "market_cap": 12084470669.126709,
+  "sector": "Industrials"
+ },
+ "LIN": {
+  "cik": 1707925,
+  "market_cap": 235032527574.00497,
+  "sector": "Materials"
+ },
+ "LITE": {
+  "cik": 1633978,
+  "market_cap": 56862550335.69336,
+  "sector": "Information Technology"
+ },
+ "LIVN": {
+  "cik": 1639691,
+  "market_cap": 5294944232.38044,
+  "sector": "Health Care"
+ },
+ "LKFN": {
+  "cik": 721994,
+  "market_cap": 1281248624.1163254,
+  "sector": "Financials"
+ },
+ "LKQ": {
+  "cik": 1065696,
+  "market_cap": 4838471155.346445,
+  "sector": "Consumer Discretionary"
+ },
+ "LLY": {
+  "cik": 59478,
+  "market_cap": 1270372696192.5347,
+  "sector": "Health Care"
+ },
+ "LMAT": {
+  "cik": 1158895,
+  "market_cap": 1684718468.8858109,
+  "sector": "Health Care"
+ },
+ "LMT": {
+  "cik": 936468,
+  "market_cap": 144913832456.72852,
+  "sector": "Industrials"
+ },
+ "LNC": {
+  "cik": 59558,
+  "market_cap": 7571220784.541206,
+  "sector": "Financials"
+ },
+ "LNG": {
+  "cik": 3570,
+  "market_cap": 64961348124.590576,
+  "sector": "Energy"
+ },
+ "LNN": {
+  "cik": 836157,
+  "market_cap": 936752258.5072327,
+  "sector": "Materials"
+ },
+ "LNTH": {
+  "cik": 1521036,
+  "market_cap": 6701682869.945709,
+  "sector": "Health Care"
+ },
+ "LOAR": {
+  "cik": 2000178,
+  "market_cap": 7379061696.104439,
+  "sector": "Industrials"
+ },
+ "LOPE": {
+  "cik": 1434588,
+  "market_cap": 2835494003.47596,
+  "sector": "Consumer Discretionary"
+ },
+ "LOW": {
+  "cik": 60667,
+  "market_cap": 123430541520.0,
+  "sector": "Consumer Discretionary"
+ },
+ "LPG": {
+  "cik": 1596993,
+  "market_cap": 2202297506.907566,
+  "sector": "Energy"
+ },
+ "LPX": {
+  "cik": 60519,
+  "market_cap": 4797703931.090164,
+  "sector": "Industrials"
+ },
+ "LQDA": {
+  "cik": 1819576,
+  "market_cap": 5612730354.6749115,
+  "sector": "Health Care"
+ },
+ "LQDT": {
+  "cik": 1235468,
+  "market_cap": 1065609994.5468597,
+  "sector": "Industrials"
+ },
+ "LRCX": {
+  "cik": 707549,
+  "market_cap": 226374770144.86694,
+  "sector": "Information Technology"
+ },
+ "LRN": {
+  "cik": 1157408,
+  "market_cap": 3408900499.8777084,
+  "sector": "Consumer Discretionary"
+ },
+ "LSCC": {
+  "cik": 855658,
+  "market_cap": 25695915332.54698,
+  "sector": "Information Technology"
+ },
+ "LSTR": {
+  "cik": 853816,
+  "market_cap": 5084656838.674164,
+  "sector": "Industrials"
+ },
+ "LTC": {
+  "cik": 887905,
+  "market_cap": 2523006023.8416824,
+  "sector": "Real Estate"
+ },
+ "LTH": {
+  "cik": 1869198,
+  "market_cap": 9866831867.473549,
+  "sector": "Consumer Discretionary"
+ },
+ "LULU": {
+  "cik": 1397187,
+  "market_cap": 10051941789.209747,
+  "sector": "Consumer Discretionary"
+ },
+ "LUMN": {
+  "cik": 18926,
+  "market_cap": 5278938388.24653,
+  "sector": "Communication Services"
+ },
+ "LUV": {
+  "cik": 92380,
+  "market_cap": 20959878560.16655,
+  "sector": "Industrials"
+ },
+ "LVS": {
+  "cik": 1300514,
+  "market_cap": 23023078449.128815,
+  "sector": "Consumer Discretionary"
+ },
+ "LW": {
+  "cik": 1679273,
+  "market_cap": 6956535000.289906,
+  "sector": "Consumer Staples"
+ },
+ "LYB": {
+  "cik": 1489393,
+  "market_cap": 15648169182.03711,
+  "sector": "Materials"
+ },
+ "LYFT": {
+  "cik": 1759509,
+  "market_cap": 5914076496.994013,
+  "sector": "Industrials"
+ },
+ "LYV": {
+  "cik": 1335258,
+  "market_cap": 45814695179.20203,
+  "sector": "Communication Services"
+ },
+ "LZ": {
+  "cik": 1286139,
+  "market_cap": 668894686.2016125,
+  "sector": "Industrials"
+ },
+ "LZB": {
+  "cik": 57131,
+  "market_cap": 861524284.8062534,
+  "sector": "Consumer Discretionary"
+ },
+ "M": {
+  "cik": 794367,
+  "market_cap": 4623123611.86219,
+  "sector": "Consumer Discretionary"
+ },
+ "MA": {
+  "cik": 1141391,
+  "market_cap": 603931113525.3906,
+  "sector": "Financials"
+ },
+ "MAC": {
+  "cik": 912242,
+  "market_cap": 6521865625.0,
+  "sector": "Real Estate"
+ },
+ "MAN": {
+  "cik": 871763,
+  "market_cap": 2067637599.622879,
+  "sector": "Industrials"
+ },
+ "MANH": {
+  "cik": 1056696,
+  "market_cap": 13757185069.172668,
+  "sector": "Information Technology"
+ },
+ "MAR": {
+  "cik": 1048286,
+  "market_cap": 105234325379.69064,
+  "sector": "Consumer Discretionary"
+ },
+ "MARA": {
+  "cik": 1507605,
+  "market_cap": 1836306261.5497112,
+  "sector": "Information Technology"
+ },
+ "MAS": {
+  "cik": 62996,
+  "market_cap": 14854786606.552307,
+  "sector": "Industrials"
+ },
+ "MAT": {
+  "cik": 63276,
+  "market_cap": 3977015087.1276855,
+  "sector": "Consumer Discretionary"
+ },
+ "MATW": {
+  "cik": 63296,
+  "market_cap": 601477857.9982567,
+  "sector": "Consumer Discretionary"
+ },
+ "MATX": {
+  "cik": 3453,
+  "market_cap": 5930514808.228546,
+  "sector": "Industrials"
+ },
+ "MBC": {
+  "cik": 1941365,
+  "market_cap": 1019770231.018198,
+  "sector": "Industrials"
+ },
+ "MBGL": {
+  "cik": 2090312,
+  "market_cap": 7412392862.921143,
+  "sector": "Industrials"
+ },
+ "MBIN": {
+  "cik": 1629019,
+  "market_cap": 2010810059.699833,
+  "sector": "Financials"
+ },
+ "MCD": {
+  "cik": 63908,
+  "market_cap": 204776395962.8037,
+  "sector": "Consumer Discretionary"
+ },
+ "MCHP": {
+  "cik": 827054,
+  "market_cap": 36664347245.744835,
+  "sector": "Information Technology"
+ },
+ "MCK": {
+  "cik": 927653,
+  "market_cap": 127789738647.19434,
+  "sector": "Health Care"
+ },
+ "MCO": {
+  "cik": 1059556,
+  "market_cap": 83167484631.34766,
+  "sector": "Financials"
+ },
+ "MCRI": {
+  "cik": 907242,
+  "market_cap": 1873823406.25,
+  "sector": "Consumer Discretionary"
+ },
+ "MCY": {
+  "cik": 64996,
+  "market_cap": 4017337048.69693,
+  "sector": "Financials"
+ },
+ "MD": {
+  "cik": 893949,
+  "market_cap": 2190617108.1653137,
+  "sector": "Health Care"
+ },
+ "MDLZ": {
+  "cik": 1103982,
+  "market_cap": 81519993539.11609,
+  "sector": "Consumer Staples"
+ },
+ "MDT": {
+  "cik": 1613103,
+  "market_cap": 114496270624.53232,
+  "sector": "Health Care"
+ },
+ "MDU": {
+  "cik": 67716,
+  "market_cap": 3937375124.4672737,
+  "sector": "Utilities"
+ },
+ "MEDP": {
+  "cik": 1668397,
+  "market_cap": 18094324376.260498,
+  "sector": "Health Care"
+ },
+ "MET": {
+  "cik": 1099219,
+  "market_cap": 58369704515.7721,
+  "sector": "Financials"
+ },
+ "META": {
+  "cik": 1326801,
+  "market_cap": 1854275778808.5938,
+  "sector": "Communication Services"
+ },
+ "MFP": {
+  "cik": 2088281,
+  "market_cap": 2277534594.388962,
+  "sector": "Industrials"
+ },
+ "MGEE": {
+  "cik": 1161728,
+  "market_cap": 2860970651.5143585,
+  "sector": "Utilities"
+ },
+ "MGM": {
+  "cik": 789570,
+  "market_cap": 8372119038.836346,
+  "sector": "Consumer Discretionary"
+ },
+ "MGRC": {
+  "cik": 752714,
+  "market_cap": 3021178780.0,
+  "sector": "Industrials"
+ },
+ "MGY": {
+  "cik": 1698990,
+  "market_cap": 6074553790.584581,
+  "sector": "Energy"
+ },
+ "MHK": {
+  "cik": 851968,
+  "market_cap": 7906732391.323334,
+  "sector": "Consumer Discretionary"
+ },
+ "MHO": {
+  "cik": 799292,
+  "market_cap": 2878091024.40818,
+  "sector": "Consumer Discretionary"
+ },
+ "MIDD": {
+  "cik": 769520,
+  "market_cap": 5684426891.152542,
+  "sector": "Industrials"
+ },
+ "MIR": {
+  "cik": 1809987,
+  "market_cap": 5545768809.459686,
+  "sector": "Information Technology"
+ },
+ "MKC": {
+  "cik": 63754,
+  "market_cap": 12826759287.643433,
+  "sector": "Consumer Staples"
+ },
+ "MKSI": {
+  "cik": 1049502,
+  "market_cap": 12759983426.138687,
+  "sector": "Information Technology"
+ },
+ "MLI": {
+  "cik": 89439,
+  "market_cap": 11400059959.998745,
+  "sector": "Industrials"
+ },
+ "MLKN": {
+  "cik": 66382,
+  "market_cap": 944621153.8559532,
+  "sector": "Industrials"
+ },
+ "MLM": {
+  "cik": 916076,
+  "market_cap": 40256617566.10443,
+  "sector": "Materials"
+ },
+ "MMI": {
+  "cik": 1578732,
+  "market_cap": 827726513.1116066,
+  "sector": "Real Estate"
+ },
+ "MMM": {
+  "cik": 66740,
+  "market_cap": 98519662471.16022,
+  "sector": "Industrials"
+ },
+ "MMS": {
+  "cik": 1032220,
+  "market_cap": 3192115189.5,
+  "sector": "Industrials"
+ },
+ "MMSI": {
+  "cik": 856982,
+  "market_cap": 5099968709.841583,
+  "sector": "Health Care"
+ },
+ "MNST": {
+  "cik": 865752,
+  "market_cap": 86737355952.05353,
+  "sector": "Consumer Staples"
+ },
+ "MO": {
+  "cik": 764180,
+  "market_cap": 129382121218.13736,
+  "sector": "Consumer Staples"
+ },
+ "MOG-A": {
+  "cik": 67887,
+  "market_cap": 10808613556.113281,
+  "sector": "Industrials"
+ },
+ "MOH": {
+  "cik": 1179929,
+  "market_cap": 12134412350.463867,
+  "sector": "Health Care"
+ },
+ "MORN": {
+  "cik": 1289419,
+  "market_cap": 8348840814.289932,
+  "sector": "Financials"
+ },
+ "MP": {
+  "cik": 1801368,
+  "market_cap": 7624521415.124603,
+  "sector": "Materials"
+ },
+ "MPC": {
+  "cik": 1510295,
+  "market_cap": 102533340173.85498,
+  "sector": "Energy"
+ },
+ "MPWR": {
+  "cik": 1280452,
+  "market_cap": 69546096937.5,
+  "sector": "Information Technology"
+ },
+ "MRCY": {
+  "cik": 1049521,
+  "market_cap": 5263068820.81604,
+  "sector": "Industrials"
+ },
+ "MRK": {
+  "cik": 310158,
+  "market_cap": 340401129113.0397,
+  "sector": "Health Care"
+ },
+ "MRNA": {
+  "cik": 1682852,
+  "market_cap": 101559864725.0,
+  "sector": "Health Care"
+ },
+ "MRP": {
+  "cik": 2017206,
+  "market_cap": 3761143127.2050877,
+  "sector": "Real Estate"
+ },
+ "MRSH": {
+  "cik": 62709,
+  "market_cap": 102487602317.84818,
+  "sector": "Financials"
+ },
+ "MRTN": {
+  "cik": 799167,
+  "market_cap": 949725219.8154364,
+  "sector": "Industrials"
+ },
+ "MRVL": {
+  "cik": 1835632,
+  "market_cap": 140178279711.91406,
+  "sector": "Information Technology"
+ },
+ "MS": {
+  "cik": 895421,
+  "market_cap": 260700075749.28107,
+  "sector": "Financials"
+ },
+ "MSA": {
+  "cik": 66570,
+  "market_cap": 7353768241.482971,
+  "sector": "Industrials"
+ },
+ "MSCI": {
+  "cik": 1408198,
+  "market_cap": 46727397094.72656,
+  "sector": "Financials"
+ },
+ "MSEX": {
+  "cik": 66004,
+  "market_cap": 1059210305.7972984,
+  "sector": "Utilities"
+ },
+ "MSFT": {
+  "cik": 789019,
+  "market_cap": 3429713664700.1436,
+  "sector": "Information Technology"
+ },
+ "MSGK": {
+  "cik": 1636519,
+  "market_cap": 10717579632.163574,
+  "sector": "Communication Services"
+ },
+ "MSI": {
+  "cik": 68505,
+  "market_cap": 94857038167.02148,
+  "sector": "Information Technology"
+ },
+ "MSM": {
+  "cik": 1003078,
+  "market_cap": 6804652607.053413,
+  "sector": "Industrials"
+ },
+ "MTB": {
+  "cik": 36270,
+  "market_cap": 27453349600.745697,
+  "sector": "Financials"
+ },
+ "MTCH": {
+  "cik": 891103,
+  "market_cap": 9642698927.347687,
+  "sector": "Communication Services"
+ },
+ "MTD": {
+  "cik": 1037646,
+  "market_cap": 33563667177.4823,
+  "sector": "Health Care"
+ },
+ "MTDR": {
+  "cik": 1520006,
+  "market_cap": 5715909511.118294,
+  "sector": "Energy"
+ },
+ "MTG": {
+  "cik": 876437,
+  "market_cap": 5240323907.51725,
+  "sector": "Financials"
+ },
+ "MTH": {
+  "cik": 833079,
+  "market_cap": 3634758236.537552,
+  "sector": "Consumer Discretionary"
+ },
+ "MTN": {
+  "cik": 812011,
+  "market_cap": 4403466014.39743,
+  "sector": "Consumer Discretionary"
+ },
+ "MTRN": {
+  "cik": 1104657,
+  "market_cap": 4399065926.817993,
+  "sector": "Materials"
+ },
+ "MTSI": {
+  "cik": 1493594,
+  "market_cap": 17701836574.125183,
+  "sector": "Information Technology"
+ },
+ "MTUS": {
+  "cik": 1598428,
+  "market_cap": 711715921.5,
+  "sector": "Materials"
+ },
+ "MTX": {
+  "cik": 891014,
+  "market_cap": 1718384894.8557472,
+  "sector": "Materials"
+ },
+ "MTZ": {
+  "cik": 15615,
+  "market_cap": 15169630656.100433,
+  "sector": "Industrials"
+ },
+ "MU": {
+  "cik": 723125,
+  "market_cap": 805422115784.7163,
+  "sector": "Information Technology"
+ },
+ "MUR": {
+  "cik": 717423,
+  "market_cap": 4363087677.506447,
+  "sector": "Energy"
+ },
+ "MUSA": {
+  "cik": 1573516,
+  "market_cap": 8953121854.976898,
+  "sector": "Consumer Discretionary"
+ },
+ "MWA": {
+  "cik": 1350593,
+  "market_cap": 3493159366.4898376,
+  "sector": "Industrials"
+ },
+ "MXL": {
+  "cik": 1288469,
+  "market_cap": 4104100221.9450073,
+  "sector": "Information Technology"
+ },
+ "MYRG": {
+  "cik": 700923,
+  "market_cap": 5025064229.869141,
+  "sector": "Industrials"
+ },
+ "NABL": {
+  "cik": 1834488,
+  "market_cap": 920708695.5213146,
+  "sector": "Information Technology"
+ },
+ "NATL": {
+  "cik": 1974138,
+  "market_cap": 3767976369.9860153,
+  "sector": "Financials"
+ },
+ "NAVI": {
+  "cik": 2152623,
+  "market_cap": 569260717.9814157,
+  "sector": "Financials"
+ },
+ "NBHC": {
+  "cik": 1475841,
+  "market_cap": 1358788419.2629852,
+  "sector": "Financials"
+ },
+ "NBIX": {
+  "cik": 914475,
+  "market_cap": 16523943469.75,
+  "sector": "Health Care"
+ },
+ "NBTB": {
+  "cik": 790359,
+  "market_cap": 2309978178.3333206,
+  "sector": "Financials"
+ },
+ "NCLH": {
+  "cik": 1513761,
+  "market_cap": 8087840866.769485,
+  "sector": "Consumer Discretionary"
+ },
+ "NDAQ": {
+  "cik": 1120193,
+  "market_cap": 64103748553.53834,
+  "sector": "Financials"
+ },
+ "NDSN": {
+  "cik": 72331,
+  "market_cap": 18022507149.842285,
+  "sector": "Industrials"
+ },
+ "NE": {
+  "cik": 1895262,
+  "market_cap": 6788820446.887379,
+  "sector": "Energy"
+ },
+ "NEM": {
+  "cik": 1164727,
+  "market_cap": 110538981942.67932,
+  "sector": "Materials"
+ },
+ "NEO": {
+  "cik": 1077183,
+  "market_cap": 2378178258.1120396,
+  "sector": "Health Care"
+ },
+ "NEOG": {
+  "cik": 711377,
+  "market_cap": 2274748890.9354286,
+  "sector": "Health Care"
+ },
+ "NEU": {
+  "cik": 1282637,
+  "market_cap": 6311287428.586426,
+  "sector": "Materials"
+ },
+ "NFG": {
+  "cik": 70145,
+  "market_cap": 6680576872.715927,
+  "sector": "Utilities"
+ },
+ "NFLX": {
+  "cik": 1065280,
+  "market_cap": 258821716653.48514,
+  "sector": "Communication Services"
+ },
+ "NGVT": {
+  "cik": 1653477,
+  "market_cap": 1895436500.3681183,
+  "sector": "Materials"
+ },
+ "NHC": {
+  "cik": 1047335,
+  "market_cap": 2895076780.008789,
+  "sector": "Health Care"
+ },
+ "NHI": {
+  "cik": 877860,
+  "market_cap": 3174007214.5341644,
+  "sector": "Real Estate"
+ },
+ "NI": {
+  "cik": 1111711,
+  "market_cap": 20956722310.255363,
+  "sector": "Utilities"
+ },
+ "NIC": {
+  "cik": 1174850,
+  "market_cap": 2976576742.6364136,
+  "sector": "Financials"
+ },
+ "NJR": {
+  "cik": 356309,
+  "market_cap": 5246657662.861855,
+  "sector": "Utilities"
+ },
+ "NKE": {
+  "cik": 320187,
+  "market_cap": 49601961282.34863,
+  "sector": "Consumer Discretionary"
+ },
+ "NLY": {
+  "cik": 1043219,
+  "market_cap": 14236683663.603302,
+  "sector": "Financials"
+ },
+ "NMIH": {
+  "cik": 1547903,
+  "market_cap": 2823524710.6030884,
+  "sector": "Financials"
+ },
+ "NNN": {
+  "cik": 751364,
+  "market_cap": 8031466861.575588,
+  "sector": "Real Estate"
+ },
+ "NOC": {
+  "cik": 1133421,
+  "market_cap": 82788080964.75,
+  "sector": "Industrials"
+ },
+ "NOG": {
+  "cik": 1104485,
+  "market_cap": 2241843943.779316,
+  "sector": "Energy"
+ },
+ "NOV": {
+  "cik": 1021860,
+  "market_cap": 6399399485.447445,
+  "sector": "Energy"
+ },
+ "NOVT": {
+  "cik": 1076930,
+  "market_cap": 5443321878.026108,
+  "sector": "Information Technology"
+ },
+ "NOW": {
+  "cik": 1373715,
+  "market_cap": 83299500000.0,
+  "sector": "Information Technology"
+ },
+ "NPK": {
+  "cik": 80172,
+  "market_cap": 1115398529.2292786,
+  "sector": "Industrials"
+ },
+ "NPO": {
+  "cik": 1164863,
+  "market_cap": 5581106188.027496,
+  "sector": "Industrials"
+ },
+ "NRG": {
+  "cik": 1013871,
+  "market_cap": 22600390068.986816,
+  "sector": "Utilities"
+ },
+ "NSC": {
+  "cik": 702165,
+  "market_cap": 75199422225.27203,
+  "sector": "Industrials"
+ },
+ "NSIT": {
+  "cik": 932696,
+  "market_cap": 5100315875.66098,
+  "sector": "Industrials"
+ },
+ "NSP": {
+  "cik": 1000753,
+  "market_cap": 1653751955.6469955,
+  "sector": "Industrials"
+ },
+ "NSSC": {
+  "cik": 69633,
+  "market_cap": 1115259876.5756607,
+  "sector": "Information Technology"
+ },
+ "NTAP": {
+  "cik": 1002047,
+  "market_cap": 39400231377.11041,
+  "sector": "Information Technology"
+ },
+ "NTCT": {
+  "cik": 1078075,
+  "market_cap": 2884633326.584053,
+  "sector": "Information Technology"
+ },
+ "NTNX": {
+  "cik": 1618732,
+  "market_cap": 13689502976.632263,
+  "sector": "Information Technology"
+ },
+ "NTRS": {
+  "cik": 73124,
+  "market_cap": 28306900683.739105,
+  "sector": "Financials"
+ },
+ "NTST": {
+  "cik": 1798100,
+  "market_cap": 2429741620.2900696,
+  "sector": "Real Estate"
+ },
+ "NUE": {
+  "cik": 73309,
+  "market_cap": 63850406014.4003,
+  "sector": "Materials"
+ },
+ "NVDA": {
+  "cik": 1045810,
+  "market_cap": 3362640014648.4375,
+  "sector": "Information Technology"
+ },
+ "NVR": {
+  "cik": 906163,
+  "market_cap": 12620858337.257812,
+  "sector": "Consumer Discretionary"
+ },
+ "NVST": {
+  "cik": 1757073,
+  "market_cap": 3760088918.4334793,
+  "sector": "Health Care"
+ },
+ "NVT": {
+  "cik": 1720635,
+  "market_cap": 19352984010.8107,
+  "sector": "Industrials"
+ },
+ "NWBI": {
+  "cik": 1471265,
+  "market_cap": 1874774898.148367,
+  "sector": "Financials"
+ },
+ "NWL": {
+  "cik": 814453,
+  "market_cap": 2436719910.621643,
+  "sector": "Consumer Discretionary"
+ },
+ "NWN": {
+  "cik": 1733998,
+  "market_cap": 2053322732.2562866,
+  "sector": "Utilities"
+ },
+ "NWS": {
+  "cik": 1564708,
+  "market_cap": 16340697331.237793,
+  "sector": "Communication Services"
+ },
+ "NWSA": {
+  "cik": 1564708,
+  "market_cap": 14452100544.548035,
+  "sector": "Communication Services"
+ },
+ "NX": {
+  "cik": 1423221,
+  "market_cap": 716212264.7126255,
+  "sector": "Industrials"
+ },
+ "NXPI": {
+  "cik": 1413447,
+  "market_cap": 67837544882.50244,
+  "sector": "Information Technology"
+ },
+ "NXRT": {
+  "cik": 1620393,
+  "market_cap": 407008528.88718414,
+  "sector": "Real Estate"
+ },
+ "NXST": {
+  "cik": 1142417,
+  "market_cap": 6645013824.916626,
+  "sector": "Communication Services"
+ },
+ "NXT": {
+  "cik": 1852131,
+  "market_cap": 11671110039.514046,
+  "sector": "Industrials"
+ },
+ "NYT": {
+  "cik": 71691,
+  "market_cap": 12868685826.965332,
+  "sector": "Communication Services"
+ },
+ "O": {
+  "cik": 726728,
+  "market_cap": 56784032865.4162,
+  "sector": "Real Estate"
+ },
+ "OC": {
+  "cik": 1370946,
+  "market_cap": 9960298766.884857,
+  "sector": "Industrials"
+ },
+ "ODFL": {
+  "cik": 878927,
+  "market_cap": 35558363903.1503,
+  "sector": "Industrials"
+ },
+ "OFG": {
+  "cik": 1030469,
+  "market_cap": 1796221433.0726395,
+  "sector": "Financials"
+ },
+ "OGS": {
+  "cik": 1587732,
+  "market_cap": 5344743472.800079,
+  "sector": "Utilities"
+ },
+ "OHI": {
+  "cik": 888491,
+  "market_cap": 14692907188.50708,
+  "sector": "Real Estate"
+ },
+ "OI": {
+  "cik": 812074,
+  "market_cap": 660414773.4375467,
+  "sector": "Materials"
+ },
+ "OII": {
+  "cik": 73756,
+  "market_cap": 3369635430.5435944,
+  "sector": "Energy"
+ },
+ "OKE": {
+  "cik": 1039684,
+  "market_cap": 60144972651.79102,
+  "sector": "Energy"
+ },
+ "OKTA": {
+  "cik": 1660134,
+  "market_cap": 43459395000.0,
+  "sector": "Information Technology"
+ },
+ "OLED": {
+  "cik": 1005284,
+  "market_cap": 3343918217.5580597,
+  "sector": "Information Technology"
+ },
+ "OLLI": {
+  "cik": 1639300,
+  "market_cap": 5967828629.728226,
+  "sector": "Consumer Discretionary"
+ },
+ "OLN": {
+  "cik": 74303,
+  "market_cap": 1705525665.3089733,
+  "sector": "Materials"
+ },
+ "OMC": {
+  "cik": 29989,
+  "market_cap": 24856403918.467804,
+  "sector": "Communication Services"
+ },
+ "OMCL": {
+  "cik": 926326,
+  "market_cap": 1489779123.1868591,
+  "sector": "Health Care"
+ },
+ "ON": {
+  "cik": 1097864,
+  "market_cap": 26296168419.95198,
+  "sector": "Information Technology"
+ },
+ "ONB": {
+  "cik": 707179,
+  "market_cap": 8075808444.293976,
+  "sector": "Financials"
+ },
+ "ONTO": {
+  "cik": 704532,
+  "market_cap": 8206408750.964783,
+  "sector": "Information Technology"
+ },
+ "OPCH": {
+  "cik": 1014739,
+  "market_cap": 4723184769.979294,
+  "sector": "Health Care"
+ },
+ "OPLN": {
+  "cik": 1395942,
+  "market_cap": 4435261819.809265,
+  "sector": "Industrials"
+ },
+ "ORA": {
+  "cik": 1296445,
+  "market_cap": 5214838663.19767,
+  "sector": "Utilities"
+ },
+ "ORCL": {
+  "cik": 1341439,
+  "market_cap": 361852667926.58234,
+  "sector": "Information Technology"
+ },
+ "ORI": {
+  "cik": 74260,
+  "market_cap": 9388486697.91809,
+  "sector": "Financials"
+ },
+ "ORLY": {
+  "cik": 898173,
+  "market_cap": 72858103968.52982,
+  "sector": "Consumer Discretionary"
+ },
+ "OSIS": {
+  "cik": 1039065,
+  "market_cap": 2915842831.2402954,
+  "sector": "Information Technology"
+ },
+ "OSK": {
+  "cik": 775158,
+  "market_cap": 8527546334.834366,
+  "sector": "Industrials"
+ },
+ "OSW": {
+  "cik": 1758488,
+  "market_cap": 2985128326.0104065,
+  "sector": "Consumer Discretionary"
+ },
+ "OTIS": {
+  "cik": 1781335,
+  "market_cap": 27251259217.64177,
+  "sector": "Industrials"
+ },
+ "OTTR": {
+  "cik": 1466593,
+  "market_cap": 3051092021.722107,
+  "sector": "Utilities"
+ },
+ "OUT": {
+  "cik": 1579877,
+  "market_cap": 6056631137.046951,
+  "sector": "Real Estate"
+ },
+ "OVV": {
+  "cik": 1792580,
+  "market_cap": 15786598701.25,
+  "sector": "Energy"
+ },
+ "OXY": {
+  "cik": 797468,
+  "market_cap": 53334385850.871826,
+  "sector": "Energy"
+ },
+ "P": {
+  "cik": 1474432,
+  "market_cap": 45387201997.127106,
+  "sector": "Information Technology"
+ },
+ "PAG": {
+  "cik": 1019849,
+  "market_cap": 14064741937.216309,
+  "sector": "Consumer Discretionary"
+ },
+ "PAHC": {
+  "cik": 1069899,
+  "market_cap": 1460936115.0054932,
+  "sector": "Health Care"
+ },
+ "PANW": {
+  "cik": 1327567,
+  "market_cap": 416829902984.61914,
+  "sector": "Information Technology"
+ },
+ "PARR": {
+  "cik": 821483,
+  "market_cap": 3396219547.557724,
+  "sector": "Energy"
+ },
+ "PATH": {
+  "cik": 1734722,
+  "market_cap": 4827429839.584351,
+  "sector": "Information Technology"
+ },
+ "PATK": {
+  "cik": 76605,
+  "market_cap": 2594192075.4611206,
+  "sector": "Consumer Discretionary"
+ },
+ "PAYC": {
+  "cik": 1590955,
+  "market_cap": 11298328084.21643,
+  "sector": "Industrials"
+ },
+ "PAYO": {
+  "cik": 1845815,
+  "market_cap": 2461434942.412352,
+  "sector": "Financials"
+ },
+ "PAYX": {
+  "cik": 723531,
+  "market_cap": 40672899829.16462,
+  "sector": "Industrials"
+ },
+ "PB": {
+  "cik": 1068851,
+  "market_cap": 7477043517.922852,
+  "sector": "Financials"
+ },
+ "PBF": {
+  "cik": 1534504,
+  "market_cap": 7874658929.784355,
+  "sector": "Energy"
+ },
+ "PBH": {
+  "cik": 1295947,
+  "market_cap": 2253732354.138878,
+  "sector": "Health Care"
+ },
+ "PBI": {
+  "cik": 78814,
+  "market_cap": 2027895938.5309954,
+  "sector": "Industrials"
+ },
+ "PCAR": {
+  "cik": 75362,
+  "market_cap": 56815191980.5101,
+  "sector": "Industrials"
+ },
+ "PCG": {
+  "cik": 1004980,
+  "market_cap": 40067651404.00949,
+  "sector": "Utilities"
+ },
+ "PCTY": {
+  "cik": 1591698,
+  "market_cap": 9478107609.24112,
+  "sector": "Industrials"
+ },
+ "PDFS": {
+  "cik": 1120914,
+  "market_cap": 1433168360.3953247,
+  "sector": "Information Technology"
+ },
+ "PEB": {
+  "cik": 1474098,
+  "market_cap": 2291962552.2094917,
+  "sector": "Real Estate"
+ },
+ "PECO": {
+  "cik": 1476204,
+  "market_cap": 5190960216.522217,
+  "sector": "Real Estate"
+ },
+ "PEG": {
+  "cik": 788784,
+  "market_cap": 37590837749.96567,
+  "sector": "Utilities"
+ },
+ "PEGA": {
+  "cik": 1013857,
+  "market_cap": 4648044615.567312,
+  "sector": "Information Technology"
+ },
+ "PEN": {
+  "cik": 1321732,
+  "market_cap": 12808098212.80716,
+  "sector": "Health Care"
+ },
+ "PENG": {
+  "cik": 1616533,
+  "market_cap": 2311463336.1652184,
+  "sector": "Information Technology"
+ },
+ "PENN": {
+  "cik": 921738,
+  "market_cap": 2391059999.4407387,
+  "sector": "Consumer Discretionary"
+ },
+ "PEP": {
+  "cik": 77476,
+  "market_cap": 193304832217.71155,
+  "sector": "Consumer Staples"
+ },
+ "PFE": {
+  "cik": 78003,
+  "market_cap": 152015099493.97433,
+  "sector": "Health Care"
+ },
+ "PFG": {
+  "cik": 1126328,
+  "market_cap": 21078364349.75,
+  "sector": "Financials"
+ },
+ "PFGC": {
+  "cik": 1618673,
+  "market_cap": 17701847030.296143,
+  "sector": "Consumer Staples"
+ },
+ "PFS": {
+  "cik": 1178970,
+  "market_cap": 2511874207.0505905,
+  "sector": "Financials"
+ },
+ "PG": {
+  "cik": 80424,
+  "market_cap": 406330557140.67975,
+  "sector": "Consumer Staples"
+ },
+ "PGNY": {
+  "cik": 1551306,
+  "market_cap": 2840577649.9046173,
+  "sector": "Health Care"
+ },
+ "PGR": {
+  "cik": 80661,
+  "market_cap": 134603215178.59383,
+  "sector": "Financials"
+ },
+ "PH": {
+  "cik": 76334,
+  "market_cap": 120934391904.8465,
+  "sector": "Industrials"
+ },
+ "PHIN": {
+  "cik": 1968915,
+  "market_cap": 2590535524.202072,
+  "sector": "Consumer Discretionary"
+ },
+ "PHM": {
+  "cik": 822416,
+  "market_cap": 20880960562.39882,
+  "sector": "Consumer Discretionary"
+ },
+ "PI": {
+  "cik": 1114995,
+  "market_cap": 6171607773.706741,
+  "sector": "Information Technology"
+ },
+ "PII": {
+  "cik": 931015,
+  "market_cap": 3413850310.479706,
+  "sector": "Consumer Discretionary"
+ },
+ "PINS": {
+  "cik": 1506293,
+  "market_cap": 11685854024.57428,
+  "sector": "Communication Services"
+ },
+ "PIPR": {
+  "cik": 1230245,
+  "market_cap": 3795335892.0,
+  "sector": "Financials"
+ },
+ "PK": {
+  "cik": 1617406,
+  "market_cap": 3380833908.934143,
+  "sector": "Real Estate"
+ },
+ "PKG": {
+  "cik": 75677,
+  "market_cap": 20938135792.19841,
+  "sector": "Materials"
+ },
+ "PLAB": {
+  "cik": 810136,
+  "market_cap": 1158705511.0141602,
+  "sector": "Information Technology"
+ },
+ "PLMR": {
+  "cik": 1761312,
+  "market_cap": 4679449300.580795,
+  "sector": "Financials"
+ },
+ "PLTR": {
+  "cik": 1321655,
+  "market_cap": 536177546111.2976,
+  "sector": "Information Technology"
+ },
+ "PLUS": {
+  "cik": 1022408,
+  "market_cap": 2802829843.463928,
+  "sector": "Information Technology"
+ },
+ "PLXS": {
+  "cik": 785786,
+  "market_cap": 5109826434.133301,
+  "sector": "Information Technology"
+ },
+ "PM": {
+  "cik": 1413329,
+  "market_cap": 289395587782.4463,
+  "sector": "Consumer Staples"
+ },
+ "PMT": {
+  "cik": 1464423,
+  "market_cap": 688898668.1162653,
+  "sector": "Real Estate"
+ },
+ "PNC": {
+  "cik": 713676,
+  "market_cap": 80664970440.57039,
+  "sector": "Financials"
+ },
+ "PNR": {
+  "cik": 77360,
+  "market_cap": 10593087907.086288,
+  "sector": "Industrials"
+ },
+ "PNW": {
+  "cik": 764622,
+  "market_cap": 12116484811.740692,
+  "sector": "Utilities"
+ },
+ "PODD": {
+  "cik": 1145197,
+  "market_cap": 9670322970.792755,
+  "sector": "Health Care"
+ },
+ "POOL": {
+  "cik": 945841,
+  "market_cap": 7121914902.575684,
+  "sector": "Consumer Discretionary"
+ },
+ "POR": {
+  "cik": 784977,
+  "market_cap": 5285751147.694763,
+  "sector": "Utilities"
+ },
+ "POST": {
+  "cik": 1530950,
+  "market_cap": 3175559781.227478,
+  "sector": "Consumer Staples"
+ },
+ "POWI": {
+  "cik": 833640,
+  "market_cap": 2589014969.1930695,
+  "sector": "Information Technology"
+ },
+ "POWL": {
+  "cik": 80420,
+  "market_cap": 5892418389.860107,
+  "sector": "Industrials"
+ },
+ "PPC": {
+  "cik": 802481,
+  "market_cap": 7264797479.599514,
+  "sector": "Consumer Staples"
+ },
+ "PPG": {
+  "cik": 79879,
+  "market_cap": 25922614662.93335,
+  "sector": "Materials"
+ },
+ "PPLI": {
+  "cik": 1800227,
+  "market_cap": 3041803913.1851196,
+  "sector": "Communication Services"
+ },
+ "PR": {
+  "cik": 1658566,
+  "market_cap": 17453883408.4521,
+  "sector": "Energy"
+ },
+ "PRDO": {
+  "cik": 1046568,
+  "market_cap": 1760243961.1563454,
+  "sector": "Consumer Discretionary"
+ },
+ "PRG": {
+  "cik": 1808834,
+  "market_cap": 1827774162.4670563,
+  "sector": "Financials"
+ },
+ "PRGO": {
+  "cik": 1585364,
+  "market_cap": 2291618938.4892273,
+  "sector": "Health Care"
+ },
+ "PRGS": {
+  "cik": 876167,
+  "market_cap": 1216415963.27536,
+  "sector": "Information Technology"
+ },
+ "PRI": {
+  "cik": 1475922,
+  "market_cap": 7963558328.526245,
+  "sector": "Financials"
+ },
+ "PRIM": {
+  "cik": 1361538,
+  "market_cap": 3953835223.2046356,
+  "sector": "Industrials"
+ },
+ "PRK": {
+  "cik": 805676,
+  "market_cap": 2813188530.688965,
+  "sector": "Financials"
+ },
+ "PRKS": {
+  "cik": 1564902,
+  "market_cap": 1425819705.8075733,
+  "sector": "Consumer Discretionary"
+ },
+ "PRLB": {
+  "cik": 1443669,
+  "market_cap": 1807339634.3946457,
+  "sector": "Industrials"
+ },
+ "PRSU": {
+  "cik": 884219,
+  "market_cap": 1313522101.799942,
+  "sector": "Consumer Discretionary"
+ },
+ "PRU": {
+  "cik": 1137774,
+  "market_cap": 38446868743.896484,
+  "sector": "Financials"
+ },
+ "PRVA": {
+  "cik": 1759655,
+  "market_cap": 3344973766.4717865,
+  "sector": "Health Care"
+ },
+ "PSA": {
+  "cik": 1393311,
+  "market_cap": 60787647013.41885,
+  "sector": "Real Estate"
+ },
+ "PSMT": {
+  "cik": 1041803,
+  "market_cap": 4955320567.694183,
+  "sector": "Consumer Staples"
+ },
+ "PSN": {
+  "cik": 275880,
+  "market_cap": 5818358732.517689,
+  "sector": "Industrials"
+ },
+ "PSX": {
+  "cik": 1534701,
+  "market_cap": 102140450370.51276,
+  "sector": "Energy"
+ },
+ "PTC": {
+  "cik": 857005,
+  "market_cap": 21396349871.497864,
+  "sector": "Information Technology"
+ },
+ "PTCT": {
+  "cik": 1070081,
+  "market_cap": 5029365960.53923,
+  "sector": "Health Care"
+ },
+ "PTEN": {
+  "cik": 889900,
+  "market_cap": 4257079014.8757496,
+  "sector": "Energy"
+ },
+ "PTGX": {
+  "cik": 1377121,
+  "market_cap": 9804224262.154877,
+  "sector": "Health Care"
+ },
+ "PTON": {
+  "cik": 1639825,
+  "market_cap": 2984492248.3624535,
+  "sector": "Consumer Discretionary"
+ },
+ "PVH": {
+  "cik": 78239,
+  "market_cap": 3940431534.912857,
+  "sector": "Consumer Discretionary"
+ },
+ "PWR": {
+  "cik": 1050915,
+  "market_cap": 100834655516.22711,
+  "sector": "Industrials"
+ },
+ "PYPL": {
+  "cik": 1633917,
+  "market_cap": 46923888648.25237,
+  "sector": "Financials"
+ },
+ "PZZA": {
+  "cik": 901491,
+  "market_cap": 554107002.3864899,
+  "sector": "Consumer Discretionary"
+ },
+ "Q": {
+  "cik": 2058873,
+  "market_cap": 22687475062.970123,
+  "sector": "Information Technology"
+ },
+ "QCOM": {
+  "cik": 804328,
+  "market_cap": 174495601959.22852,
+  "sector": "Information Technology"
+ },
+ "QDEL": {
+  "cik": 1906324,
+  "market_cap": 532433698.5841751,
+  "sector": "Health Care"
+ },
+ "QLYS": {
+  "cik": 1107843,
+  "market_cap": 8626465809.067017,
+  "sector": "Information Technology"
+ },
+ "QNST": {
+  "cik": 1117297,
+  "market_cap": 1163619398.0122738,
+  "sector": "Communication Services"
+ },
+ "QTWO": {
+  "cik": 1410384,
+  "market_cap": 3699478800.949806,
+  "sector": "Information Technology"
+ },
+ "R": {
+  "cik": 85961,
+  "market_cap": 10630917904.361115,
+  "sector": "Industrials"
+ },
+ "RAL": {
+  "cik": 2041385,
+  "market_cap": 8868204526.77771,
+  "sector": "Information Technology"
+ },
+ "RBA": {
+  "cik": 1046102,
+  "market_cap": 16588950000.0,
+  "sector": "Industrials"
+ },
+ "RBC": {
+  "cik": 1324948,
+  "market_cap": 16910931604.102783,
+  "sector": "Industrials"
+ },
+ "RCL": {
+  "cik": 884887,
+  "market_cap": 81145330532.51038,
+  "sector": "Consumer Discretionary"
+ },
+ "RCUS": {
+  "cik": 1724521,
+  "market_cap": 2182897686.268776,
+  "sector": "Health Care"
+ },
+ "RDDT": {
+  "cik": 1713445,
+  "market_cap": 21769367757.16635,
+  "sector": "Communication Services"
+ },
+ "RDN": {
+  "cik": 890926,
+  "market_cap": 4706002192.222595,
+  "sector": "Financials"
+ },
+ "RDNT": {
+  "cik": 790526,
+  "market_cap": 4858047445.398865,
+  "sector": "Health Care"
+ },
+ "REGN": {
+  "cik": 872589,
+  "market_cap": 111407720190.42969,
+  "sector": "Health Care"
+ },
+ "RELY": {
+  "cik": 1782170,
+  "market_cap": 5737676887.404957,
+  "sector": "Financials"
+ },
+ "RES": {
+  "cik": 742278,
+  "market_cap": 1247459128.7470808,
+  "sector": "Energy"
+ },
+ "REX": {
+  "cik": 744187,
+  "market_cap": 1122663662.662201,
+  "sector": "Energy"
+ },
+ "REXR": {
+  "cik": 1571283,
+  "market_cap": 7938138909.806885,
+  "sector": "Real Estate"
+ },
+ "REYN": {
+  "cik": 1786431,
+  "market_cap": 5046334965.095169,
+  "sector": "Consumer Staples"
+ },
+ "REZI": {
+  "cik": 1740332,
+  "market_cap": 3067701373.2610474,
+  "sector": "Industrials"
+ },
+ "RF": {
+  "cik": 1281761,
+  "market_cap": 20796759830.0,
+  "sector": "Financials"
+ },
+ "RGA": {
+  "cik": 898174,
+  "market_cap": 16406888379.606628,
+  "sector": "Financials"
+ },
+ "RGEN": {
+  "cik": 730272,
+  "market_cap": 11517778644.64856,
+  "sector": "Health Care"
+ },
+ "RGLD": {
+  "cik": 85535,
+  "market_cap": 21544451645.445435,
+  "sector": "Materials"
+ },
+ "RH": {
+  "cik": 1528849,
+  "market_cap": 1027536846.2372017,
+  "sector": "Consumer Discretionary"
+ },
+ "RHI": {
+  "cik": 315213,
+  "market_cap": 3544423031.0729027,
+  "sector": "Industrials"
+ },
+ "RHP": {
+  "cik": 1040829,
+  "market_cap": 9091476814.023926,
+  "sector": "Real Estate"
+ },
+ "RIG": {
+  "cik": 1451505,
+  "market_cap": 5350056255.962808,
+  "sector": "Energy"
+ },
+ "RITM": {
+  "cik": 1556593,
+  "market_cap": 4813468543.315387,
+  "sector": "Financials"
+ },
+ "RJF": {
+  "cik": 720005,
+  "market_cap": 29200563412.64923,
+  "sector": "Financials"
+ },
+ "RKT": {
+  "cik": 1805284,
+  "market_cap": 43297779137.6422,
+  "sector": "Financials"
+ },
+ "RL": {
+  "cik": 1037038,
+  "market_cap": 22996818298.339844,
+  "sector": "Consumer Discretionary"
+ },
+ "RLI": {
+  "cik": 84246,
+  "market_cap": 5673626039.228027,
+  "sector": "Financials"
+ },
+ "RMBS": {
+  "cik": 917273,
+  "market_cap": 10017758534.949303,
+  "sector": "Information Technology"
+ },
+ "RMD": {
+  "cik": 943819,
+  "market_cap": 33704246666.217896,
+  "sector": "Health Care"
+ },
+ "RNG": {
+  "cik": 1384905,
+  "market_cap": 6273524773.681641,
+  "sector": "Information Technology"
+ },
+ "RNR": {
+  "cik": 913144,
+  "market_cap": 13446575436.661377,
+  "sector": "Financials"
+ },
+ "RNST": {
+  "cik": 715072,
+  "market_cap": 2999931920.33622,
+  "sector": "Financials"
+ },
+ "ROAD": {
+  "cik": 1718227,
+  "market_cap": 4068828415.7535553,
+  "sector": "Industrials"
+ },
+ "ROCK": {
+  "cik": 912562,
+  "market_cap": 720083468.5607414,
+  "sector": "Industrials"
+ },
+ "ROG": {
+  "cik": 84748,
+  "market_cap": 2133495290.7385254,
+  "sector": "Information Technology"
+ },
+ "ROIV": {
+  "cik": 1635088,
+  "market_cap": 30917036171.488342,
+  "sector": "Health Care"
+ },
+ "ROK": {
+  "cik": 1024478,
+  "market_cap": 44360065681.628265,
+  "sector": "Industrials"
+ },
+ "ROL": {
+  "cik": 84839,
+  "market_cap": 18658106694.848633,
+  "sector": "Industrials"
+ },
+ "ROP": {
+  "cik": 882835,
+  "market_cap": 45441874719.677765,
+  "sector": "Information Technology"
+ },
+ "ROST": {
+  "cik": 745732,
+  "market_cap": 63203799763.28705,
+  "sector": "Consumer Discretionary"
+ },
+ "RPM": {
+  "cik": 110621,
+  "market_cap": 12905134402.461548,
+  "sector": "Materials"
+ },
+ "RRC": {
+  "cik": 315852,
+  "market_cap": 10948414045.066124,
+  "sector": "Energy"
+ },
+ "RRR": {
+  "cik": 1653653,
+  "market_cap": 2919192200.984955,
+  "sector": "Consumer Discretionary"
+ },
+ "RRX": {
+  "cik": 82811,
+  "market_cap": 11346168386.958252,
+  "sector": "Industrials"
+ },
+ "RS": {
+  "cik": 861884,
+  "market_cap": 21172986302.039795,
+  "sector": "Materials"
+ },
+ "RSG": {
+  "cik": 1060391,
+  "market_cap": 76720449095.89627,
+  "sector": "Industrials"
+ },
+ "RSI": {
+  "cik": 1793659,
+  "market_cap": 1486662866.0,
+  "sector": "Consumer Discretionary"
+ },
+ "RTX": {
+  "cik": 101829,
+  "market_cap": 281979105970.0446,
+  "sector": "Industrials"
+ },
+ "RUN": {
+  "cik": 1469367,
+  "market_cap": 2083281208.1393995,
+  "sector": "Industrials"
+ },
+ "RUSHA": {
+  "cik": 1012019,
+  "market_cap": 5226977549.888611,
+  "sector": "Industrials"
+ },
+ "RUSHB": {
+  "cik": 1012019,
+  "market_cap": 6053239650.222778,
+  "sector": "Industrials"
+ },
+ "RVTY": {
+  "cik": 31791,
+  "market_cap": 17647854910.97667,
+  "sector": "Health Care"
+ },
+ "RXO": {
+  "cik": 1929561,
+  "market_cap": 4900695722.742798,
+  "sector": "Industrials"
+ },
+ "SABR": {
+  "cik": 1597033,
+  "market_cap": 650099878.7862443,
+  "sector": "Consumer Discretionary"
+ },
+ "SAFE": {
+  "cik": 1095651,
+  "market_cap": 592085403.5097713,
+  "sector": "Real Estate"
+ },
+ "SAFT": {
+  "cik": 1172052,
+  "market_cap": 1533669972.4605103,
+  "sector": "Financials"
+ },
+ "SAH": {
+  "cik": 1043509,
+  "market_cap": 1930935964.9658203,
+  "sector": "Consumer Discretionary"
+ },
+ "SAIA": {
+  "cik": 1177702,
+  "market_cap": 8584941396.470734,
+  "sector": "Industrials"
+ },
+ "SAIC": {
+  "cik": 1571123,
+  "market_cap": 6300659798.171997,
+  "sector": "Industrials"
+ },
+ "SANM": {
+  "cik": 897723,
+  "market_cap": 9210053961.924042,
+  "sector": "Information Technology"
+ },
+ "SARO": {
+  "cik": 2025410,
+  "market_cap": 9344748672.131361,
+  "sector": "Industrials"
+ },
+ "SBAC": {
+  "cik": 1034054,
+  "market_cap": 19757775200.11107,
+  "sector": "Real Estate"
+ },
+ "SBCF": {
+  "cik": 730708,
+  "market_cap": 2655186940.805992,
+  "sector": "Financials"
+ },
+ "SBH": {
+  "cik": 1368458,
+  "market_cap": 1482527151.7442894,
+  "sector": "Consumer Discretionary"
+ },
+ "SBRA": {
+  "cik": 1492298,
+  "market_cap": 5826022832.68178,
+  "sector": "Real Estate"
+ },
+ "SBSI": {
+  "cik": 705432,
+  "market_cap": 849959299.6256256,
+  "sector": "Financials"
+ },
+ "SBUX": {
+  "cik": 829224,
+  "market_cap": 122925581652.06909,
+  "sector": "Consumer Discretionary"
+ },
+ "SCHL": {
+  "cik": 866729,
+  "market_cap": 607525975.4180908,
+  "sector": "Consumer Discretionary"
+ },
+ "SCHW": {
+  "cik": 316709,
+  "market_cap": 163832648198.1855,
+  "sector": "Financials"
+ },
+ "SCI": {
+  "cik": 89089,
+  "market_cap": 10250692817.468552,
+  "sector": "Consumer Discretionary"
+ },
+ "SCL": {
+  "cik": 94049,
+  "market_cap": 1393179998.3277283,
+  "sector": "Materials"
+ },
+ "SCSC": {
+  "cik": 918965,
+  "market_cap": 940846583.108139,
+  "sector": "Information Technology"
+ },
+ "SDGR": {
+  "cik": 1490978,
+  "market_cap": 1860158658.1697845,
+  "sector": "Health Care"
+ },
+ "SEDG": {
+  "cik": 1419612,
+  "market_cap": 1292772640.9193668,
+  "sector": "Information Technology"
+ },
+ "SEIC": {
+  "cik": 350894,
+  "market_cap": 11921637521.569427,
+  "sector": "Financials"
+ },
+ "SEZL": {
+  "cik": 1662991,
+  "market_cap": 4738797942.878265,
+  "sector": "Financials"
+ },
+ "SF": {
+  "cik": 720672,
+  "market_cap": 10364555816.16211,
+  "sector": "Financials"
+ },
+ "SFBS": {
+  "cik": 1430723,
+  "market_cap": 3906698462.7183723,
+  "sector": "Financials"
+ },
+ "SFM": {
+  "cik": 1575515,
+  "market_cap": 4462214979.815083,
+  "sector": "Consumer Staples"
+ },
+ "SFNC": {
+  "cik": 90498,
+  "market_cap": 2561193431.4073563,
+  "sector": "Financials"
+ },
+ "SGI": {
+  "cik": 1206264,
+  "market_cap": 13356798110.843136,
+  "sector": "Consumer Discretionary"
+ },
+ "SHAK": {
+  "cik": 1620533,
+  "market_cap": 2678126842.479706,
+  "sector": "Consumer Discretionary"
+ },
+ "SHC": {
+  "cik": 1822479,
+  "market_cap": 4989970683.492863,
+  "sector": "Health Care"
+ },
+ "SHEN": {
+  "cik": 354963,
+  "market_cap": 574695463.7160959,
+  "sector": "Communication Services"
+ },
+ "SHO": {
+  "cik": 1295810,
+  "market_cap": 2198359425.9709806,
+  "sector": "Real Estate"
+ },
+ "SHOO": {
+  "cik": 913241,
+  "market_cap": 2216119433.5836754,
+  "sector": "Consumer Discretionary"
+ },
+ "SHW": {
+  "cik": 89800,
+  "market_cap": 82985502732.0,
+  "sector": "Materials"
+ },
+ "SIG": {
+  "cik": 832988,
+  "market_cap": 3475533326.147232,
+  "sector": "Consumer Discretionary"
+ },
+ "SIGI": {
+  "cik": 230557,
+  "market_cap": 6114959225.871101,
+  "sector": "Financials"
+ },
+ "SIRI": {
+  "cik": 908937,
+  "market_cap": 11295858919.862404,
+  "sector": "Communication Services"
+ },
+ "SITM": {
+  "cik": 1451809,
+  "market_cap": 13584409683.45433,
+  "sector": "Information Technology"
+ },
+ "SJM": {
+  "cik": 91419,
+  "market_cap": 13932552951.71547,
+  "sector": "Consumer Staples"
+ },
+ "SKT": {
+  "cik": 899715,
+  "market_cap": 4304380141.7187195,
+  "sector": "Real Estate"
+ },
+ "SKY": {
+  "cik": 90896,
+  "market_cap": 4992889903.722122,
+  "sector": "Consumer Discretionary"
+ },
+ "SKYD": {
+  "cik": 2041610,
+  "market_cap": 9730280342.10205,
+  "sector": "Communication Services"
+ },
+ "SKYW": {
+  "cik": 793733,
+  "market_cap": 3035125844.671036,
+  "sector": "Industrials"
+ },
+ "SLAB": {
+  "cik": 1038074,
+  "market_cap": 7454703126.880646,
+  "sector": "Information Technology"
+ },
+ "SLB": {
+  "cik": 87347,
+  "market_cap": 70347571130.35576,
+  "sector": "Energy"
+ },
+ "SLGN": {
+  "cik": 849869,
+  "market_cap": 4071928101.593628,
+  "sector": "Materials"
+ },
+ "SLM": {
+  "cik": 1032033,
+  "market_cap": 2724035407.959257,
+  "sector": "Financials"
+ },
+ "SLVM": {
+  "cik": 1856485,
+  "market_cap": 1450005267.349701,
+  "sector": "Materials"
+ },
+ "SM": {
+  "cik": 893538,
+  "market_cap": 7095232913.2738495,
+  "sector": "Energy"
+ },
+ "SMCI": {
+  "cik": 1375365,
+  "market_cap": 17364048947.370113,
+  "sector": "Information Technology"
+ },
+ "SMG": {
+  "cik": 825542,
+  "market_cap": 2982237192.5743103,
+  "sector": "Materials"
+ },
+ "SMP": {
+  "cik": 93389,
+  "market_cap": 922493396.6445389,
+  "sector": "Consumer Discretionary"
+ },
+ "SMPL": {
+  "cik": 1702744,
+  "market_cap": 1161344488.8494368,
+  "sector": "Consumer Staples"
+ },
+ "SMTC": {
+  "cik": 88941,
+  "market_cap": 10038159715.965637,
+  "sector": "Information Technology"
+ },
+ "SN": {
+  "cik": 1957132,
+  "market_cap": 34813595093.03778,
+  "sector": "Consumer Discretionary"
+ },
+ "SNA": {
+  "cik": 91440,
+  "market_cap": 18208691565.05298,
+  "sector": "Industrials"
+ },
+ "SNDK": {
+  "cik": 2023554,
+  "market_cap": 98487003057.1524,
+  "sector": "Information Technology"
+ },
+ "SNDR": {
+  "cik": 1692063,
+  "market_cap": 4908639892.578125,
+  "sector": "Industrials"
+ },
+ "SNEX": {
+  "cik": 913760,
+  "market_cap": 4460222141.285786,
+  "sector": "Financials"
+ },
+ "SNPS": {
+  "cik": 883241,
+  "market_cap": 79856582557.77826,
+  "sector": "Information Technology"
+ },
+ "SNX": {
+  "cik": 1177394,
+  "market_cap": 19433003612.33603,
+  "sector": "Information Technology"
+ },
+ "SOLV": {
+  "cik": 1964738,
+  "market_cap": 15120380272.602005,
+  "sector": "Health Care"
+ },
+ "SON": {
+  "cik": 91767,
+  "market_cap": 4427655382.162079,
+  "sector": "Materials"
+ },
+ "SONO": {
+  "cik": 1314727,
+  "market_cap": 2358691794.8974266,
+  "sector": "Consumer Discretionary"
+ },
+ "SPG": {
+  "cik": 1063761,
+  "market_cap": 72970157471.79932,
+  "sector": "Real Estate"
+ },
+ "SPGI": {
+  "cik": 64040,
+  "market_cap": 136557391461.18164,
+  "sector": "Financials"
+ },
+ "SPHR": {
+  "cik": 1795250,
+  "market_cap": 5017484479.522705,
+  "sector": "Communication Services"
+ },
+ "SPNT": {
+  "cik": 1576018,
+  "market_cap": 3072506217.2850037,
+  "sector": "Financials"
+ },
+ "SPSC": {
+  "cik": 1092699,
+  "market_cap": 2700244238.4656982,
+  "sector": "Information Technology"
+ },
+ "SPXC": {
+  "cik": 88205,
+  "market_cap": 7739759372.1010895,
+  "sector": "Industrials"
+ },
+ "SRPT": {
+  "cik": 873303,
+  "market_cap": 1489505965.5365067,
+  "sector": "Health Care"
+ },
+ "SSB": {
+  "cik": 764038,
+  "market_cap": 8471167054.821594,
+  "sector": "Financials"
+ },
+ "SSD": {
+  "cik": 920371,
+  "market_cap": 7379762096.340912,
+  "sector": "Industrials"
+ },
+ "SSNC": {
+  "cik": 1402436,
+  "market_cap": 19214988881.99083,
+  "sector": "Industrials"
+ },
+ "ST": {
+  "cik": 1477294,
+  "market_cap": 5470235333.6927185,
+  "sector": "Industrials"
+ },
+ "STAA": {
+  "cik": 718937,
+  "market_cap": 1196811372.6201897,
+  "sector": "Health Care"
+ },
+ "STAG": {
+  "cik": 1479094,
+  "market_cap": 7253963245.94389,
+  "sector": "Real Estate"
+ },
+ "STBA": {
+  "cik": 719220,
+  "market_cap": 1546791518.5650024,
+  "sector": "Financials"
+ },
+ "STC": {
+  "cik": 94344,
+  "market_cap": 1417048615.3839722,
+  "sector": "Financials"
+ },
+ "STE": {
+  "cik": 1757898,
+  "market_cap": 24236940766.18347,
+  "sector": "Health Care"
+ },
+ "STEP": {
+  "cik": 1796022,
+  "market_cap": 3404114670.0701485,
+  "sector": "Financials"
+ },
+ "STLD": {
+  "cik": 1022671,
+  "market_cap": 32678733989.25467,
+  "sector": "Materials"
+ },
+ "STRA": {
+  "cik": 1013934,
+  "market_cap": 1122334313.8636856,
+  "sector": "Consumer Discretionary"
+ },
+ "STRL": {
+  "cik": 874238,
+  "market_cap": 8618491457.004578,
+  "sector": "Industrials"
+ },
+ "STT": {
+  "cik": 93751,
+  "market_cap": 42773390966.725845,
+  "sector": "Financials"
+ },
+ "STWD": {
+  "cik": 1465128,
+  "market_cap": 4076855684.1715603,
+  "sector": "Financials"
+ },
+ "STX": {
+  "cik": 1137789,
+  "market_cap": 138370256302.6477,
+  "sector": "Information Technology"
+ },
+ "SUI": {
+  "cik": 912593,
+  "market_cap": 14738093496.190186,
+  "sector": "Real Estate"
+ },
+ "SUPN": {
+  "cik": 1625297,
+  "market_cap": 4001395900.9075317,
+  "sector": "Health Care"
+ },
+ "SW": {
+  "cik": 2005951,
+  "market_cap": 20608665367.25879,
+  "sector": "Materials"
+ },
+ "SWK": {
+  "cik": 93556,
+  "market_cap": 15101588349.532104,
+  "sector": "Industrials"
+ },
+ "SWKS": {
+  "cik": 4127,
+  "market_cap": 18443133021.91223,
+  "sector": "Information Technology"
+ },
+ "SWX": {
+  "cik": 1692115,
+  "market_cap": 6001414197.215363,
+  "sector": "Utilities"
+ },
+ "SXI": {
+  "cik": 310354,
+  "market_cap": 2619847992.5624084,
+  "sector": "Industrials"
+ },
+ "SXT": {
+  "cik": 310142,
+  "market_cap": 5212961813.116928,
+  "sector": "Materials"
+ },
+ "SYF": {
+  "cik": 1601712,
+  "market_cap": 19528198109.24034,
+  "sector": "Financials"
+ },
+ "SYK": {
+  "cik": 310764,
+  "market_cap": 112558914264.49768,
+  "sector": "Health Care"
+ },
+ "SYNA": {
+  "cik": 817720,
+  "market_cap": 4643468840.962372,
+  "sector": "Information Technology"
+ },
+ "SYY": {
+  "cik": 96021,
+  "market_cap": 39130601342.83621,
+  "sector": "Consumer Staples"
+ },
+ "T": {
+  "cik": 732717,
+  "market_cap": 164437315471.62573,
+  "sector": "Communication Services"
+ },
+ "TALO": {
+  "cik": 1724965,
+  "market_cap": 2345953156.8054676,
+  "sector": "Energy"
+ },
+ "TBBK": {
+  "cik": 1295401,
+  "market_cap": 1807649271.548687,
+  "sector": "Financials"
+ },
+ "TDC": {
+  "cik": 816761,
+  "market_cap": 2990608111.5722656,
+  "sector": "Information Technology"
+ },
+ "TDG": {
+  "cik": 1260221,
+  "market_cap": 71075966472.0,
+  "sector": "Industrials"
+ },
+ "TDS": {
+  "cik": 1051512,
+  "market_cap": 3959045029.220581,
+  "sector": "Communication Services"
+ },
+ "TDW": {
+  "cik": 98222,
+  "market_cap": 3611600755.345581,
+  "sector": "Energy"
+ },
+ "TDY": {
+  "cik": 1094285,
+  "market_cap": 30698464734.865173,
+  "sector": "Information Technology"
+ },
+ "TEL": {
+  "cik": 1385157,
+  "market_cap": 62892302029.0116,
+  "sector": "Information Technology"
+ },
+ "TENB": {
+  "cik": 1660280,
+  "market_cap": 6219248469.317425,
+  "sector": "Information Technology"
+ },
+ "TER": {
+  "cik": 97210,
+  "market_cap": 34395843511.64606,
+  "sector": "Information Technology"
+ },
+ "TEX": {
+  "cik": 97216,
+  "market_cap": 6706907794.189453,
+  "sector": "Industrials"
+ },
+ "TFC": {
+  "cik": 92230,
+  "market_cap": 51283320246.72891,
+  "sector": "Financials"
+ },
+ "TFIN": {
+  "cik": 1539638,
+  "market_cap": 1198946055.6490707,
+  "sector": "Financials"
+ },
+ "TFX": {
+  "cik": 96943,
+  "market_cap": 6392601757.492249,
+  "sector": "Health Care"
+ },
+ "TGT": {
+  "cik": 27419,
+  "market_cap": 73326119872.09059,
+  "sector": "Consumer Staples"
+ },
+ "TGTX": {
+  "cik": 1001316,
+  "market_cap": 9774729695.330063,
+  "sector": "Health Care"
+ },
+ "THC": {
+  "cik": 70318,
+  "market_cap": 24517082428.466797,
+  "sector": "Health Care"
+ },
+ "THG": {
+  "cik": 944695,
+  "market_cap": 7869099234.151794,
+  "sector": "Financials"
+ },
+ "THO": {
+  "cik": 730263,
+  "market_cap": 3500485947.268547,
+  "sector": "Consumer Discretionary"
+ },
+ "THRM": {
+  "cik": 903129,
+  "market_cap": 1482727406.862671,
+  "sector": "Consumer Discretionary"
+ },
+ "TILE": {
+  "cik": 715787,
+  "market_cap": 1615522901.0982513,
+  "sector": "Industrials"
+ },
+ "TJX": {
+  "cik": 109198,
+  "market_cap": 154471120632.6363,
+  "sector": "Consumer Discretionary"
+ },
+ "TKO": {
+  "cik": 1973266,
+  "market_cap": 42725177315.512634,
+  "sector": "Communication Services"
+ },
+ "TKR": {
+  "cik": 98362,
+  "market_cap": 7467381454.752098,
+  "sector": "Industrials"
+ },
+ "TLN": {
+  "cik": 1622536,
+  "market_cap": 19360733468.276367,
+  "sector": "Utilities"
+ },
+ "TMDX": {
+  "cik": 1756262,
+  "market_cap": 3373007399.3298798,
+  "sector": "Health Care"
+ },
+ "TMO": {
+  "cik": 97745,
+  "market_cap": 270346912131.99756,
+  "sector": "Health Care"
+ },
+ "TMP": {
+  "cik": 1005817,
+  "market_cap": 1218783637.9494095,
+  "sector": "Financials"
+ },
+ "TMUS": {
+  "cik": 1283699,
+  "market_cap": 181771179648.8867,
+  "sector": "Communication Services"
+ },
+ "TNC": {
+  "cik": 97134,
+  "market_cap": 1248692123.05188,
+  "sector": "Industrials"
+ },
+ "TNDM": {
+  "cik": 1438133,
+  "market_cap": 1149504595.6963692,
+  "sector": "Health Care"
+ },
+ "TNL": {
+  "cik": 1361658,
+  "market_cap": 4872796541.444435,
+  "sector": "Consumer Discretionary"
+ },
+ "TOL": {
+  "cik": 794170,
+  "market_cap": 11857608267.25769,
+  "sector": "Consumer Discretionary"
+ },
+ "TOST": {
+  "cik": 1650164,
+  "market_cap": 20039600181.57959,
+  "sector": "Financials"
+ },
+ "TPC": {
+  "cik": 77543,
+  "market_cap": 5469290980.808464,
+  "sector": "Industrials"
+ },
+ "TPL": {
+  "cik": 1811074,
+  "market_cap": 19453620182.703278,
+  "sector": "Energy"
+ },
+ "TPR": {
+  "cik": 1116132,
+  "market_cap": 26299803019.51245,
+  "sector": "Consumer Discretionary"
+ },
+ "TREX": {
+  "cik": 1069878,
+  "market_cap": 5105775878.61916,
+  "sector": "Industrials"
+ },
+ "TRGP": {
+  "cik": 1389170,
+  "market_cap": 68687324224.42102,
+  "sector": "Energy"
+ },
+ "TRIP": {
+  "cik": 1526520,
+  "market_cap": 851885257.4373612,
+  "sector": "Communication Services"
+ },
+ "TRMB": {
+  "cik": 864749,
+  "market_cap": 13247953237.668236,
+  "sector": "Information Technology"
+ },
+ "TRMK": {
+  "cik": 36146,
+  "market_cap": 2178343108.230995,
+  "sector": "Financials"
+ },
+ "TRN": {
+  "cik": 99780,
+  "market_cap": 2201720057.1897507,
+  "sector": "Industrials"
+ },
+ "TRNO": {
+  "cik": 1476150,
+  "market_cap": 7186235936.8609085,
+  "sector": "Real Estate"
+ },
+ "TROW": {
+  "cik": 1113169,
+  "market_cap": 20133700593.102837,
+  "sector": "Financials"
+ },
+ "TRST": {
+  "cik": 357301,
+  "market_cap": 795645393.5122681,
+  "sector": "Financials"
+ },
+ "TRU": {
+  "cik": 1552033,
+  "market_cap": 13709422883.605957,
+  "sector": "Industrials"
+ },
+ "TRUP": {
+  "cik": 1371285,
+  "market_cap": 1706408298.6632843,
+  "sector": "Financials"
+ },
+ "TRV": {
+  "cik": 86312,
+  "market_cap": 79564271082.51865,
+  "sector": "Financials"
+ },
+ "TSCO": {
+  "cik": 916365,
+  "market_cap": 19026467973.94741,
+  "sector": "Consumer Discretionary"
+ },
+ "TSLA": {
+  "cik": 1318605,
+  "market_cap": 1518807674569.8882,
+  "sector": "Consumer Discretionary"
+ },
+ "TSN": {
+  "cik": 100493,
+  "market_cap": 22850701080.322266,
+  "sector": "Consumer Staples"
+ },
+ "TT": {
+  "cik": 1466258,
+  "market_cap": 85901095495.67267,
+  "sector": "Industrials"
+ },
+ "TTC": {
+  "cik": 737758,
+  "market_cap": 8574145474.599823,
+  "sector": "Industrials"
+ },
+ "TTEK": {
+  "cik": 831641,
+  "market_cap": 8849747713.407158,
+  "sector": "Industrials"
+ },
+ "TTMI": {
+  "cik": 1116942,
+  "market_cap": 7077020309.09668,
+  "sector": "Information Technology"
+ },
+ "TTWO": {
+  "cik": 946581,
+  "market_cap": 39093921935.35254,
+  "sector": "Communication Services"
+ },
+ "TWLO": {
+  "cik": 1447669,
+  "market_cap": 27151180783.924316,
+  "sector": "Information Technology"
+ },
+ "TXN": {
+  "cik": 97476,
+  "market_cap": 266830078898.69824,
+  "sector": "Information Technology"
+ },
+ "TXRH": {
+  "cik": 1289460,
+  "market_cap": 12132162755.813599,
+  "sector": "Consumer Discretionary"
+ },
+ "TXT": {
+  "cik": 217346,
+  "market_cap": 13787464187.416458,
+  "sector": "Industrials"
+ },
+ "TYL": {
+  "cik": 860731,
+  "market_cap": 16507756866.62915,
+  "sector": "Information Technology"
+ },
+ "UA": {
+  "cik": 1336917,
+  "market_cap": 1805080443.025589,
+  "sector": "Consumer Discretionary"
+ },
+ "UAA": {
+  "cik": 1336917,
+  "market_cap": 1878668886.051178,
+  "sector": "Consumer Discretionary"
+ },
+ "UAL": {
+  "cik": 100517,
+  "market_cap": 35049604282.65095,
+  "sector": "Industrials"
+ },
+ "UBER": {
+  "cik": 1543151,
+  "market_cap": 120186121646.47568,
+  "sector": "Industrials"
+ },
+ "UBSI": {
+  "cik": 729986,
+  "market_cap": 5568618861.042458,
+  "sector": "Financials"
+ },
+ "UCB": {
+  "cik": 857855,
+  "market_cap": 3623681867.957428,
+  "sector": "Financials"
+ },
+ "UCTT": {
+  "cik": 1275014,
+  "market_cap": 1698269222.8718605,
+  "sector": "Information Technology"
+ },
+ "UDR": {
+  "cik": 74208,
+  "market_cap": 12136839649.233055,
+  "sector": "Real Estate"
+ },
+ "UFCS": {
+  "cik": 101199,
+  "market_cap": 1240172574.1753235,
+  "sector": "Financials"
+ },
+ "UFPI": {
+  "cik": 912767,
+  "market_cap": 3941237800.0794067,
+  "sector": "Industrials"
+ },
+ "UFPT": {
+  "cik": 914156,
+  "market_cap": 2505220370.50708,
+  "sector": "Health Care"
+ },
+ "UGI": {
+  "cik": 884614,
+  "market_cap": 7005269758.537224,
+  "sector": "Utilities"
+ },
+ "UHS": {
+  "cik": 352915,
+  "market_cap": 11946392562.927246,
+  "sector": "Health Care"
+ },
+ "ULS": {
+  "cik": 1901440,
+  "market_cap": 16487279937.74414,
+  "sector": "Industrials"
+ },
+ "ULTA": {
+  "cik": 1403568,
+  "market_cap": 25539343851.42334,
+  "sector": "Consumer Discretionary"
+ },
+ "UMBF": {
+  "cik": 101382,
+  "market_cap": 8726959600.894547,
+  "sector": "Financials"
+ },
+ "UNF": {
+  "cik": 717954,
+  "market_cap": 3546036568.8476562,
+  "sector": "Industrials"
+ },
+ "UNFI": {
+  "cik": 1020859,
+  "market_cap": 3245914492.332493,
+  "sector": "Consumer Staples"
+ },
+ "UNH": {
+  "cik": 731766,
+  "market_cap": 317057606371.23804,
+  "sector": "Health Care"
+ },
+ "UNIT": {
+  "cik": 2020795,
+  "market_cap": 1002874781.9993238,
+  "sector": "Communication Services"
+ },
+ "UNM": {
+  "cik": 5513,
+  "market_cap": 12094797763.090286,
+  "sector": "Financials"
+ },
+ "UNP": {
+  "cik": 100885,
+  "market_cap": 174394670308.92334,
+  "sector": "Industrials"
+ },
+ "UPBD": {
+  "cik": 933036,
+  "market_cap": 1803292631.1924744,
+  "sector": "Consumer Discretionary"
+ },
+ "UPS": {
+  "cik": 1090727,
+  "market_cap": 98596860519.40918,
+  "sector": "Industrials"
+ },
+ "UPWK": {
+  "cik": 1627475,
+  "market_cap": 867862271.0950427,
+  "sector": "Industrials"
+ },
+ "URBN": {
+  "cik": 912615,
+  "market_cap": 5806105796.65329,
+  "sector": "Consumer Discretionary"
+ },
+ "URI": {
+  "cik": 1067701,
+  "market_cap": 70071619386.86328,
+  "sector": "Industrials"
+ },
+ "USB": {
+  "cik": 36104,
+  "market_cap": 83083694073.47241,
+  "sector": "Financials"
+ },
+ "USFD": {
+  "cik": 1665918,
+  "market_cap": 23785700176.166176,
+  "sector": "Consumer Staples"
+ },
+ "USLM": {
+  "cik": 82020,
+  "market_cap": 2947725599.25,
+  "sector": "Materials"
+ },
+ "USPH": {
+  "cik": 885978,
+  "market_cap": 1460899202.5716095,
+  "sector": "Health Care"
+ },
+ "UTHR": {
+  "cik": 1082554,
+  "market_cap": 23637169233.165527,
+  "sector": "Health Care"
+ },
+ "UTI": {
+  "cik": 1261654,
+  "market_cap": 1586294473.654457,
+  "sector": "Consumer Discretionary"
+ },
+ "UTL": {
+  "cik": 755001,
+  "market_cap": 1011514059.5,
+  "sector": "Utilities"
+ },
+ "UVV": {
+  "cik": 102037,
+  "market_cap": 883163865.6171188,
+  "sector": "Consumer Staples"
+ },
+ "VAC": {
+  "cik": 1524358,
+  "market_cap": 4393580041.219162,
+  "sector": "Consumer Discretionary"
+ },
+ "VC": {
+  "cik": 1111335,
+  "market_cap": 2108081091.9797363,
+  "sector": "Consumer Discretionary"
+ },
+ "VCEL": {
+  "cik": 887359,
+  "market_cap": 3156191196.6347504,
+  "sector": "Health Care"
+ },
+ "VCTR": {
+  "cik": 1570827,
+  "market_cap": 6643304196.182564,
+  "sector": "Financials"
+ },
+ "VCYT": {
+  "cik": 1384101,
+  "market_cap": 2705719345.8947754,
+  "sector": "Health Care"
+ },
+ "VECO": {
+  "cik": 103145,
+  "market_cap": 2218776353.5054855,
+  "sector": "Information Technology"
+ },
+ "VEEV": {
+  "cik": 1393052,
+  "market_cap": 45396770739.53339,
+  "sector": "Health Care"
+ },
+ "VFC": {
+  "cik": 103379,
+  "market_cap": 6983156869.783169,
+  "sector": "Consumer Discretionary"
+ },
+ "VGNT": {
+  "cik": 2078008,
+  "market_cap": 3416837822.909889,
+  "sector": "Consumer Discretionary"
+ },
+ "VIAV": {
+  "cik": 912093,
+  "market_cap": 7980173046.523689,
+  "sector": "Information Technology"
+ },
+ "VICI": {
+  "cik": 1705696,
+  "market_cap": 26514140778.713837,
+  "sector": "Real Estate"
+ },
+ "VICR": {
+  "cik": 751978,
+  "market_cap": 5978994323.974609,
+  "sector": "Industrials"
+ },
+ "VIR": {
+  "cik": 1706431,
+  "market_cap": 1483204868.046154,
+  "sector": "Health Care"
+ },
+ "VIRT": {
+  "cik": 1592386,
+  "market_cap": 4503522781.395264,
+  "sector": "Financials"
+ },
+ "VLO": {
+  "cik": 1035002,
+  "market_cap": 105337424340.95459,
+  "sector": "Energy"
+ },
+ "VLTO": {
+  "cik": 1967680,
+  "market_cap": 28671283440.874023,
+  "sector": "Industrials"
+ },
+ "VLY": {
+  "cik": 714310,
+  "market_cap": 6723634931.987209,
+  "sector": "Financials"
+ },
+ "VMC": {
+  "cik": 1396009,
+  "market_cap": 36923407078.520874,
+  "sector": "Materials"
+ },
+ "VMI": {
+  "cik": 102729,
+  "market_cap": 7866890119.142548,
+  "sector": "Industrials"
+ },
+ "VMRK": {
+  "cik": 906107,
+  "market_cap": 25526216051.263718,
+  "sector": "Real Estate"
+ },
+ "VNO": {
+  "cik": 899689,
+  "market_cap": 6951605283.656124,
+  "sector": "Real Estate"
+ },
+ "VNT": {
+  "cik": 1786842,
+  "market_cap": 5920224243.1640625,
+  "sector": "Information Technology"
+ },
+ "VOYA": {
+  "cik": 1535929,
+  "market_cap": 8014673850.080933,
+  "sector": "Financials"
+ },
+ "VRRM": {
+  "cik": 1682745,
+  "market_cap": 249295320.3454889,
+  "sector": "Industrials"
+ },
+ "VRSK": {
+  "cik": 1442145,
+  "market_cap": 27558489039.53778,
+  "sector": "Industrials"
+ },
+ "VRSN": {
+  "cik": 1014473,
+  "market_cap": 31318754452.51465,
+  "sector": "Information Technology"
+ },
+ "VRT": {
+  "cik": 1674101,
+  "market_cap": 70639333057.33885,
+  "sector": "Industrials"
+ },
+ "VRTS": {
+  "cik": 883237,
+  "market_cap": 664786829.0766907,
+  "sector": "Financials"
+ },
+ "VRTX": {
+  "cik": 875320,
+  "market_cap": 132407512393.80615,
+  "sector": "Health Care"
+ },
+ "VSAT": {
+  "cik": 797721,
+  "market_cap": 8420969529.5,
+  "sector": "Information Technology"
+ },
+ "VSEC": {
+  "cik": 102752,
+  "market_cap": 5495248887.879425,
+  "sector": "Industrials"
+ },
+ "VSH": {
+  "cik": 103730,
+  "market_cap": 3859317303.894043,
+  "sector": "Information Technology"
+ },
+ "VSNT": {
+  "cik": 2067876,
+  "market_cap": 5928232416.969299,
+  "sector": "Communication Services"
+ },
+ "VST": {
+  "cik": 1692819,
+  "market_cap": 49826532582.6297,
+  "sector": "Utilities"
+ },
+ "VSTS": {
+  "cik": 1967649,
+  "market_cap": 2215191252.0,
+  "sector": "Industrials"
+ },
+ "VSXY": {
+  "cik": 1856437,
+  "market_cap": 6331924001.865051,
+  "sector": "Consumer Discretionary"
+ },
+ "VTOL": {
+  "cik": 1525221,
+  "market_cap": 1164461953.3195496,
+  "sector": "Energy"
+ },
+ "VTR": {
+  "cik": 740260,
+  "market_cap": 48773070375.21362,
+  "sector": "Real Estate"
+ },
+ "VTRS": {
+  "cik": 1792044,
+  "market_cap": 22115112772.020653,
+  "sector": "Health Care"
+ },
+ "VVV": {
+  "cik": 1674910,
+  "market_cap": 4644278851.887001,
+  "sector": "Consumer Discretionary"
+ },
+ "VVX": {
+  "cik": 1601548,
+  "market_cap": 2413136384.8310547,
+  "sector": "Industrials"
+ },
+ "VYLR": {
+  "cik": 2128626,
+  "market_cap": 44769357838.96332,
+  "sector": "Consumer Staples"
+ },
+ "VYX": {
+  "cik": 70866,
+  "market_cap": 1153453992.314043,
+  "sector": "Information Technology"
+ },
+ "VZ": {
+  "cik": 732712,
+  "market_cap": 213239587549.2776,
+  "sector": "Communication Services"
+ },
+ "WAB": {
+  "cik": 943452,
+  "market_cap": 48650943964.09863,
+  "sector": "Industrials"
+ },
+ "WABC": {
+  "cik": 311094,
+  "market_cap": 1216305762.895626,
+  "sector": "Financials"
+ },
+ "WAFD": {
+  "cik": 936528,
+  "market_cap": 1753960932.0626984,
+  "sector": "Financials"
+ },
+ "WAL": {
+  "cik": 1212545,
+  "market_cap": 6769201635.742447,
+  "sector": "Financials"
+ },
+ "WAT": {
+  "cik": 1000697,
+  "market_cap": 47714726857.95758,
+  "sector": "Health Care"
+ },
+ "WAY": {
+  "cik": 1990354,
+  "market_cap": 5385042463.385044,
+  "sector": "Health Care"
+ },
+ "WCC": {
+  "cik": 929008,
+  "market_cap": 15670711432.16269,
+  "sector": "Industrials"
+ },
+ "WD": {
+  "cik": 1497770,
+  "market_cap": 1708052053.5231705,
+  "sector": "Financials"
+ },
+ "WDAY": {
+  "cik": 1327811,
+  "market_cap": 41725214183.6853,
+  "sector": "Information Technology"
+ },
+ "WDC": {
+  "cik": 106040,
+  "market_cap": 131342550454.47034,
+  "sector": "Information Technology"
+ },
+ "WDFC": {
+  "cik": 105132,
+  "market_cap": 2990407439.154648,
+  "sector": "Consumer Staples"
+ },
+ "WEC": {
+  "cik": 783325,
+  "market_cap": 38692788014.49098,
+  "sector": "Utilities"
+ },
+ "WELL": {
+  "cik": 766704,
+  "market_cap": 192998072907.32162,
+  "sector": "Real Estate"
+ },
+ "WEN": {
+  "cik": 30697,
+  "market_cap": 1878005209.817299,
+  "sector": "Consumer Discretionary"
+ },
+ "WERN": {
+  "cik": 793074,
+  "market_cap": 1574400345.0,
+  "sector": "Industrials"
+ },
+ "WEX": {
+  "cik": 1309108,
+  "market_cap": 5877077764.015869,
+  "sector": "Financials"
+ },
+ "WFC": {
+  "cik": 72971,
+  "market_cap": 238136791144.1621,
+  "sector": "Financials"
+ },
+ "WFRD": {
+  "cik": 1603923,
+  "market_cap": 6204181057.472351,
+  "sector": "Energy"
+ },
+ "WGO": {
+  "cik": 107687,
+  "market_cap": 678680717.5849152,
+  "sector": "Consumer Discretionary"
+ },
+ "WH": {
+  "cik": 1722684,
+  "market_cap": 5572537482.860474,
+  "sector": "Consumer Discretionary"
+ },
+ "WINA": {
+  "cik": 908315,
+  "market_cap": 854847429.0316772,
+  "sector": "Consumer Discretionary"
+ },
+ "WING": {
+  "cik": 1636222,
+  "market_cap": 4402897395.75,
+  "sector": "Consumer Discretionary"
+ },
+ "WK": {
+  "cik": 1445305,
+  "market_cap": 3555419373.0,
+  "sector": "Information Technology"
+ },
+ "WKC": {
+  "cik": 789460,
+  "market_cap": 1828158984.6562958,
+  "sector": "Energy"
+ },
+ "WLK": {
+  "cik": 1262823,
+  "market_cap": 7284440270.116005,
+  "sector": "Materials"
+ },
+ "WLY": {
+  "cik": 107140,
+  "market_cap": 2397811569.4732666,
+  "sector": "Communication Services"
+ },
+ "WM": {
+  "cik": 823768,
+  "market_cap": 96792290524.62872,
+  "sector": "Industrials"
+ },
+ "WMB": {
+  "cik": 107263,
+  "market_cap": 91089283132.96436,
+  "sector": "Energy"
+ },
+ "WMS": {
+  "cik": 1604028,
+  "market_cap": 8334623950.497986,
+  "sector": "Industrials"
+ },
+ "WMT": {
+  "cik": 104169,
+  "market_cap": 986720538822.8304,
+  "sector": "Consumer Staples"
+ },
+ "WOR": {
+  "cik": 108516,
+  "market_cap": 3267396654.497223,
+  "sector": "Industrials"
+ },
+ "WPC": {
+  "cik": 1025378,
+  "market_cap": 15035941424.560913,
+  "sector": "Real Estate"
+ },
+ "WRB": {
+  "cik": 11544,
+  "market_cap": 27926840201.654297,
+  "sector": "Financials"
+ },
+ "WRBY": {
+  "cik": 1504776,
+  "market_cap": 2348715520.793915,
+  "sector": "Consumer Discretionary"
+ },
+ "WRLD": {
+  "cik": 108385,
+  "market_cap": 499566227.5234451,
+  "sector": "Financials"
+ },
+ "WS": {
+  "cik": 1968487,
+  "market_cap": 1882745435.8735733,
+  "sector": "Materials"
+ },
+ "WSBC": {
+  "cik": 203596,
+  "market_cap": 2991856415.913084,
+  "sector": "Financials"
+ },
+ "WSC": {
+  "cik": 1647088,
+  "market_cap": 3166770964.9858856,
+  "sector": "Industrials"
+ },
+ "WSFS": {
+  "cik": 828944,
+  "market_cap": 3457254101.2626343,
+  "sector": "Financials"
+ },
+ "WSM": {
+  "cik": 719955,
+  "market_cap": 20504320241.228485,
+  "sector": "Consumer Discretionary"
+ },
+ "WSO": {
+  "cik": 105016,
+  "market_cap": 10832428788.64566,
+  "sector": "Industrials"
+ },
+ "WST": {
+  "cik": 105770,
+  "market_cap": 26402925099.401,
+  "sector": "Health Care"
+ },
+ "WT": {
+  "cik": 880631,
+  "market_cap": 2703839929.59153,
+  "sector": "Financials"
+ },
+ "WTFC": {
+  "cik": 1015328,
+  "market_cap": 8837072545.654175,
+  "sector": "Financials"
+ },
+ "WTRG": {
+  "cik": 78128,
+  "market_cap": 13385216496.792671,
+  "sector": "Utilities"
+ },
+ "WTS": {
+  "cik": 795403,
+  "market_cap": 11831195449.829102,
+  "sector": "Industrials"
+ },
+ "WTW": {
+  "cik": 1140536,
+  "market_cap": 32982980937.69507,
+  "sector": "Financials"
+ },
+ "WU": {
+  "cik": 1365135,
+  "market_cap": 1844249163.0240784,
+  "sector": "Financials"
+ },
+ "WWD": {
+  "cik": 108312,
+  "market_cap": 21547116278.96649,
+  "sector": "Industrials"
+ },
+ "WWW": {
+  "cik": 110471,
+  "market_cap": 1890459774.2945538,
+  "sector": "Consumer Discretionary"
+ },
+ "WY": {
+  "cik": 106535,
+  "market_cap": 13917045860.168457,
+  "sector": "Real Estate"
+ },
+ "WYNN": {
+  "cik": 1174922,
+  "market_cap": 8361032719.644928,
+  "sector": "Consumer Discretionary"
+ },
+ "XEL": {
+  "cik": 72903,
+  "market_cap": 51176651893.7699,
+  "sector": "Utilities"
+ },
+ "XHR": {
+  "cik": 1616000,
+  "market_cap": 1877202777.4389935,
+  "sector": "Real Estate"
+ },
+ "XNCR": {
+  "cik": 1326732,
+  "market_cap": 2656405105.1014786,
+  "sector": "Health Care"
+ },
+ "XOM": {
+  "cik": 2115436,
+  "market_cap": 664260567842.4012,
+  "sector": "Energy"
+ },
+ "XPEL": {
+  "cik": 1767258,
+  "market_cap": 963916903.3500366,
+  "sector": "Consumer Discretionary"
+ },
+ "XPO": {
+  "cik": 1166003,
+  "market_cap": 22508353709.495544,
+  "sector": "Industrials"
+ },
+ "XRAY": {
+  "cik": 818479,
+  "market_cap": 1513894073.4636297,
+  "sector": "Health Care"
+ },
+ "XYL": {
+  "cik": 1524472,
+  "market_cap": 22518364148.378906,
+  "sector": "Industrials"
+ },
+ "XYZ": {
+  "cik": 1512673,
+  "market_cap": 44118121549.30115,
+  "sector": "Financials"
+ },
+ "YELP": {
+  "cik": 1345016,
+  "market_cap": 968883746.0773029,
+  "sector": "Communication Services"
+ },
+ "YETI": {
+  "cik": 1670592,
+  "market_cap": 2355039830.725418,
+  "sector": "Consumer Discretionary"
+ },
+ "YUM": {
+  "cik": 1041061,
+  "market_cap": 44506794765.26254,
+  "sector": "Consumer Discretionary"
+ },
+ "ZBH": {
+  "cik": 1136869,
+  "market_cap": 19936003868.851562,
+  "sector": "Health Care"
+ },
+ "ZBRA": {
+  "cik": 877212,
+  "market_cap": 15642922690.981384,
+  "sector": "Information Technology"
+ },
+ "ZD": {
+  "cik": 1084048,
+  "market_cap": 1588247379.2469788,
+  "sector": "Communication Services"
+ },
+ "ZION": {
+  "cik": 109380,
+  "market_cap": 8148862441.675995,
+  "sector": "Financials"
+ },
+ "ZTS": {
+  "cik": 1555280,
+  "market_cap": 33577966140.084305,
+  "sector": "Health Care"
+ },
+ "ZWS": {
+  "cik": 1439288,
+  "market_cap": 7592626335.323082,
+  "sector": "Industrials"
+ }
+}
