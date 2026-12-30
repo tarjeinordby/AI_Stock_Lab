@@ -310,7 +310,7 @@ def _archive(cik, filing, document=None):
 
 
 # Section and the most characters read from it. About 13,000 tokens in all, to keep the cost down.
-SECTIONS = [("management", 30_000), ("risk factors", 14_000), ("legal proceedings", 6_000)]
+SECTIONS = [("management", 30_000), ("risk factors", 14_000), ("legal proceedings", 10_000)]
 NAMES = {"management": "ledelsens gjennomgang", "risk factors": "delen om risiko", "legal proceedings": "delen om rettssaker"}
 _TITLES = (r"(?:condensed |consolidated |unaudited |interim )*financial statements|management.{0,3}s discussion|"
            r"quantitative and qualitative|controls and procedures|legal proceedings|risk factors|unregistered sales|"
@@ -328,10 +328,11 @@ _LEGAL_HEADING = re.compile(r"(?:Commitments,? (?:and )?[Cc]ontingen|Contingenc|
                             r"COMMITMENTS,? (?:AND )?CONTINGEN|CONTINGENC|LEGAL |LITIGATION)")
 _LEGAL_WORDS = re.compile(r"lawsuit|litigation|plaintiff|defendant|complaint|court|alleg|class action|settlement|arbitrat|claims|"
                           r"legal (?:proceeding|matter|action)", re.I)
-_MENTION_BEFORE = re.compile(r"((?-i:(?:^|[^A-Za-z])[a-z]+,? )|\b(?:see|in|to|of|and|refer to) (?:foot)?note \(?\w{1,2}\)?[ ,.:\u2013\u2014-]*)$", re.I)
-_MENTION_AFTER = re.compile(r"(?-i:[a-z]*|[A-Z]*)( ?\(| ?[\u2013-] ?see|, (?:to|of|in)\b| reform| accrual| settlement| expense| cost| to (?:the|our)|(?:stock|share)?holders|equity)", re.I)
+_MENTION_BEFORE = re.compile(r"((?-i:(?:^|[^A-Za-z])(?:[a-z]+,?|[A-Z]{2,5}) )|\b(?:see|in|to|of|and|refer to) (?:foot)?note \(?\w{1,2}\)?[ ,.:\u2013\u2014-]*)$", re.I)
+_MENTION_AFTER = re.compile(r"(?-i:[a-z]*|(?:C?IES|C?Y|T|S)?)( ?\(| ?[\u2013-] ?see|, (?:to|of|in)\b| reform| accrual| settlement| expense| cost| to (?:the|our)|(?:stock|share)?holders|equity|(?-i: (?!and [A-Z])[a-z]| and \())", re.I)
 SHORT = 1_500           # a shorter section only refers to another place
 SHORT_MANAGEMENT = 8_000
+NOTE_BACK = 12_000
 
 
 def _is_reference(text, start, end):
@@ -370,19 +371,23 @@ def _plain_management(text, headings):
 
 
 def _legal_note(text, headings, limit):
-    """Lawsuits are often described in a note to the accounts. The place after a fitting heading
-    with the most words about lawsuits, outside the sections that only mention them. With equal
-    places the last one is best, since it has less about other matters in front."""
+    """Lawsuits are often described in a note to the accounts. First the place after a fitting heading
+    with the most words about lawsuits, outside the sections that only mention them. It can be in the
+    middle of a long note, so then back to the first heading nearby that is also about lawsuits."""
     outside = [s for t in ("management", "risk factors", "legal proceedings", "business") for s in _spans(text, headings, t)]
-    best, most = "", 1
+    found = []
     for m in _LEGAL_HEADING.finditer(text):
-        if (_is_reference(text, m.start(), m.end()) or _MENTION_BEFORE.search(text[max(0, m.start() - 30):m.start()])
-                or _MENTION_AFTER.match(text, m.end()) or any(a <= m.start() < b for a, b in outside)):
-            continue
-        words = len(_LEGAL_WORDS.findall(text, m.start(), m.start() + limit))
-        if words >= most:
-            best, most = text[m.start():m.start() + limit], words
-    return best
+        at = m.start()
+        if _LEGAL_WORDS.search(text, at + 10, at + 6_000) and not (
+                _is_reference(text, at, m.end()) or _MENTION_BEFORE.search(text[max(0, at - 30):at])
+                or _MENTION_AFTER.match(text, m.end()) or any(a <= at < b for a, b in outside)):
+            found.append((len(_LEGAL_WORDS.findall(text, at, at + limit)), at))
+    most, best = max(found, default=(0, 0))
+    if not most:
+        return ""
+    start = min([at for words, at in found if best - NOTE_BACK <= at < best and 2 * words >= most
+                 and _LEGAL_WORDS.search(text, at + 10, at + 400)], default=best)
+    return text[start:start + limit]
 
 
 def relevant_text(text):
@@ -401,7 +406,14 @@ def relevant_text(text):
             if len(best) < SHORT_MANAGEMENT:
                 gaps.append(f"{name} er uvanlig kort og kan være ufullstendig")
         if title == "legal proceedings" and len(best) < SHORT:
-            best = (best + "\n" + _legal_note(text, headings, limit - len(best) - 1)).strip()
+            room = limit - len(best) - 1
+            note = _legal_note(text, headings, room)
+            if note:
+                best = (best + "\n" + note).strip()
+                if len(note) == room:
+                    gaps.append("noten om rettssaker kan være kuttet, eller gå over i neste note")
+            elif re.search(r"\b(?:see|refer|note|incorporated)\b", best, re.I):
+                gaps.append("rettssakene er bare omtalt et annet sted")
         if not best:
             gaps.append(f"{name} ble ikke funnet")
         elif len(best) > limit:

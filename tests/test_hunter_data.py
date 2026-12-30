@@ -140,6 +140,21 @@ def test_report_text_includes_the_note_about_lawsuits(heading):
     assert "patent lawsuit" in got and "Total debt" not in got and "Purchase plans" not in got
 
 
+def test_a_long_note_about_lawsuits_is_read_from_its_start():
+    text = ("Item 2. Management's Discussion and Analysis " + MDA + "Item 3. Controls and Procedures none The SAP Litigation and (ii) all claims. "
+            "NOTE 16. COMMITMENTS AND CONTINGENCIESLegal proceedings A verdict of $2 billion in a lawsuit. " + "We appealed. " * 300
+            + "The first court agreed. LitigationA small lawsuit, plaintiff, court, complaint, court, court. " + "z " * 5000
+            + "Item 1. Legal Proceedings See Note 16. Item 6. Exhibits")
+    got, gaps = sec.relevant_text(text)
+    assert "$2 billion" in got and "small lawsuit" in got and "SAP" not in got and "kan være kuttet" in gaps[-1]
+
+
+def test_lawsuits_that_are_only_described_elsewhere_are_reported():
+    text = ("Commitments and contingencies Preferred stock 1 Item 2. Management's Discussion and Analysis " + MDA
+            + "Item 1. Legal Proceedings See our annual report. Item 1A. Risk Factors None. Item 6. Exhibits")
+    assert sec.relevant_text(text)[1] == ["rettssakene er bare omtalt et annet sted"]
+
+
 def test_what_is_missing_from_the_report_is_listed():
     text, gaps = sec.relevant_text("Something else entirely. " * 200)
     assert text and [g.split(" ble ")[0] for g in gaps] == list(sec.NAMES.values())
