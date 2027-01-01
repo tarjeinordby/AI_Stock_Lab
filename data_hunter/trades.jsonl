@@ -505,3 +505,11 @@
 {"action": "BUY", "logged_at": "2026-12-31T02:56:00+00:00", "portfolio": "lodd-099", "price": 123.63, "reason": "loddtrekning", "session": "2026-12-30", "shares": 4.044326, "ticker": "MGRC"}
 {"action": "BUY", "logged_at": "2026-12-31T02:56:00+00:00", "portfolio": "lodd-099", "price": 89.81, "reason": "loddtrekning", "session": "2026-12-30", "shares": 5.567309, "ticker": "JJSF"}
 {"action": "BUY", "logged_at": "2026-12-31T02:56:00+00:00", "portfolio": "lodd-099", "price": 39.56, "reason": "loddtrekning", "session": "2026-12-30", "shares": 12.639029, "ticker": "BKE"}
+{"action": "DIVIDEND", "logged_at": "2027-01-01T03:00:55+00:00", "portfolio": "lodd-030", "price": 0.17, "reason": "utbytte", "session": "2026-12-31", "shares": 8.441668, "ticker": "BHE"}
+{"action": "DIVIDEND", "logged_at": "2027-01-01T03:00:55+00:00", "portfolio": "lodd-038", "price": 0.04, "reason": "utbytte", "session": "2026-12-31", "shares": 17.55618, "ticker": "PEGA"}
+{"action": "DIVIDEND", "logged_at": "2027-01-01T03:00:55+00:00", "portfolio": "lodd-048", "price": 0.04, "reason": "utbytte", "session": "2026-12-31", "shares": 17.55618, "ticker": "PEGA"}
+{"action": "DIVIDEND", "logged_at": "2027-01-01T03:00:55+00:00", "portfolio": "lodd-056", "price": 0.17, "reason": "utbytte", "session": "2026-12-31", "shares": 8.441668, "ticker": "BHE"}
+{"action": "DIVIDEND", "logged_at": "2027-01-01T03:00:55+00:00", "portfolio": "lodd-066", "price": 0.04, "reason": "utbytte", "session": "2026-12-31", "shares": 17.55618, "ticker": "PEGA"}
+{"action": "DIVIDEND", "logged_at": "2027-01-01T03:00:55+00:00", "portfolio": "lodd-067", "price": 0.17, "reason": "utbytte", "session": "2026-12-31", "shares": 8.441668, "ticker": "BHE"}
+{"action": "DIVIDEND", "logged_at": "2027-01-01T03:00:55+00:00", "portfolio": "lodd-094", "price": 0.04, "reason": "utbytte", "session": "2026-12-31", "shares": 17.55618, "ticker": "PEGA"}
+{"action": "DIVIDEND", "logged_at": "2027-01-01T03:00:55+00:00", "portfolio": "lodd-095", "price": 0.17, "reason": "utbytte", "session": "2026-12-31", "shares": 8.441668, "ticker": "BHE"}
